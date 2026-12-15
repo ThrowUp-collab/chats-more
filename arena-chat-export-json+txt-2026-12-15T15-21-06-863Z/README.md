@@ -1,6 +1,6 @@
 # Arena Chat Export (2026-12-15)
 
-Organized contents of `arena-chat-export-json+txt-2026-12-15T15-21-06-863Z.zip` (original archive kept untouched at the repository root).
+Organized contents of `arena-chat-export-json+txt-2026-12-15T15-21-06-863Z.zip` (original archive removed after verified unpacking and merge in PR #1; still retrievable from git commit `4e29f6f`).
 
 ## Summary
 
