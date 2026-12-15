@@ -1,0 +1,392 @@
+{
+  "exportedAt": "2026-12-15T15:19:36.074Z",
+  "source": "https://arena.ai",
+  "warnings": [
+    "Attachments and workspace files are not downloaded; links may expire or require an active Arena session."
+  ],
+  "recordType": "evaluation",
+  "conversationUrl": "https://arena.ai/c/01a26353-847c-762b-8b2f-c9c1b8ac302f",
+  "evaluation": {
+    "id": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+    "userId": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58",
+    "title": "Сделай изображение девушки у которой был бы наряд гармонично объединяющий оригинальные наряды обеих",
+    "mode": "direct-battle",
+    "visibility": "public",
+    "lastMessageIds": [
+      "01a26462-9eec-72aa-a526-c47f7b8020b4"
+    ],
+    "archivedAt": null,
+    "deletedAt": null,
+    "deletionPendingProcessing": false,
+    "createdAt": "2026-12-11 04:19:13.113+00",
+    "updatedAt": "2026-12-11 09:15:16.635319+00",
+    "messages": [
+      {
+        "id": "01a26353-9194-7282-a11a-561a86133592",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26353-9d20-7add-ba45-c5e758b5ff28",
+        "role": "user",
+        "parentMessageIds": [],
+        "content": "Сделай изображение девушки у которой был бы наряд гармонично объединяющий оригинальные наряды обеих",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962748397-886c8dc7-b7e0-463a-ac9b-6b01b4368f72-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg",
+            "contentType": "image/jpeg",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962748397-886c8dc7-b7e0-463a-ac9b-6b01b4368f72-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-11T04:19:13.839161+00:00",
+        "updatedAt": "2026-12-11T04:19:13.839161+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a26353-9198-7405-8991-2d83366af277",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26353-9d20-7add-ba45-c5e758b5ff28",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a26353-9194-7282-a11a-561a86133592"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962792211-f93ae977-e2f8-4cbc-80eb-30e34b63bc6b-01a26353-9198-7405-8991-2d83366af277.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962792211-f93ae977-e2f8-4cbc-80eb-30e34b63bc6b-01a26353-9198-7405-8991-2d83366af277.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-11T04:19:13.844635+00:00",
+        "updatedAt": "2026-12-11T04:19:52.983965+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a26354-a5db-7ef4-90a8-e9aa77524086",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26353-9d20-7add-ba45-c5e758b5ff28",
+        "role": "user",
+        "parentMessageIds": [
+          "01a26353-9198-7405-8991-2d83366af277"
+        ],
+        "content": "Поменяй местами наряды",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962818459-45a9477c-1b39-4068-9e79-393b06884abd-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg",
+            "contentType": "image/jpeg",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962818459-45a9477c-1b39-4068-9e79-393b06884abd-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-11T04:20:23.986012+00:00",
+        "updatedAt": "2026-12-11T04:20:23.986012+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a26354-a5de-72be-9e2e-988b1e9cee0d",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26353-9d20-7add-ba45-c5e758b5ff28",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a26354-a5db-7ef4-90a8-e9aa77524086"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962846938-6a6f9848-6e90-4b12-a57e-f6e81fbb9b1a-01a26354-a5de-72be-9e2e-988b1e9cee0d.webp",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962846938-6a6f9848-6e90-4b12-a57e-f6e81fbb9b1a-01a26354-a5de-72be-9e2e-988b1e9cee0d.webp"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-11T04:20:23.99011+00:00",
+        "updatedAt": "2026-12-11T04:20:47.690415+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "meta",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a26356-26a6-77f0-884d-74897006d4e7",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26356-3068-78d5-8a4e-a97c603e9393",
+        "role": "user",
+        "parentMessageIds": [
+          "01a26354-a5de-72be-9e2e-988b1e9cee0d"
+        ],
+        "content": "Поза должна быть из оригинала у обеих. Исправь косяки",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962916948-c3f576b4-f5f1-41dc-b4bd-b0f5aa777cb7-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962916948-c3f576b4-f5f1-41dc-b4bd-b0f5aa777cb7-image"
+          },
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962917121-67c63c52-4b78-4355-8755-29d74f6e1c21-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg",
+            "contentType": "image/jpeg",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962917121-67c63c52-4b78-4355-8755-29d74f6e1c21-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-11T04:22:02.609431+00:00",
+        "updatedAt": "2026-12-11T04:22:02.609431+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a26356-26a8-75e5-a11d-c8f146f6afda",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26356-3068-78d5-8a4e-a97c603e9393",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a26356-26a6-77f0-884d-74897006d4e7"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962962198-1c904ea3-2f97-4ed7-ba6c-5d633a46708b-01a26356-26a8-75e5-a11d-c8f146f6afda.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796962962198-1c904ea3-2f97-4ed7-ba6c-5d633a46708b-01a26356-26a8-75e5-a11d-c8f146f6afda.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-11T04:22:02.613842+00:00",
+        "updatedAt": "2026-12-11T04:22:43.153286+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a26460-abb0-7d43-94fb-11c294b8c9d4",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26460-b4a2-7887-b698-ec96497984d2",
+        "role": "user",
+        "parentMessageIds": [
+          "01a26356-26a8-75e5-a11d-c8f146f6afda"
+        ],
+        "content": "Одень правую девушку в наряд левой девушки. И такую же позу",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796980384043-b7c234a7-8c57-4301-b30d-4cd3e7e1d10c-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg",
+            "contentType": "image/jpeg",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796980384043-b7c234a7-8c57-4301-b30d-4cd3e7e1d10c-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-11T09:13:09.04955+00:00",
+        "updatedAt": "2026-12-11T09:13:09.04955+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a26460-abb2-79e6-aac3-c0522d821b5b",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26460-b4a2-7887-b698-ec96497984d2",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a26460-abb0-7d43-94fb-11c294b8c9d4"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796980427820-661a40da-0543-4401-8a42-755ab6cf0c87-01a26460-abb2-79e6-aac3-c0522d821b5b.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796980427820-661a40da-0543-4401-8a42-755ab6cf0c87-01a26460-abb2-79e6-aac3-c0522d821b5b.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-11T09:13:09.059513+00:00",
+        "updatedAt": "2026-12-11T09:13:48.920158+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a26462-5476-70c6-86a4-7f0f0d5c809e",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26462-5e08-7243-b8d6-b854bfb403a6",
+        "role": "user",
+        "parentMessageIds": [
+          "01a26460-abb2-79e6-aac3-c0522d821b5b"
+        ],
+        "content": "Поставь правую девушку в позу левой девушки. Но наряд не меняй",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796980493461-3f36fc23-734d-40f3-ab27-14bc5fd4718a-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg",
+            "contentType": "image/jpeg",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796980493461-3f36fc23-734d-40f3-ab27-14bc5fd4718a-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-11T09:14:57.935528+00:00",
+        "updatedAt": "2026-12-11T09:14:57.935528+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a26462-7614-7cb4-b003-21ab89cd3104",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26462-7f4d-740c-b281-3cedd105a52a",
+        "role": "user",
+        "parentMessageIds": [
+          "01a26462-5476-70c6-86a4-7f0f0d5c809e"
+        ],
+        "content": "Поставь правую девушку в позу левой девушки. Но наряд не меняй",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796980493461-3f36fc23-734d-40f3-ab27-14bc5fd4718a-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg",
+            "contentType": "image/jpeg",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796980493461-3f36fc23-734d-40f3-ab27-14bc5fd4718a-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-11T09:15:06.472262+00:00",
+        "updatedAt": "2026-12-11T09:15:06.472262+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a26462-9eec-72aa-a526-c47f7b8020b4",
+        "evaluationSessionId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+        "evaluationId": "01a26462-a710-7195-8d93-4b95a06d0ba4",
+        "role": "user",
+        "parentMessageIds": [
+          "01a26462-7614-7cb4-b003-21ab89cd3104"
+        ],
+        "content": "Поставь правую девушку в позу левой девушки",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796980493461-3f36fc23-734d-40f3-ab27-14bc5fd4718a-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg",
+            "contentType": "image/jpeg",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796980493461-3f36fc23-734d-40f3-ab27-14bc5fd4718a-gxxIdPXVHNu23WKs0mcM2Zb_g7inNFZkRildN5ulILs.jpg"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-11T09:15:16.631676+00:00",
+        "updatedAt": "2026-12-11T09:15:16.631676+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      }
+    ],
+    "maskedEvaluations": [
+      {
+        "id": "01a26356-3068-78d5-8a4e-a97c603e9393",
+        "modality": "image",
+        "arenaId": "c04266ed-61d5-4613-b9eb-24a991ae17db",
+        "metadata": null
+      },
+      {
+        "id": "01a26353-9d20-7add-ba45-c5e758b5ff28",
+        "modality": "image",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207",
+        "metadata": null
+      },
+      {
+        "id": "01a26460-b4a2-7887-b698-ec96497984d2",
+        "modality": "image",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207",
+        "metadata": null
+      },
+      {
+        "id": "01a26462-a710-7195-8d93-4b95a06d0ba4",
+        "modality": "image",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207",
+        "metadata": null
+      },
+      {
+        "id": "01a26462-7f4d-740c-b281-3cedd105a52a",
+        "modality": "image",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207",
+        "metadata": null
+      },
+      {
+        "id": "01a26462-5e08-7243-b8d6-b854bfb403a6",
+        "modality": "image",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207",
+        "metadata": null
+      }
+    ],
+    "pairwiseFeedbacks": [],
+    "pointwiseFeedbacks": [],
+    "revealedModels": [
+      {
+        "id": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "organization": "boss-bandit",
+        "provider": "boss-bandit",
+        "publicName": "Max",
+        "displayName": "Max",
+        "capabilities": {
+          "inputCapabilities": {
+            "text": true,
+            "image": {
+              "requiresUpload": false,
+              "multipleImages": true
+            }
+          },
+          "outputCapabilities": {
+            "text": true,
+            "web": true,
+            "image": {
+              "aspectRatios": [
+                "1:1"
+              ]
+            },
+            "search": true
+          }
+        },
+        "userSelectable": true,
+        "premium": false
+      }
+    ]
+  }
+}

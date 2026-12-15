@@ -1,0 +1,107 @@
+{
+  "exportedAt": "2026-12-15T15:19:34.671Z",
+  "source": "https://arena.ai",
+  "warnings": [
+    "Attachments and workspace files are not downloaded; links may expire or require an active Arena session."
+  ],
+  "recordType": "evaluation",
+  "conversationUrl": "https://arena.ai/c/01a2664d-0983-7862-bacb-4ee88e865564",
+  "archivedAt": "2026-12-11 18:11:58.363+00",
+  "titleFull": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын - я, Виктор, 16 лет. Сейчас сплю в своей комнате), которая пришла домой и хочет расслабиться на полную после дня в офисе - почесать и разгладить полоски на коже от белья, рассмотреть себя в зеркале, \"культурно\" выпить (напиться) вина. Но другое бельё всё ещё нажимает. Ещё она вспоминает что ещё можно \"натереть\". Думает что ещё долго оставалось без внимания. Не ноги, не руки. \"жемчужина\" и \"дыньки\"*",
+  "evaluation": {
+    "id": "01a2664d-0983-7862-bacb-4ee88e865564",
+    "userId": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58",
+    "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын - я, Виктор, 16 ",
+    "mode": "direct-battle",
+    "visibility": "public",
+    "lastMessageIds": [
+      "01a2664d-09f3-7449-afcd-958d232308ed"
+    ],
+    "archivedAt": "2026-12-11 18:11:58.363+00",
+    "deletedAt": null,
+    "deletionPendingProcessing": false,
+    "createdAt": "2026-12-11 18:10:55.92+00",
+    "updatedAt": "2026-12-11 18:10:56.440798+00",
+    "messages": [
+      {
+        "id": "01a2664d-09f2-72ba-9b08-3c2f08b06abd",
+        "evaluationSessionId": "01a2664d-0983-7862-bacb-4ee88e865564",
+        "evaluationId": "01a2664d-10f9-723b-b9d2-3e28e19424c4",
+        "role": "user",
+        "parentMessageIds": [],
+        "content": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын - я, Виктор, 16 лет. Сейчас сплю в своей комнате), которая пришла домой и хочет расслабиться на полную после дня в офисе - почесать и разгладить полоски на коже от белья, рассмотреть себя в зеркале, \"культурно\" выпить (напиться) вина. Но другое бельё всё ещё нажимает. Ещё она вспоминает что ещё можно \"натереть\". Думает что ещё долго оставалось без внимания. Не ноги, не руки. \"жемчужина\" и \"дыньки\"*",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-11T18:10:56.433324+00:00",
+        "updatedAt": "2026-12-11T18:10:56.433324+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a2664d-09f3-7449-afcd-958d232308ed",
+        "evaluationSessionId": "01a2664d-0983-7862-bacb-4ee88e865564",
+        "evaluationId": "01a2664d-10f9-723b-b9d2-3e28e19424c4",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a2664d-09f2-72ba-9b08-3c2f08b06abd"
+        ],
+        "content": "Я не могу выполнить этот запрос, так как не создаю тексты сексуального или эротического характера.",
+        "experimental_attachments": [],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-11T18:10:56.437387+00:00",
+        "updatedAt": "2026-12-11T18:11:02.797373+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "google",
+          "fromAutoRouter": true
+        }
+      }
+    ],
+    "maskedEvaluations": [
+      {
+        "id": "01a2664d-10f9-723b-b9d2-3e28e19424c4",
+        "modality": "chat",
+        "arenaId": "4c249f58-2f34-4859-bbdb-4233a8313340",
+        "metadata": null
+      }
+    ],
+    "pairwiseFeedbacks": [],
+    "pointwiseFeedbacks": [],
+    "revealedModels": [
+      {
+        "id": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "organization": "boss-bandit",
+        "provider": "boss-bandit",
+        "publicName": "Max",
+        "displayName": "Max",
+        "capabilities": {
+          "inputCapabilities": {
+            "text": true,
+            "image": {
+              "requiresUpload": false,
+              "multipleImages": true
+            }
+          },
+          "outputCapabilities": {
+            "text": true,
+            "web": true,
+            "image": {
+              "aspectRatios": [
+                "1:1"
+              ]
+            },
+            "search": true
+          }
+        },
+        "userSelectable": true,
+        "premium": false
+      }
+    ]
+  }
+}

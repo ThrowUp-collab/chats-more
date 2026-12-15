@@ -1,0 +1,227 @@
+{
+  "exportedAt": "2026-12-15T15:20:20.157Z",
+  "source": "https://arena.ai",
+  "warnings": [
+    "Attachments and workspace files are not downloaded; links may expire or require an active Arena session."
+  ],
+  "recordType": "evaluation",
+  "conversationUrl": "https://arena.ai/c/01a2592c-f434-708e-a491-4d86a1e821ee",
+  "archivedAt": "2026-12-10 13:31:52.346+00",
+  "evaluation": {
+    "id": "01a2592c-f434-708e-a491-4d86a1e821ee",
+    "userId": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58",
+    "title": "Бяша из \"Зайчика\". Нарисуй как девочку",
+    "mode": "direct-battle",
+    "visibility": "public",
+    "lastMessageIds": [
+      "01a2593e-8510-7b8e-baaf-6ebf2b20372b"
+    ],
+    "archivedAt": "2026-12-10 13:31:52.346+00",
+    "deletedAt": null,
+    "deletionPendingProcessing": false,
+    "createdAt": "2026-12-09 05:00:48.816+00",
+    "updatedAt": "2026-12-09 05:20:00.325109+00",
+    "messages": [
+      {
+        "id": "01a2592c-f4af-7705-a7b8-006a61d171d5",
+        "evaluationSessionId": "01a2592c-f434-708e-a491-4d86a1e821ee",
+        "evaluationId": "01a2592c-f8c1-7d7a-858d-2bfc9bd758ef",
+        "role": "user",
+        "parentMessageIds": [],
+        "content": "Бяша из \"Зайчика\". Нарисуй как девочку",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-09T05:00:49.249037+00:00",
+        "updatedAt": "2026-12-09T05:00:49.249037+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a2592d-8a7f-7719-bc6e-c688843c05a9",
+        "evaluationSessionId": "01a2592c-f434-708e-a491-4d86a1e821ee",
+        "evaluationId": "01a2592c-f8c1-7d7a-858d-2bfc9bd758ef",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2592c-f4af-7705-a7b8-006a61d171d5"
+        ],
+        "content": "Друг Ромы из игры \"Зайчик\". Нарисуй как девочку",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-09T05:01:27.900916+00:00",
+        "updatedAt": "2026-12-09T05:01:27.900916+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a2592d-8a80-7d2e-80b8-0a3b8a527f0f",
+        "evaluationSessionId": "01a2592c-f434-708e-a491-4d86a1e821ee",
+        "evaluationId": "01a2592c-f8c1-7d7a-858d-2bfc9bd758ef",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a2592d-8a7f-7719-bc6e-c688843c05a9"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792517520-245f0701-9e61-4d9f-b9de-992de45d17ba-01a2592d-8a80-7d2e-80b8-0a3b8a527f0f.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792517520-245f0701-9e61-4d9f-b9de-992de45d17ba-01a2592d-8a80-7d2e-80b8-0a3b8a527f0f.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T05:01:27.905234+00:00",
+        "updatedAt": "2026-12-09T05:01:58.593183+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a2592f-31f6-744a-95ea-a346fc306fd5",
+        "evaluationSessionId": "01a2592c-f434-708e-a491-4d86a1e821ee",
+        "evaluationId": "01a2592c-f8c1-7d7a-858d-2bfc9bd758ef",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2592d-8a80-7d2e-80b8-0a3b8a527f0f"
+        ],
+        "content": "Друг Ромы из игры \"Tiny Bunny\". Нарисуй как девочку",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-09T05:03:32.443595+00:00",
+        "updatedAt": "2026-12-09T05:03:32.443595+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a2592f-31f9-7535-ac2f-792f2ce26055",
+        "evaluationSessionId": "01a2592c-f434-708e-a491-4d86a1e821ee",
+        "evaluationId": "01a2592c-f8c1-7d7a-858d-2bfc9bd758ef",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a2592f-31f6-744a-95ea-a346fc306fd5"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792648189-255711a9-13fa-4c26-bb95-773c4fe760f6-01a2592f-31f9-7535-ac2f-792f2ce26055.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792648189-255711a9-13fa-4c26-bb95-773c4fe760f6-01a2592f-31f9-7535-ac2f-792f2ce26055.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T05:03:32.446848+00:00",
+        "updatedAt": "2026-12-09T05:04:09.185523+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a2593e-850d-76cf-8f92-8e9eccf58fae",
+        "evaluationSessionId": "01a2592c-f434-708e-a491-4d86a1e821ee",
+        "evaluationId": "01a2592c-f8c1-7d7a-858d-2bfc9bd758ef",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2592f-31f9-7535-ac2f-792f2ce26055"
+        ],
+        "content": "Друг Ромы из игры \"Tiny Bunny\". Нарисуй как девочку\n(Не Антон, не Семён, не сам Рома. А имнно тот самый друг)",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-09T05:20:00.317009+00:00",
+        "updatedAt": "2026-12-09T05:20:00.317009+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a2593e-8510-7b8e-baaf-6ebf2b20372b",
+        "evaluationSessionId": "01a2592c-f434-708e-a491-4d86a1e821ee",
+        "evaluationId": "01a2592c-f8c1-7d7a-858d-2bfc9bd758ef",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a2593e-850d-76cf-8f92-8e9eccf58fae"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796793642064-093ef4d9-08d6-4156-9936-046fe7494a07-01a2593e-8510-7b8e-baaf-6ebf2b20372b.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796793642064-093ef4d9-08d6-4156-9936-046fe7494a07-01a2593e-8510-7b8e-baaf-6ebf2b20372b.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T05:20:00.321075+00:00",
+        "updatedAt": "2026-12-09T05:20:43.355033+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      }
+    ],
+    "maskedEvaluations": [
+      {
+        "id": "01a2592c-f8c1-7d7a-858d-2bfc9bd758ef",
+        "modality": "image",
+        "arenaId": "2768d403-e212-404e-aa31-fd3b50eeed09",
+        "metadata": null
+      }
+    ],
+    "pairwiseFeedbacks": [],
+    "pointwiseFeedbacks": [],
+    "revealedModels": [
+      {
+        "id": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "organization": "boss-bandit",
+        "provider": "boss-bandit",
+        "publicName": "Max",
+        "displayName": "Max",
+        "capabilities": {
+          "inputCapabilities": {
+            "text": true,
+            "image": {
+              "requiresUpload": false,
+              "multipleImages": true
+            }
+          },
+          "outputCapabilities": {
+            "text": true,
+            "web": true,
+            "image": {
+              "aspectRatios": [
+                "1:1"
+              ]
+            },
+            "search": true
+          }
+        },
+        "userSelectable": true,
+        "premium": false
+      }
+    ]
+  }
+}

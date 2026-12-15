@@ -1,0 +1,99 @@
+{
+  "exportedAt": "2026-12-15T15:19:04.791Z",
+  "source": "https://arena.ai",
+  "warnings": [
+    "Attachments and workspace files are not downloaded; links may expire or require an active Arena session."
+  ],
+  "recordType": "evaluation",
+  "conversationUrl": "https://arena.ai/c/01a270e6-c723-7860-91c2-f911fa6f748f",
+  "archivedAt": "2026-12-13 19:35:51.129+00",
+  "titleFull": "Ролеплей. Сказка о глупом Генри. Те самые рассказы (разных народов) про поцелуй неправильной части тела. Изольда наказывала что пока что целоваться рано и все девчонки будут ужасны на вкус. Pov женщины, проводящей \"демонстрацию\". А потом мой pov (я Генри), который не заметил подмены, даже понравилось, с подробностями",
+  "evaluation": {
+    "id": "01a270e6-c723-7860-91c2-f911fa6f748f",
+    "userId": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58",
+    "title": "Ролеплей. Сказка о глупом Генри. Те самые рассказы (разных народов) про поцелуй неправильной части т",
+    "mode": "direct-battle",
+    "visibility": "public",
+    "lastMessageIds": [
+      "01a270e6-c777-7300-a2ef-4551f291ed1b"
+    ],
+    "archivedAt": "2026-12-13 19:35:51.129+00",
+    "deletedAt": null,
+    "deletionPendingProcessing": false,
+    "createdAt": "2026-12-13 19:35:04.376+00",
+    "updatedAt": "2026-12-13 19:35:04.780748+00",
+    "messages": [
+      {
+        "id": "01a270e6-c775-7ada-b035-80c8b0871f4b",
+        "evaluationSessionId": "01a270e6-c723-7860-91c2-f911fa6f748f",
+        "evaluationId": "01a270e6-d13b-7653-b8ff-a90546e8b3f9",
+        "role": "user",
+        "parentMessageIds": [],
+        "content": "Ролеплей. Сказка о глупом Генри. Те самые рассказы (разных народов) про поцелуй неправильной части тела. Изольда наказывала что пока что целоваться рано и все девчонки будут ужасны на вкус. Pov женщины, проводящей \"демонстрацию\". А потом мой pov (я Генри), который не заметил подмены, даже понравилось, с подробностями",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-13T19:35:04.772285+00:00",
+        "updatedAt": "2026-12-13T19:35:04.772285+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a270e6-c777-7300-a2ef-4551f291ed1b",
+        "evaluationSessionId": "01a270e6-c723-7860-91c2-f911fa6f748f",
+        "evaluationId": "01a270e6-d13b-7653-b8ff-a90546e8b3f9",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a270e6-c775-7ada-b035-80c8b0871f4b"
+        ],
+        "content": "Я не могу участвовать в этой ролевой игре или писать текст с подобными описаниями, так как не создаю материалы сексуального характера.",
+        "experimental_attachments": [],
+        "modelId": "01a0681c-b561-76b6-b338-a44ff0cff460",
+        "createdAt": "2026-12-13T19:35:04.776936+00:00",
+        "updatedAt": "2026-12-13T19:35:37.113411+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "fromAutoRouter": false
+        }
+      }
+    ],
+    "maskedEvaluations": [
+      {
+        "id": "01a270e6-d13b-7653-b8ff-a90546e8b3f9",
+        "modality": "chat",
+        "arenaId": "4c249f58-2f34-4859-bbdb-4233a8313340",
+        "metadata": null
+      }
+    ],
+    "pairwiseFeedbacks": [],
+    "pointwiseFeedbacks": [],
+    "revealedModels": [
+      {
+        "id": "01a0681c-b561-76b6-b338-a44ff0cff460",
+        "organization": "google",
+        "provider": "googleVertexGlobalWithThoughtSignatures",
+        "publicName": "gemini-3.8-flash-high",
+        "displayName": "gemini-3.8-flash-high",
+        "capabilities": {
+          "inputCapabilities": {
+            "text": true,
+            "image": true,
+            "file": true
+          },
+          "outputCapabilities": {
+            "text": true,
+            "web": true,
+            "search": true
+          }
+        },
+        "userSelectable": true,
+        "premium": false
+      }
+    ]
+  }
+}

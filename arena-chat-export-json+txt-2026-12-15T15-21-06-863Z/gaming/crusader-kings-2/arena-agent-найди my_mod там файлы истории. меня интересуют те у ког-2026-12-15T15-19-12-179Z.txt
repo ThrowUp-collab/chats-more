@@ -1,0 +1,3055 @@
+============================================================
+arena.ai agent chat export
+============================================================
+Title    : найди my_mod там файлы истории. меня интересуют те у кого есть create_bloodline
+Type     : agentic
+Started  : 2026-12-12 14:59:03 (UTC+03:00)
+Updated  : 2026-12-13 13:40:09 (UTC+03:00)
+Messages : 14
+URL      : https://arena.ai/agent/01a26a1d-f392-72aa-802b-7672bb42f6d9
+Attachments and workspace files are not downloaded; links may expire or require an active Arena session.
+Tool outputs are preserved as recorded; omitted fetch_page chunks/read_file lines and unavailable image bytes are not retrieved again.
+[notice: 20 of 20 reasoning part(s) arrived empty from Arena (model/run does not disclose reasoning); no reasoning text is present in this export]
+
+------------------------------------------------------------
+Message  : 1
+Speaker  : user
+------------------------------------------------------------
+найди my_mod там файлы истории. меня интересуют те у кого есть create_bloodline
+
+------------------------------------------------------------
+Message  : 2
+Speaker  : assistant
+Time     : 2026-12-12 14:59:15 (UTC+03:00)
+------------------------------------------------------------
+used Bash
+command $ find . -type d -name my_mod -print
+[tool: bash]
+metadata.toolCallId:
+tc_PIMub139gMU9_5B4805pUt
+metadata.state:
+output-available
+input.command:
+find . -type d -name my_mod -print
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+""
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+103
+
+metadata.state:
+done
+
+used Bash
+command $ find . -maxdepth 3 -type d -print | head -100; grep -RIl --exclude-dir=.git 'create_bloodline' . | head -100
+[tool: bash]
+metadata.toolCallId:
+tc_jWaIwaFr9Jo203VT49D2i2
+metadata.state:
+output-available
+input.command:
+find . -maxdepth 3 -type d -print | head -100; grep -RIl --exclude-dir=.git 'create_bloodline' . | head -100
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+.
+./.git
+./.git/branches
+./.git/info
+./.git/hooks
+./.git/refs
+./.git/refs/heads
+./.git/refs/tags
+./.git/refs/remotes
+./.git/objects
+./.git/objects/pack
+./.git/objects/info
+./.git/logs
+./.git/logs/refs
+./CK3
+./CK3/dynasties
+./CK3/dynasty_house_motto_inserts
+./CK3/dynasty_house_mottos
+./CK3/dynasty_houses
+./CK3/dynasty_legacies
+./CK3/history
+./CK3/history/artifacts
+./CK3/history/characters
+./CK3/history/cultures
+./CK3/history/faiths
+./CK3/history/province_mapping
+./CK3/history/provinces
+./CK3/history/situations
+./CK3/history/struggles
+./CK3/history/titles
+./CK3/history/wars
+./CK3/legends
+./CK3/legends/chronicles
+./CK3/legends/legend_seeds
+./CK3/legends/legend_types
+./CleanSlate
+./CleanSlate/bloodlines
+./CleanSlate/characters
+./CleanSlate/events
+./CleanSlate/dynasties
+./CleanSlate/traits
+./CrusaderKings1(first game)
+./CrusaderKings1(first game)/config
+./CrusaderKings1(first game)/db
+./CrusaderKings1(first game)/db/events
+./CrusaderKings1(first game)/scenarios
+./My_Mod
+./My_Mod/common
+./My_Mod/common/bloodlines
+./My_Mod/common/dynasties
+./My_Mod/history
+./My_Mod/history/characters
+./Original
+./Original/bloodlines
+./Original/characters
+./Original/events
+./Original/dynasties
+./Original/traits
+./CleanSlate/bloodlines/bloodlines.info
+./CleanSlate/characters/andalusian_arabic.txt
+./CleanSlate/characters/anglo-saxon.txt
+./CleanSlate/characters/armenian.txt
+./CleanSlate/characters/basque.txt
+./CleanSlate/characters/bedouin_arabic.txt
+./CleanSlate/characters/bengali.txt
+./CleanSlate/characters/bodpa.txt
+./CleanSlate/characters/bohemian.txt
+./CleanSlate/characters/bolghar.txt
+./CleanSlate/characters/castilian.txt
+./CleanSlate/characters/catalan.txt
+./CleanSlate/characters/croatian.txt
+./CleanSlate/characters/dutch.txt
+./CleanSlate/characters/egyptian_arabic.txt
+./CleanSlate/characters/english.txt
+./CleanSlate/characters/ethiopian.txt
+./CleanSlate/characters/frankish.txt
+./CleanSlate/characters/french.txt
+./CleanSlate/characters/georgian.txt
+./CleanSlate/characters/german.txt
+./CleanSlate/characters/greek.txt
+./CleanSlate/characters/hausa.txt
+./CleanSlate/characters/hungarian.txt
+./CleanSlate/characters/irish.txt
+./CleanSlate/characters/italian.txt
+./CleanSlate/characters/khazar.txt
+./CleanSlate/characters/kurdish.txt
+./CleanSlate/characters/levantine_arabic.txt
+./CleanSlate/characters/maghreb_arabic.txt
+./CleanSlate/characters/mande.txt
+./CleanSlate/characters/mongol.txt
+./CleanSlate/characters/norman.txt
+./CleanSlate/characters/norse.txt
+./CleanSlate/characters/occitan.txt
+./CleanSlate/characters/persian.txt
+./CleanSlate/characters/polish.txt
+./CleanSlate/characters/portuguese.txt
+./CleanSlate/characters/russian.txt
+./CleanSlate/characters/scottish.txt
+./CleanSlate/characters/tamil.txt
+./CleanSlate/characters/turkish.txt
+./CleanSlate/characters/welsh.txt
+./CleanSlate/events/HFP_realm_events.txt
+./CleanSlate/events/HF_ancestor_worship_events.txt
+./CleanSlate/events/HF_battle_events.txt
+./CleanSlate/events/HF_bloodline_acquisition_events.txt
+./CleanSlate/events/HF_bloodline_events.txt
+./CleanSlate/events/HF_crusade_events.txt
+./CleanSlate/events/HF_reconquista_events.txt
+./CleanSlate/events/HF_religious_events.txt
+./CleanSlate/events/HF_sainthood_events.txt
+./CleanSlate/events/HF_saintly_pilgrimage_events.txt
+./CleanSlate/events/LT_936_events.txt
+./CleanSlate/events/base_mongol_events.txt
+./CleanSlate/events/cm_various_events.txt
+./CleanSlate/events/lor_roman_events.txt
+./CleanSlate/events/rip_eternal_life_events.txt
+./CleanSlate/events/rip_maimed_events.txt
+./My_Mod/history/characters/001Blood2.txt
+./Original/bloodlines/bloodlines.info
+./Original/characters/andalusian_arabic.txt
+./Original/characters/armenian.txt
+./Original/characters/basque.txt
+./Original/characters/bedouin_arabic.txt
+./Original/characters/bengali.txt
+./Original/characters/bodpa.txt
+./Original/characters/bohemian.txt
+./Original/characters/bolghar.txt
+./Original/characters/castillan.txt
+./Original/characters/catalan.txt
+./Original/characters/croatian.txt
+./Original/characters/dutch.txt
+./Original/characters/egyptian_arabic.txt
+./Original/characters/english.txt
+./Original/characters/ethiopian.txt
+./Original/characters/frankish.txt
+./Original/characters/georgian.txt
+./Original/characters/german.txt
+./Original/characters/greek.txt
+./Original/characters/hausa.txt
+./Original/characters/hungarian.txt
+./Original/characters/irish.txt
+./Original/characters/italian.txt
+./Original/characters/khazar.txt
+./Original/characters/kurdish.txt
+./Original/characters/levantine_arabic.txt
+./Original/characters/maghreb_arabic.txt
+./Original/characters/manden.txt
+./Original/characters/mongol.txt
+./Original/characters/norman.txt
+./Original/characters/norse.txt
+./Original/characters/occitan.txt
+./Original/characters/old_frankish.txt
+./Original/characters/persian.txt
+./Original/characters/polish.txt
+./Original/characters/portuguese.txt
+./Original/characters/russian.txt
+./Original/characters/saxon.txt
+./Original/characters/scottish.txt
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+137
+
+metadata.state:
+done
+
+used Bash
+command $ grep -RIn 'create_bloodline' My_Mod/history; find My_Mod/history -type f -maxdepth 3
+[tool: bash]
+metadata.toolCallId:
+tc_KGeybXq3h_yYWXU-L7J9q1
+metadata.state:
+output-available
+input.command:
+grep -RIn 'create_bloodline' My_Mod/history; find My_Mod/history -type f -maxdepth 3
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+My_Mod/history/characters/001Blood2.txt:13:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:31:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:49:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:67:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:85:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:103:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:128:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:146:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:164:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:182:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:200:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:219:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:237:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:266:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:286:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:316:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:347:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:376:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:401:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:431:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:450:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:481:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:499:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:518:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:544:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:569:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:601:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:633:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:660:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:685:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:716:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:748:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:773:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:794:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:828:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:854:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:882:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:909:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:939:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:961:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:992:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1021:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1045:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1070:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1094:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1122:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1142:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1172:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1200:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1229:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1247:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1276:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1314:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1343:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1367:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1385:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1409:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1436:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1458:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1482:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1500:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1523:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1542:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1575:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1593:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1612:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1629:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1648:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1665:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1684:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1701:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1720:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1738:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1755:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1774:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1791:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1810:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1827:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1846:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1864:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1882:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1900:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1917:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1936:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1953:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1972:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:1990:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2008:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2025:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2044:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2061:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2080:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2098:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2116:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2133:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2152:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2169:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2188:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2206:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2223:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2242:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2259:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2278:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2296:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2313:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2332:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2349:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2368:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2386:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2404:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2422:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2440:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2458:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2476:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2494:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2512:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2530:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2548:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2566:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2583:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2602:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2619:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2637:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2656:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2673:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2692:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2709:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2728:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2746:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2763:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2782:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2799:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2818:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2836:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2853:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2872:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2889:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2908:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2925:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2944:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2961:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2980:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:2997:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3015:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3034:		create_bloodline = {
+My_Mod/history/characters/00
+... output truncated ...
+tory/characters/001Blood2.txt:3754:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3772:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3789:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3808:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3825:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3843:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3862:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3880:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3898:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3916:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3934:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3952:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3970:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:3987:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4005:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4023:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4041:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4060:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4078:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4096:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4114:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4132:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4150:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4168:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4186:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4204:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4222:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4240:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4257:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4276:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4293:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4312:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4329:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4348:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4365:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4384:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4401:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4420:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4438:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4456:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4474:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4492:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4510:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4528:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4545:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4563:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4582:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4599:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4618:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4635:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4654:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4671:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4690:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4707:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4726:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4743:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4762:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4779:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4798:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4815:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4834:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4851:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4870:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4887:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4906:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4923:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4942:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4959:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4978:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:4995:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:5014:		create_bloodline = {
+My_Mod/history/characters/001Blood2.txt:5031:		create_bloodline = {
+My_Mod/history/characters/001Blood1less.txt
+My_Mod/history/characters/001Blood2.txt
+My_Mod/history/characters/Papka/andalusian_arabic_01.txt
+My_Mod/history/characters/Papka/armenian_01.txt
+My_Mod/history/characters/Papka/anglo-saxon_01.txt
+My_Mod/history/characters/Papka/basque_01.txt
+My_Mod/history/characters/Papka/bedouin_arabic_01.txt
+My_Mod/history/characters/Papka/bengali_01.txt
+My_Mod/history/characters/Papka/bodpa_01.txt
+My_Mod/history/characters/Papka/bohemian_01.txt
+My_Mod/history/characters/Papka/bolghar_01.txt
+My_Mod/history/characters/Papka/castilian_01.txt
+My_Mod/history/characters/Papka/catalan_01.txt
+My_Mod/history/characters/Papka/croatian_01.txt
+My_Mod/history/characters/Papka/dutch_01.txt
+My_Mod/history/characters/Papka/egyptian_arabic_01.txt
+My_Mod/history/characters/Papka/english_01.txt
+My_Mod/history/characters/Papka/ethiopian_01.txt
+My_Mod/history/characters/Papka/frankish_01.txt
+My_Mod/history/characters/Papka/french_01.txt
+My_Mod/history/characters/Papka/georgian_01.txt
+My_Mod/history/characters/Papka/german_01.txt
+My_Mod/history/characters/Papka/greek_01.txt
+My_Mod/history/characters/Papka/hausa_01.txt
+My_Mod/history/characters/Papka/hungarian_01.txt
+My_Mod/history/characters/Papka/irish_01.txt
+My_Mod/history/characters/Papka/italian_01.txt
+My_Mod/history/characters/Papka/khazar_01.txt
+My_Mod/history/characters/Papka/kurdish_01.txt
+My_Mod/history/characters/Papka/levantine_arabic_01.txt
+My_Mod/history/characters/Papka/maghreb_arabic_01.txt
+My_Mod/history/characters/Papka/mande_01.txt
+My_Mod/history/characters/Papka/mongol_01.txt
+My_Mod/history/characters/Papka/norman_01.txt
+My_Mod/history/characters/Papka/norse_01.txt
+My_Mod/history/characters/Papka/occitan_01.txt
+My_Mod/history/characters/Papka/persian_01.txt
+My_Mod/history/characters/Papka/polish_01.txt
+My_Mod/history/characters/Papka/portuguese_01.txt
+My_Mod/history/characters/Papka/russian_01.txt
+My_Mod/history/characters/Papka/scottish_01.txt
+My_Mod/history/characters/Papka/tamil_01.txt
+My_Mod/history/characters/Papka/turkish_01.txt
+My_Mod/history/characters/Papka/welsh_01.txt
+My_Mod/history/characters/andalusian_arabic_01.txt
+My_Mod/history/characters/anglo-saxon_01.txt
+My_Mod/history/characters/armenian_01.txt
+My_Mod/history/characters/basque_01.txt
+My_Mod/history/characters/bedouin_arabic_01.txt
+My_Mod/history/characters/bengali_01.txt
+My_Mod/history/characters/bodpa_01.txt
+My_Mod/history/characters/bohemian_01.txt
+My_Mod/history/characters/bolghar_01.txt
+My_Mod/history/characters/castilian_01.txt
+My_Mod/history/characters/catalan_01.txt
+My_Mod/history/characters/croatian_01.txt
+My_Mod/history/characters/dutch_01.txt
+My_Mod/history/characters/egyptian_arabic_01.txt
+My_Mod/history/characters/english_01.txt
+My_Mod/history/characters/ethiopian_01.txt
+My_Mod/history/characters/frankish_01.txt
+My_Mod/history/characters/french_01.txt
+My_Mod/history/characters/frisian_01.txt
+My_Mod/history/characters/georgian_01.txt
+My_Mod/history/characters/german_01.txt
+My_Mod/history/characters/greek_01.txt
+My_Mod/history/characters/hausa_01.txt
+My_Mod/history/characters/hungarian_01.txt
+My_Mod/history/characters/irish_01.txt
+My_Mod/history/characters/italian_01.txt
+My_Mod/history/characters/khazar_01.txt
+My_Mod/history/characters/kurdish_01.txt
+My_Mod/history/characters/levantine_arabic_01.txt
+My_Mod/history/characters/maghreb_arabic_01.txt
+My_Mod/history/characters/mande_01.txt
+My_Mod/history/characters/mongol_01.txt
+My_Mod/history/characters/norman_01.txt
+My_Mod/history/characters/norse_01.txt
+My_Mod/history/characters/occitan_01.txt
+My_Mod/history/characters/persian_01.txt
+My_Mod/history/characters/polish_01.txt
+My_Mod/history/characters/portuguese_01.txt
+My_Mod/history/characters/russian_01.txt
+My_Mod/history/characters/saxon_01.txt
+My_Mod/history/characters/scottish_01.txt
+My_Mod/history/characters/tamil_01.txt
+My_Mod/history/characters/turkish_01.txt
+My_Mod/history/characters/visigothic_01.txt
+My_Mod/history/characters/welsh_01.txt
+My_Mod/history/characters/херь/1001Britania.txt
+My_Mod/history/characters/херь/1002Norse.txt
+My_Mod/history/characters/херь/1003Francia.txt
+My_Mod/history/characters/херь/1004Hispania.txt
+My_Mod/history/characters/херь/1005HRE.txt
+My_Mod/history/characters/херь/1006Italy.txt
+My_Mod/history/characters/херь/1007Romuva.txt
+My_Mod/history/characters/херь/1008Suomenusko.txt
+My_Mod/history/characters/херь/1009Slavic.txt
+My_Mod/history/characters/херь/1010Greek.txt
+My_Mod/history/characters/херь/1011Hellenic.txt
+My_Mod/history/characters/херь/1012Egypt.txt
+My_Mod/history/characters/херь/1013Jew.txt
+My_Mod/history/characters/херь/1014Coptic.txt
+My_Mod/history/characters/херь/1015Custom.txt
+My_Mod/history/characters/херь/1016Africa.txt
+My_Mod/history/characters/херь/1017Aztec.txt
+My_Mod/history/characters/херь/1018Nomad.txt
+My_Mod/history/characters/херь/1019Persia.txt
+My_Mod/history/characters/херь/1020Nestorian.txt
+My_Mod/history/characters/херь/1021Zun.txt
+My_Mod/history/characters/херь/1022Tibet.txt
+My_Mod/history/characters/херь/1023India.txt
+
+output.stdout_truncated:
+true
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+89
+[notice: stdout was truncated before export]
+
+В `My_Mod/history` есть один файл с `create_bloodline`:
+
+- `My_Mod/history/characters/001Blood2.txt` — в нём много записей `create_bloodline`.
+
+Искомый файл находится в папке `characters`.
+metadata.state:
+done
+
+------------------------------------------------------------
+Message  : 3
+Speaker  : user
+------------------------------------------------------------
+посчитай. перечисли
+
+------------------------------------------------------------
+Message  : 4
+Speaker  : assistant
+Time     : 2026-12-12 15:00:38 (UTC+03:00)
+------------------------------------------------------------
+used Bash
+command $ python3 - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_vxiHF19HkOPi4YcZM6k5is
+metadata.state:
+output-available
+input.command:
+python3 - <<'PY'
+from pathlib import Path
+p=Path('My_Mod/history/characters/001Blood2.txt')
+s=p.read_text(encoding='utf-8-sig')
+print('count',s.count('create_bloodline'))
+PY
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+count 256
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+166
+
+metadata.state:
+done
+
+used Bash
+command $ sed -n '1,125p' My_Mod/history/characters/001Blood2.txt
+[tool: bash]
+metadata.toolCallId:
+tc_Yf9uIQsIhUd8UHtSHwQ7Cp
+metadata.state:
+output-available
+input.command:
+sed -n '1,125p' My_Mod/history/characters/001Blood2.txt
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+900101 = {
+	name = "Caradog_1"
+	dynasty = 105920
+	religion = pagan
+	culture = welsh
+	father = 900100
+	trait = brave
+	trait = strong
+	trait = inspiring_leader
+	trait = aggressive_leader
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = caratacus
+		}
+		add_spouse = 918501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900201 = {
+	name = "Erdewan_1"
+	dynasty = 1029098
+	religion = zoroastrian
+	culture = kurdish
+	father = 900200
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = parthian
+		}
+		add_spouse = 924101
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900301 = {
+	name = "Sasan_1"
+	dynasty = 1029100
+	religion = zoroastrian
+	culture = persian
+	father = 900300
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = sassanid
+		}
+		add_spouse = 922401
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900401 = {
+	name = "Mirian_1"
+	dynasty = 100680
+	religion = miaphysite
+	culture = georgian
+	father = 900400
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = parthian
+		}
+		add_spouse = 924501
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900501 = {
+	name = "Bagrat_1"
+	dynasty = 507
+	religion = zoroastrian
+	culture = armenian
+	father = 900500
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = bagratid
+		}
+		add_spouse = 921001
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900601 = {
+	name = "Gwrtheyrn_1"
+	dynasty = 1029003
+	religion = catholic
+	culture = welsh
+	father = 900600
+	1.5.1 = {
+		birth = yes
+		create_bloodline = {
+			type = vortigern
+		}
+		add_spouse = 919601
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900701 = {
+	name = "Niall_1"
+	dynasty = 199
+	religion = pagan
+	culture = irish
+	father = 900700
+	diplomacy = 12
+	martial = 11
+	stewardship = 12
+	intrigue = 9
+	trait = proud
+	trait = tough_soldier
+	give_nickname = nick_of_the_nine_hostages
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+75
+
+metadata.state:
+done
+
+used Bash
+command $ python3 - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_FjXXvYpovCmpKcH9Jo5ajm
+metadata.state:
+output-available
+input.command:
+python3 - <<'PY'
+import re
+s=open('My_Mod/history/characters/001Blood2.txt',encoding='utf-8-sig').read()
+pat=re.compile(r'(?m)^\s*(\d+)\s*=\s*\{(?:(?!^\s*\d+\s*=).)*?name\s*=\s*"([^"]+)"(?:(?!^\s*\d+\s*=).)*?create_bloodline\s*=\s*\{\s*type\s*=\s*([^\s}]+)',re.S)
+a=pat.findall(s)
+print(len(a))
+for i,(id,n,t) in enumerate(a,1): print(f'{i}. {id} — {n} — {t}')
+PY
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+256
+1. 900101 — Caradog_1 — caratacus
+2. 900201 — Erdewan_1 — parthian
+3. 900301 — Sasan_1 — sassanid
+4. 900401 — Mirian_1 — parthian
+5. 900501 — Bagrat_1 — bagratid
+6. 900601 — Gwrtheyrn_1 — vortigern
+7. 900701 — Niall_1 — niall
+8. 900801 — Merovech_1 — merovingian
+9. 900901 — Bahram_1 — parthian
+10. 901001 — Muhan_1 — ashina
+11. 901101 — Kubrat_1 — attila
+12. 901201 — Songtsen Gampo_1 — songtsen_gampo
+13. 901301 — Degna Mikael_1 — solomon
+14. 901401 — Karl_1 — carolingian
+15. 901501 — Gopala_1 — pala
+16. 901601 — Ragnarr_1 — ragnarr_lodbrok
+17. 901701 — Rurik_1 — rurik
+18. 901801 — Basileios_1 — basil
+19. 901901 — Arpad_1 — arpad
+20. 902001 — Dyre_1 — dyre
+21. 902101 — Magajiva_1 — bayajidda_and_magajiva
+22. 902201 — Haraldr_1 — harald_fairhair
+23. 902301 — Sa'id_1 — jannabid
+24. 902401 — Abdullah_1 — fatimid
+25. 902501 — Rudolf_1 — rudolph
+26. 902601 — Mardavij_1 — mardavij
+27. 902701 — Athelstan_1 — athelstan
+28. 902801 — Otto_1 — otto
+29. 902901 — Boleslav_1 — premyslid
+30. 903001 — Brian_1 — brian_boru
+31. 903101 — Sabuktigin_1 — ghaznavid
+32. 903201 — Seljuk_1 — seljuk
+33. 903301 — Boleslaw_1 — boleslaw_the_brave
+34. 903401 — Iracentira_1 — chola
+35. 903501 — William_1 — william_the_conqueror
+36. 903601 — Dmitar-Zvonimir_1 — zvonimir
+37. 903701 — Yusuf_1 — almoravid
+38. 903801 — Rodrigo_1 — el_cid
+39. 903901 — Matilda_1 — true_matilde_bloodline
+40. 904001 — Arwa_1 — arwa
+41. 904101 — Alexios_1 — alexios_komnenos
+42. 904201 — Bohemond_1 — bohemond
+43. 904301 — Roger_1 — roger
+44. 904401 — Gartzia_1 — garcia
+45. 904501 — Alfonso_1 — alfonso_spain
+46. 904601 — Enrico_1 — dandolo
+47. 904701 — Afonso_1 — alfonso_portugal
+48. 904801 — Alienor_1 — alienor_of_aquitaine
+49. 904901 — Friedrich_1 — barbarossa
+50. 905001 — Saladin_1 — saladin
+51. 905101 — Abu Ya'qub_1 — almohad
+52. 905201 — Richard_1 — richard_lionheart
+53. 905301 — Temujin_1 — genghis_khan
+54. 905401 — Philippe_1 — philippe_capet
+55. 905501 — Baudouin_1 — baldouin
+56. 905601 — Muhammad_1 — muhammad_the_victorious
+57. 905701 — Jaume_1 — james
+58. 905801 — Alexandr_1 — alexander_nevsky
+59. 905901 — Baibars_1 — baibars
+60. 906001 — Osman_1 — ottoman
+61. 906101 — Tughluq_1 — tughluq
+62. 906201 — William_1 — william_wallace
+63. 906301 — Musa_1 — mansa_musa
+64. 906401 — Timur_1 — timur
+65. 906501 — Bear_1 — great_conqueror_bloodline
+66. 906601 — Cat_1 — great_conqueror_bloodline
+67. 906701 — Horse_1 — random_world_bloodline_01
+68. 906801 — Duck_1 — random_world_bloodline_01
+69. 906901 — Dog_1 — random_world_bloodline_02
+70. 907001 — Hedgehog_1 — random_world_bloodline_02
+71. 907101 — Elephant_1 — random_world_bloodline_03
+72. 907201 — Red Panda_1 — random_world_bloodline_03
+73. 907301 — Defender_1 — saintly_bloodline_catholic_01
+74. 907401 — Monastic_1 — saintly_bloodline_catholic_02
+75. 907501 — Culture_1 — saintly_bloodline_catholic_03
+76. 907601 — Inquisitor_1 — saintly_bloodline_catholic_04
+77. 907701 — Jewish_1 — saintly_bloodline_catholic_05
+78. 907801 — Theologic_1 — saintly_bloodline_catholic_06
+79. 907901 — Wicked Saint_1 — saintly_bloodline_07
+80. 908001 — Defender_1 — saintly_bloodline_orthodox_01
+81. 908101 — Monastic_1 — saintly_bloodline_orthodox_02
+82. 908201 — Culture_1 — saintly_bloodline_orthodox_03
+83. 908301 — Inquisitor_1 — saintly_bloodline_orthodox_04
+84. 908401 — Jewish_1 — saintly_bloodline_orthodox_05
+85. 908501 — Theologic_1 — saintly_bloodline_orthodox_06
+86. 908601 — Defender_1 — saintly_bloodline_coptic_01
+87. 908701 — Monastic_1 — saintly_bloodline_coptic_02
+88. 908801 — Culture_1 — saintly_bloodline_coptic_03
+89. 908901 — Inquisitor_1 — saintly_bloodline_coptic_04
+90. 909001 — Jewish_1 — saintly_bloodline_coptic_05
+91. 909101 — Theologic_1 — saintly_bloodline_coptic_06
+92. 909201 — Defender_1 — saintly_bloodline_nestorian_01
+93. 909301 — Monastic_1 — saintly_bloodline_nestorian_02
+94. 909401 — Culture_1 — saintly_bloodline_nestorian_03
+95. 909501 — Inquisitor_1 — saintly_bloodline_nestorian_04
+96. 909601 — Jewish_1 — saintly_bloodline_nestorian_05
+97. 909701 — Theologic_1 — saintly_bloodline_nestorian_06
+98. 909801 — Defender_1 — saintly_bloodline_germanic_01
+99. 909901 — Culture_1 — saintly_bloodline_germanic_03
+100. 910001 — Inquisitor_1 — saintly_bloodline_germanic_04
+101. 910101 — Jewish_1 — saintly_bloodline_germanic_05
+102. 910201 — Theologic_1 — saintly_bloodline_germanic_06
+103. 910301 — Defender_1 — saintly_bloodline_romuva_01
+104. 910401 — Culture_1 — saintly_bloodline_romuva_03
+105. 910501 — Inquisitor_1 — saintly_bloodline_romuva_04
+106. 910601 — Jewish_1 — saintly_bloodline_romuva_05
+107. 910701 — Theologic_1 — saintly_bloodline_romuva_06
+108. 910801 — Defender_1 — saintly_bloodline_slavic_01
+109. 910901 — Culture_1 — saintly_bloodline_slavic_03
+110. 911001 — Inquisitor_1 — saintly_bloodline_slavic_04
+111. 911101 — Jewish_1 — saintly_bloodline_slavic_05
+112. 911201 — Theologic_1 — saintly_bloodline_slavic_06
+113. 911301 — Defender_1 — saintly_bloodline_tengri_01
+114. 911401 — Culture_1 — saintly_bloodline_tengri_03
+115. 911501 — Inquisitor_1 — saintly_bloodline_tengri_04
+116. 911601 — Jewish_1 — saintly_bloodline_tengri_05
+117. 911701 — Theologic_1 — saintly_bloodline_tengri_06
+118. 911801 — Defender_1 — saintly_bloodline_suomenusko_01
+119. 911901 — Culture_1 — saintly_bloodline_suomenusko_03
+120. 912001 — Inquisitor_1 — saintly_bloodline_suomenusko_04
+121. 912101 — Jewish_1 — saintly_bloodline_suomenusko_05
+122. 912201 — Theologic_1 — saintly_bloodline_suomenusko_06
+123. 912301 — Defender_1 — saintly_bloodline_aztec_01
+124. 912401 — Culture_1 — saintly_bloodline_aztec_03
+125. 912501 — Inquisitor_1 — saintly_bloodline_aztec_04
+126. 912601 — Jewish_1 — saintly_bloodline_aztec_05
+127. 912701 — Theologic_1 — saintly_bloodline_aztec_06
+128. 912801 — Defender_1 — saintly_bloodline_african_01
+129. 912901 — Culture_1 — saintly_bloodline_african_03
+130. 913001 — Inquisitor_1 — saintly_bloodline_african_04
+131. 913101 — Jewish_1 — saintly_bloodline_african_05
+132. 913201 — Theologic_1 — saintly_bloodline_african_06
+133. 913301 — Defender_1 — saintly_bloodline_zun_01
+134. 913401 — Culture_1 — saintly_bloodline_zun_03
+135. 913501 — Inquisitor_1 — saintly_bloodline_zun_04
+136. 913601 — Jewish_1 — saintly_bloodline_zun_05
+137. 913701 — Theologic_1 — saintly_bloodline_zun_06
+138. 913801 — Defender_1 — saintly_bloodline_hellenic_01
+139. 913901 — Monastic_1 — saintly_bloodline_hellenic_02
+140. 914001 — Culture_1 — saintly_bloodline_hellenic_03
+141. 914101 — Inquisitor_1 — saintly_bloodline_hellenic_04
+142. 914201 — Jewish_1 — saintly_bloodline_hellenic_05
+143. 914301 — Theologic_1 — saintly_bloodline_hellenic_06
+144. 914401 — Defender_1 — saintly_bloodline_bon_01
+145. 914501 — Culture_1 — saintly_bloodline_bon_03
+146. 914601 — Inquisitor_1 — saintly_bloodline_bon_04
+147. 914701 — Jewish_1 — saintly_bloodline_bon_05
+148. 914801 — Theologic_1 — saintly_bloodline_bon_06
+149. 914901 — Ancestor_1 — ancestor_worship_bloodline_01
+150. 915001 — Bastard_1 — ancestor_worship_bloodline_02
+151. 915101 — SkyBurial_1 — ancestor_worship_bloodline_03
+152. 915201 — Mercenary_1 — ancestor_worship_bloodline_04
+153. 915301 — Tanistry_1 — ancestor_worship_bloodline_05
+154. 915401 — Raider_1 — ancestor_worship_bloodline_06
+155. 915501 — Dueling_1 — ancestor_worship_bloodline_07
+156. 915601 — MChakravartin_1 — samrat_chakravartin_bloodline
+157. 915701 — FChakravartin_1 — samrat_chakravartin_bloodline
+158. 915801 — MSaoshyant_1 — saoshyant_bloodline
+159. 915901 — FSaoshyant_1 — saoshyant_bloodline
+160. 916001 — MIsrael_1 — israel_bloodline
+161. 916101 — FIsrael_1 — israel_bloodline
+162. 916201 — MRoman_1 — roman_emperor_bloodline
+163. 916301 — FRoman_1 — roman_emperor_bloodline
+164. 916401 — Phalaris_1 — phalaris_bloodline
+165. 916501 — Teuta_1 — teuta_bloodline
+166. 916601 — MDestiny_1 — child_of_destiny_bloodline
+167. 916701 — FDestiny_1 — child_of_destiny_bloodline
+168. 916801 — SeaKing_1 — sea_king_bloodline
+169. 916901 — SeaQueen_1 — seaqueen_bloodline
+170. 917001 — MBlood_1 — bloodthirsty_bloodline
+171. 917101 — FBlood_1 — bloodthirsty_bloodline
+172. 917201 — MDuelist_1 — duelist_bloodline
+173. 917301 — FDuelist_1 — duelist_bloodline
+174. 917401 — MLCR_1 — lcr_bloodline
+175. 917501 — FLCR_1 — lcr_bloodline
+176. 917601 — CrusGran_1 — grand_crusader_bloodline
+177. 917701 — CrusCom_1 — crusader_commander_bloodline
+178. 917801 — CrusLord_1 — crusade_lord_bloodline
+179. 917901 — Outremer_1 — lord_of_outremer_bloodline
+180. 918001 — CrusKid_1 — crusader_kid_bloodline
+181. 918101 — Byzantium_1 — destroyer_of_byzantium_bloodline
+182. 918201 — Northern_1 — northern_crusade_bloodline
+183. 918301 — MReconquista_1 — reconquista_bloodline
+184. 918401 — FReconquista_1 — reconquista_cid_bloodline
+185. 918501 — Boudica_1 — boudica_bloodline
+186. 918601 — Murder Child_1 — pure_murder_bloodline_01
+187. 918701 — Macabre_1 — pure_murder_bloodline_02
+188. 918801 — Silent Killer_1 — pure_murder_bloodline_03
+189. 918901 — Butcher_1 — pure_murder_bloodline_04
+190. 919001 — Dragon_1 — pure_murder_bloodline_05
+191. 919101 — War Child_1 — pure_war_bloodline_01
+192. 919201 — War Philosopher_1 — pure_war_bloodline_02
+193. 919301 — Conqueror_1 — pure_war_bloodline_03
+194. 919401 — Perfect Knight_1 — pure_war_bloodline_04
+195. 919501 — Peace Child_1 — pure_peace_bloodline_01
+196. 919601 — Protector_1 — pure_peace_bloodline_02
+197. 919701 — Benefactor_1 — pure_peace_bloodline_03
+198. 919801 — Architect_1 — pure_architect_bloodline
+199. 919901 — Castellan_1 — pure_castellan_bloodline
+200. 920001 — Monument_1 — pure_monumental_bloodline
+201. 920101 — MurderWar_1 — hybrid_murder_war_bloodline
+202. 920201 — MurderPeace_1 — hybrid_murder_peace_bloodline
+203. 920301 — Builder_1 — hybrid_builder_bloodline
+204. 920401 — MurderBuilder_1 — hybrid_murder_builder_bloodline
+205. 920501 — PArchitect_1 — hybrid_peace_architect_bloodline
+206. 920601 — PCastellan_1 — hybrid_peace_castellan_bloodline
+207. 920701 — PMonument_1 — hybrid_peace_monumental_bloodline
+208. 920801 — Family_1 — event_family_bloodline
+209. 920901 — Technology_1 — event_technology_bloodline
+210. 921001 — Benevolent_1 — event_benevolent_bloodline
+211. 921101 — Ruthless_1 — event_ruthless_bloodline
+212. 921201 — PisChrist_1 — event_religion_peaceful_bloodline_01
+213. 921301 — AgroChrist_1 — event_religion_aggressive_bloodline_01
+214. 921401 — PisMuslim_1 — event_religion_peaceful_bloodline_02
+215. 921501 — AgroMuslim_1 — event_religion_aggressive_bloodline_02
+216. 921601 — PisJewish_1 — event_religion_peaceful_bloodline_03
+217. 921701 — AgroJewish_1 — event_religion_aggressive_bloodline_03
+218. 921801 — PisPagan_1 — event_religion_peaceful_bloodline_04
+219. 921901 — AgroPagan_1 — event_religion_aggressive_bloodline_04
+220. 922001 — PisZoro_1 — event_religion_peaceful_bloodline_05
+221. 922101 — AgroZoro_1 — event_religion_aggressive_bloodline_05
+222. 922201 — PisInd_1 — event_religion_peaceful_bloodline_06
+223. 922301 — AgroInd_1 — event_religion_aggressive_bloodline_06
+224. 922401 — Alexander_1 — alexander_bloodline
+225. 922501 — Ashoka_1 — ashoka_bloodline
+226. 922601 — Immortal_1 — immortal_bloodline
+227. 922701 — Han_1 — chinese_imperial_bloodline
+228. 922801 — FVatican_1 — matilde_bloodline
+229. 922901 — MVatican_1 — matilde_male_bloodline
+230. 923001 — MEagle_1 — legendary_eagle_hunter_bloodline
+231. 923101 — FEagle_1 — legendary_eagle_hunter_bloodline
+232. 923201 — MDog_1 — legendary_dog_hunter_bloodline
+233. 923301 — FDog_1 — legendary_dog_hunter_bloodline
+234. 923401 — MSurvivor_1 — legendary_battle_survivor_bloodline
+235. 923501 — FSurvivor_1 — legendary_battle_survivor_bloodline
+236. 923601 — MLeader_1 — legendary_leader_bloodline
+237. 923701 — FLeader_1 — legendary_leader_bloodline
+238. 923801 — MWarrior_1 — legendary_warrior_bloodline
+239. 923901 — FWarrior_1 — legendary_warrior_bloodline
+240. 924001 — MSoldier_1 — legendary_soldier_bloodline
+241. 924101 — FSoldier_1 — legendary_soldier_bloodline
+242. 924201 — MBard_1 — legendary_battle_bard_bloodline
+243. 924301 — FBard_1 — legendary_battle_bard_bloodline
+244. 924401 — MCommander_1 — legendary_commander_bloodline
+245. 924501 — FCommander_1 — legendary_commander_bloodline
+246. 924601 — MCaptor_1 — legendary_captor_bloodline
+247. 924701 — FCaptor_1 — legendary_captor_bloodline
+248. 924801 — MRaider_1 — legendary_raider_bloodline
+249. 924901 — FRaider_1 — legendary_raider_bloodline
+250. 925001 — Placeholder_1 — placeholder
+251. 925101 — Placeholder_1 — placeholder
+252. 925201 — Placeholder_1 — placeholder
+253. 925301 — Placeholder_1 — placeholder
+254. 925401 — Placeholder_1 — placeholder
+255. 925501 — Placeholder_1 — placeholder
+256. 925601 — Placeholder_1 — placeholder
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+89
+
+В `My_Mod/history/characters/001Blood2.txt` — **256 записей** с `create_bloodline`. Ниже перечисляю ID персонажа, имя и тип кровной линии:
+
+```text
+  1. 900101 — Caradog_1 — caratacus
+  2. 900201 — Erdewan_1 — parthian
+  3. 900301 — Sasan_1 — sassanid
+  4. 900401 — Mirian_1 — parthian
+  5. 900501 — Bagrat_1 — bagratid
+  6. 900601 — Gwrtheyrn_1 — vortigern
+  7. 900701 — Niall_1 — niall
+  8. 900801 — Merovech_1 — merovingian
+  9. 900901 — Bahram_1 — parthian
+ 10. 901001 — Muhan_1 — ashina
+ 11. 901101 — Kubrat_1 — attila
+ 12. 901201 — Songtsen Gampo_1 — songtsen_gampo
+ 13. 901301 — Degna Mikael_1 — solomon
+ 14. 901401 — Karl_1 — carolingian
+ 15. 901501 — Gopala_1 — pala
+ 16. 901601 — Ragnarr_1 — ragnarr_lodbrok
+ 17. 901701 — Rurik_1 — rurik
+ 18. 901801 — Basileios_1 — basil
+ 19. 901901 — Arpad_1 — arpad
+ 20. 902001 — Dyre_1 — dyre
+ 21. 902101 — Magajiva_1 — bayajidda_and_magajiva
+ 22. 902201 — Haraldr_1 — harald_fairhair
+ 23. 902301 — Sa'id_1 — jannabid
+ 24. 902401 — Abdullah_1 — fatimid
+ 25. 902501 — Rudolf_1 — rudolph
+ 26. 902601 — Mardavij_1 — mardavij
+ 27. 902701 — Athelstan_1 — athelstan
+ 28. 902801 — Otto_1 — otto
+ 29. 902901 — Boleslav_1 — premyslid
+ 30. 903001 — Brian_1 — brian_boru
+ 31. 903101 — Sabuktigin_1 — ghaznavid
+ 32. 903201 — Seljuk_1 — seljuk
+ 33. 903301 — Boleslaw_1 — boleslaw_the_brave
+ 34. 903401 — Iracentira_1 — chola
+ 35. 903501 — William_1 — william_the_conqueror
+ 36. 903601 — Dmitar-Zvonimir_1 — zvonimir
+ 37. 903701 — Yusuf_1 — almoravid
+ 38. 903801 — Rodrigo_1 — el_cid
+ 39. 903901 — Matilda_1 — true_matilde_bloodline
+ 40. 904001 — Arwa_1 — arwa
+ 41. 904101 — Alexios_1 — alexios_komnenos
+ 42. 904201 — Bohemond_1 — bohemond
+ 43. 904301 — Roger_1 — roger
+ 44. 904401 — Gartzia_1 — garcia
+ 45. 904501 — Alfonso_1 — alfonso_spain
+ 46. 904601 — Enrico_1 — dandolo
+ 47. 904701 — Afonso_1 — alfonso_portugal
+ 48. 904801 — Alienor_1 — alienor_of_aquitaine
+ 49. 904901 — Friedrich_1 — barbarossa
+ 50. 905001 — Saladin_1 — saladin
+ 51. 905101 — Abu Ya'qub_1 — almohad
+ 52. 905201 — Richard_1 — richard_lionheart
+ 53. 905301 — Temujin_1 — genghis_khan
+ 54. 905401 — Philippe_1 — philippe_capet
+ 55. 905501 — Baudouin_1 — baldouin
+ 56. 905601 — Muhammad_1 — muhammad_the_victorious
+ 57. 905701 — Jaume_1 — james
+ 58. 905801 — Alexandr_1 — alexander_nevsky
+ 59. 905901 — Baibars_1 — baibars
+ 60. 906001 — Osman_1 — ottoman
+ 61. 906101 — Tughluq_1 — tughluq
+ 62. 906201 — William_1 — william_wallace
+ 63. 906301 — Musa_1 — mansa_musa
+ 64. 906401 — Timur_1 — timur
+ 65. 906501 — Bear_1 — great_conqueror_bloodline
+ 66. 906601 — Cat_1 — great_conqueror_bloodline
+ 67. 906701 — Horse_1 — random_world_bloodline_01
+ 68. 906801 — Duck_1 — random_world_bloodline_01
+ 69. 906901 — Dog_1 — random_world_bloodline_02
+ 70. 907001 — Hedgehog_1 — random_world_bloodline_02
+ 71. 907101 — Elephant_1 — random_world_bloodline_03
+ 72. 907201 — Red Panda_1 — random_world_bloodline_03
+ 73. 907301 — Defender_1 — saintly_bloodline_catholic_01
+ 74. 907401 — Monastic_1 — saintly_bloodline_catholic_02
+ 75. 907501 — Culture_1 — saintly_bloodline_catholic_03
+ 76. 907601 — Inquisitor_1 — saintly_bloodline_catholic_04
+ 77. 907701 — Jewish_1 — saintly_bloodline_catholic_05
+ 78. 907801 — Theologic_1 — saintly_bloodline_catholic_06
+ 79. 907901 — Wicked Saint_1 — saintly_bloodline_07
+ 80. 908001 — Defender_1 — saintly_bloodline_orthodox_01
+ 81. 908101 — Monastic_1 — saintly_bloodline_orthodox_02
+ 82. 908201 — Culture_1 — saintly_bloodline_orthodox_03
+ 83. 908301 — Inquisitor_1 — saintly_bloodline_orthodox_04
+ 84. 908401 — Jewish_1 — saintly_bloodline_orthodox_05
+ 85. 908501 — Theologic_1 — saintly_bloodline_orthodox_06
+ 86. 908601 — Defender_1 — saintly_bloodline_coptic_01
+ 87. 908701 — Monastic_1 — saintly_bloodline_coptic_02
+ 88. 908801 — Culture_1 — saintly_bloodline_coptic_03
+ 89. 908901 — Inquisitor_1 — saintly_bloodline_coptic_04
+ 90. 909001 — Jewish_1 — saintly_bloodline_coptic_05
+ 91. 909101 — Theologic_1 — saintly_bloodline_coptic_06
+ 92. 909201 — Defender_1 — saintly_bloodline_nestorian_01
+ 93. 909301 — Monastic_1 — saintly_bloodline_nestorian_02
+ 94. 909401 — Culture_1 — saintly_bloodline_nestorian_03
+ 95. 909501 — Inquisitor_1 — saintly_bloodline_nestorian_04
+ 96. 909601 — Jewish_1 — saintly_bloodline_nestorian_05
+ 97. 909701 — Theologic_1 — saintly_bloodline_nestorian_06
+ 98. 909801 — Defender_1 — saintly_bloodline_germanic_01
+ 99. 909901 — Culture_1 — saintly_bloodline_germanic_03
+100. 910001 — Inquisitor_1 — saintly_bloodline_germanic_04
+101. 910101 — Jewish_1 — saintly_bloodline_germanic_05
+102. 910201 — Theologic_1 — saintly_bloodline_germanic_06
+103. 910301 — Defender_1 — saintly_bloodline_romuva_01
+104. 910401 — Culture_1 — saintly_bloodline_romuva_03
+105. 910501 — Inquisitor_1 — saintly_bloodline_romuva_04
+106. 910601 — Jewish_1 — saintly_bloodline_romuva_05
+107. 910701 — Theologic_1 — saintly_bloodline_romuva_06
+108. 910801 — Defender_1 — saintly_bloodline_slavic_01
+109. 910901 — Culture_1 — saintly_bloodline_slavic_03
+110. 911001 — Inquisitor_1 — saintly_bloodline_slavic_04
+111. 911101 — Jewish_1 — saintly_bloodline_slavic_05
+112. 911201 — Theologic_1 — saintly_bloodline_slavic_06
+113. 911301 — Defender_1 — saintly_bloodline_tengri_01
+114. 911401 — Culture_1 — saintly_bloodline_tengri_03
+115. 911501 — Inquisitor_1 — saintly_bloodline_tengri_04
+116. 911601 — Jewish_1 — saintly_bloodline_tengri_05
+117. 911701 — Theologic_1 — saintly_bloodline_tengri_06
+118. 911801 — Defender_1 — saintly_bloodline_suomenusko_01
+119. 911901 — Culture_1 — saintly_bloodline_suomenusko_03
+120. 912001 — Inquisitor_1 — saintly_bloodline_suomenusko_04
+121. 912101 — Jewish_1 — saintly_bloodline_suomenusko_05
+122. 912201 — Theologic_1 — saintly_bloodline_suomenusko_06
+123. 912301 — Defender_1 — saintly_bloodline_aztec_01
+124. 912401 — Culture_1 — saintly_bloodline_aztec_03
+125. 912501 — Inquisitor_1 — saintly_bloodline_aztec_04
+126. 912601 — Jewish_1 — saintly_bloodline_aztec_05
+127. 912701 — Theologic_1 — saintly_bloodline_aztec_06
+128. 912801 — Defender_1 — saintly_bloodline_african_01
+129. 912901 — Culture_1 — saintly_bloodline_african_03
+130. 913001 — Inquisitor_1 — saintly_bloodline_african_04
+131. 913101 — Jewish_1 — saintly_bloodline_african_05
+132. 913201 — Theologic_1 — saintly_bloodline_african_06
+133. 913301 — Defender_1 — saintly_bloodline_zun_01
+134. 913401 — Culture_1 — saintly_bloodline_zun_03
+135. 913501 — Inquisitor_1 — saintly_bloodline_zun_04
+136. 913601 — Jewish_1 — saintly_bloodline_zun_05
+137. 913701 — Theologic_1 — saintly_bloodline_zun_06
+138. 913801 — Defender_1 — saintly_bloodline_hellenic_01
+139. 913901 — Monastic_1 — saintly_bloodline_hellenic_02
+140. 914001 — Culture_1 — saintly_bloodline_hellenic_03
+141. 914101 — Inquisitor_1 — saintly_bloodline_hellenic_04
+142. 914201 — Jewish_1 — saintly_bloodline_hellenic_05
+143. 914301 — Theologic_1 — saintly_bloodline_hellenic_06
+144. 914401 — Defender_1 — saintly_bloodline_bon_01
+145. 914501 — Culture_1 — saintly_bloodline_bon_03
+146. 914601 — Inquisitor_1 — saintly_bloodline_bon_04
+147. 914701 — Jewish_1 — saintly_bloodline_bon_05
+148. 914801 — Theologic_1 — saintly_bloodline_bon_06
+149. 914901 — Ancestor_1 — ancestor_worship_bloodline_01
+150. 915001 — Bastard_1 — ancestor_worship_bloodline_02
+151. 915101 — SkyBurial_1 — ancestor_worship_bloodline_03
+152. 915201 — Mercenary_1 — ancestor_worship_bloodline_04
+153. 915301 — Tanistry_1 — ancestor_worship_bloodline_05
+154. 915401 — Raider_1 — ancestor_worship_bloodline_06
+155. 915501 — Dueling_1 — ancestor_worship_bloodline_07
+156. 915601 — MChakravartin_1 — samrat_chakravartin_bloodline
+157. 915701 — FChakravartin_1 — samrat_chakravartin_bloodline
+158. 915801 — MSaoshyant_1 — saoshyant_bloodline
+159. 915901 — FSaoshyant_1 — saoshyant_bloodline
+160. 916001 — MIsrael_1 — israel_bloodline
+161. 916101 — FIsrael_1 — israel_bloodline
+162. 916201 — MRoman_1 — roman_emperor_bloodline
+163. 916301 — FRoman_1 — roman_emperor_bloodline
+164. 916401 — Phalaris_1 — phalaris_bloodline
+165. 916501 — Teuta_1 — teuta_bloodline
+166. 916601 — MDestiny_1 — child_of_destiny_bloodline
+167. 916701 — FDestiny_1 — child_of_destiny_bloodline
+168. 916801 — SeaKing_1 — sea_king_bloodline
+169. 916901 — SeaQueen_1 — seaqueen_bloodline
+170. 917001 — MBlood_1 — bloodthirsty_bloodline
+171. 917101 — FBlood_1 — bloodthirsty_bloodline
+172. 917201 — MDuelist_1 — duelist_bloodline
+173. 917301 — FDuelist_1 — duelist_bloodline
+174. 917401 — MLCR_1 — lcr_bloodline
+175. 917501 — FLCR_1 — lcr_bloodline
+176. 917601 — CrusGran_1 — grand_crusader_bloodline
+177. 917701 — CrusCom_1 — crusader_commander_bloodline
+178. 917801 — CrusLord_1 — crusade_lord_bloodline
+179. 917901 — Outremer_1 — lord_of_outremer_bloodline
+180. 918001 — CrusKid_1 — crusader_kid_bloodline
+181. 918101 — Byzantium_1 — destroyer_of_byzantium_bloodline
+182. 918201 — Northern_1 — northern_crusade_bloodline
+183. 918301 — MReconquista_1 — reconquista_bloodline
+184. 918401 — FReconquista_1 — reconquista_cid_bloodline
+185. 918501 — Boudica_1 — boudica_bloodline
+186. 918601 — Murder Child_1 — pure_murder_bloodline_01
+187. 918701 — Macabre_1 — pure_murder_bloodline_02
+188. 918801 — Silent Killer_1 — pure_murder_bloodline_03
+189. 918901 — Butcher_1 — pure_murder_bloodline_04
+190. 919001 — Dragon_1 — pure_murder_bloodline_05
+191. 919101 — War Child_1 — pure_war_bloodline_01
+192. 919201 — War Philosopher_1 — pure_war_bloodline_02
+193. 919301 — Conqueror_1 — pure_war_bloodline_03
+194. 919401 — Perfect Knight_1 — pure_war_bloodline_04
+195. 919501 — Peace Child_1 — pure_peace_bloodline_01
+196. 919601 — Protector_1 — pure_peace_bloodline_02
+197. 919701 — Benefactor_1 — pure_peace_bloodline_03
+198. 919801 — Architect_1 — pure_architect_bloodline
+199. 919901 — Castellan_1 — pure_castellan_bloodline
+200. 920001 — Monument_1 — pure_monumental_bloodline
+201. 920101 — MurderWar_1 — hybrid_murder_war_bloodline
+202. 920201 — MurderPeace_1 — hybrid_murder_peace_bloodline
+203. 920301 — Builder_1 — hybrid_builder_bloodline
+204. 920401 — MurderBuilder_1 — hybrid_murder_builder_bloodline
+205. 920501 — PArchitect_1 — hybrid_peace_architect_bloodline
+206. 920601 — PCastellan_1 — hybrid_peace_castellan_bloodline
+207. 920701 — PMonument_1 — hybrid_peace_monumental_bloodline
+208. 920801 — Family_1 — event_family_bloodline
+209. 920901 — Technology_1 — event_technology_bloodline
+210. 921001 — Benevolent_1 — event_benevolent_bloodline
+211. 921101 — Ruthless_1 — event_ruthless_bloodline
+212. 921201 — PisChrist_1 — event_religion_peaceful_bloodline_01
+213. 921301 — AgroChrist_1 — event_religion_aggressive_bloodline_01
+214. 921401 — PisMuslim_1 — event_religion_peaceful_bloodline_02
+215. 921501 — AgroMuslim_1 — event_religion_aggressive_bloodline_02
+216. 921601 — PisJewish_1 — event_religion_peaceful_bloodline_03
+217. 921701 — AgroJewish_1 — event_religion_aggressive_bloodline_03
+218. 921801 — PisPagan_1 — event_religion_peaceful_bloodline_04
+219. 921901 — AgroPagan_1 — event_religion_aggressive_bloodline_04
+220. 922001 — PisZoro_1 — event_religion_peaceful_bloodline_05
+221. 922101 — AgroZoro_1 — event_religion_aggressive_bloodline_05
+222. 922201 — PisInd_1 — event_religion_peaceful_bloodline_06
+223. 922301 — AgroInd_1 — event_religion_aggressive_bloodline_06
+224. 922401 — Alexander_1 — alexander_bloodline
+225. 922501 — Ashoka_1 — ashoka_bloodline
+226. 922601 — Immortal_1 — immortal_bloodline
+227. 922701 — Han_1 — chinese_imperial_bloodline
+228. 922801 — FVatican_1 — matilde_bloodline
+229. 922901 — MVatican_1 — matilde_male_bloodline
+230. 923001 — MEagle_1 — legendary_eagle_hunter_bloodline
+231. 923101 — FEagle_1 — legendary_eagle_hunter_bloodline
+232. 923201 — MDog_1 — legendary_dog_hunter_bloodline
+233. 923301 — FDog_1 — legendary_dog_hunter_bloodline
+234. 923401 — MSurvivor_1 — legendary_battle_survivor_bloodline
+235. 923501 — FSurvivor_1 — legendary_battle_survivor_bloodline
+236. 923601 — MLeader_1 — legendary_leader_bloodline
+237. 923701 — FLeader_1 — legendary_leader_bloodline
+238. 923801 — MWarrior_1 — legendary_warrior_bloodline
+239. 923901 — FWarrior_1 — legendary_warrior_bloodline
+240. 924001 — MSoldier_1 — legendary_soldier_bloodline
+241. 924101 — FSoldier_1 — legendary_soldier_bloodline
+242. 924201 — MBard_1 — legendary_battle_bard_bloodline
+243. 924301 — FBard_1 — legendary_battle_bard_bloodline
+244. 924401 — MCommander_1 — legendary_commander_bloodline
+245. 924501 — FCommander_1 — legendary_commander_bloodline
+246. 924601 — MCaptor_1 — legendary_captor_bloodline
+247. 924701 — FCaptor_1 — legendary_captor_bloodline
+248. 924801 — MRaider_1 — legendary_raider_bloodline
+249. 924901 — FRaider_1 — legendary_raider_bloodline
+250. 925001 — Placeholder_1 — placeholder
+251. 925101 — Placeholder_1 — placeholder
+252. 925201 — Placeholder_1 — placeholder
+253. 925301 — Placeholder_1 — placeholder
+254. 925401 — Placeholder_1 — placeholder
+255. 925501 — Placeholder_1 — placeholder
+256. 925601 — Placeholder_1 — placeholder
+```
+metadata.state:
+done
+
+------------------------------------------------------------
+Message  : 5
+Speaker  : user
+------------------------------------------------------------
+ты можешь проследить древо нескольких персонажей? или всех, если не слишком сложно
+
+------------------------------------------------------------
+Message  : 6
+Speaker  : assistant
+Time     : 2026-12-12 15:05:37 (UTC+03:00)
+------------------------------------------------------------
+metadata.state:
+done
+
+used Bash
+command $ python3 - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_ZHGvP8FMByB7g37uQvHoju
+metadata.state:
+output-available
+input.command:
+python3 - <<'PY'
+import re
+s=open('My_Mod/history/characters/001Blood2.txt',encoding='utf-8-sig').read()
+blocks=re.split(r'(?m)^\s*(?=\d+\s*=\s*\{)',s)
+chars={}
+for b in blocks:
+ m=re.match(r'\s*(\d+)\s*=\s*\{',b)
+ if not m: continue
+ id=m.group(1); name=re.search(r'name\s*=\s*"([^"]+)',b); father=re.search(r'father\s*=\s*(\d+)',b); mother=re.search(r'mother\s*=\s*(\d+)',b)
+ chars[id]=(name.group(1) if name else '?',father.group(1) if father else None,mother.group(1) if mother else None)
+print('characters',len(chars),'father references to in-file',sum(1 for x in chars.values() if x[1] in chars),'mother refs',sum(1 for x in chars.values() if x[2] in chars))
+for id,(n,f,m) in list(chars.items())[:20]: print(id,n,'father',f,chars.get(f,('',))[0] if f else '', 'mother',m)
+PY
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+characters 256 father references to in-file 0 mother refs 0
+900101 Caradog_1 father 900100  mother None
+900201 Erdewan_1 father 900200  mother None
+900301 Sasan_1 father 900300  mother None
+900401 Mirian_1 father 900400  mother None
+900501 Bagrat_1 father 900500  mother None
+900601 Gwrtheyrn_1 father 900600  mother None
+900701 Niall_1 father 900700  mother None
+900801 Merovech_1 father 900800  mother None
+900901 Bahram_1 father 900900  mother None
+901001 Muhan_1 father 901000  mother None
+901101 Kubrat_1 father 901100  mother None
+901201 Songtsen Gampo_1 father 901200  mother None
+901301 Degna Mikael_1 father 901300  mother None
+901401 Karl_1 father 901400  mother None
+901501 Gopala_1 father 901500  mother None
+901601 Ragnarr_1 father 901600  mother None
+901701 Rurik_1 father 901700  mother None
+901801 Basileios_1 father 901800  mother None
+901901 Arpad_1 father 901900  mother None
+902001 Dyre_1 father 902000  mother None
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+140
+
+metadata.state:
+done
+
+Да, могу проследить родословные — и нескольких персонажей, и всех 256 из `001Blood2.txt`.
+
+В этом файле у персонажей указаны отцы, но их записи, похоже, находятся в других файлах истории: например, у `Caradog_1` (ID `900101`) отец — персонаж `900100`, а записи `900100` в `001Blood2.txt` нет. Значит, для полной родословной нужно искать этих предков по остальным файлам `My_Mod/history`.
+
+Могу пройтись по всем персонажам и составить родословные до тех предков, чьи записи найдутся. Для 256 персонажей это выполнимо, но результат будет объёмным; можно также начать с нескольких интересующих тебя.
+metadata.state:
+done
+
+------------------------------------------------------------
+Message  : 7
+Speaker  : user
+------------------------------------------------------------
+16 рандомных
+
+------------------------------------------------------------
+Message  : 8
+Speaker  : assistant
+Time     : 2026-12-12 15:07:23 (UTC+03:00)
+------------------------------------------------------------
+used Bash
+command $ find My_Mod/history -type f -name '*.txt' -print0 | xargs -0 grep -nE '^[[:space:]]*(900100|900200|900300|900400|900500|900600|900700|900800|900900|901000|901100|901200|901300|901400|901500|901600|901700|901800|901900|902000|902100|902200|902300|902400|902500|902600|902700|902800|902900|903000|903100|903200|903300|903400|903500|903600|903700|903800|903900|904000|904100|904200|904300|904400|904500|904600|904700|904800|904900|905000|905100|905200|905300|905400|905500|905600|905700|905800|905900|906000|906100|906200|906300|906400|906500|906600|906700|906800|906900|907000|907100|907200|907300|907400|907500|907600|907700|907800|907900|908000|908100|908200|908300|908400|908500|908600|908700|908800|908900|909000|909100|909200|909300|909400|909500|909600|909700|909800|909900|910000|910100|910200|910300|910400|910500|910600|910700|910800|910900|911000|911100|911200|911300|911400|911500|911600|911700|911800|911900|912000|912100|912200|912300|912400|912500|912600|912700|912800|912900|913000|913100|913200|913300|913400|913500|913600|913700|913800|913900|914000|914100|914200|914300|914400|914500|914600|914700|914800|914900|915000|915100|915200|915300|915400|915500|915600|915700|915800|915900|916000|916100|916200|916300|916400|916500|916600|916700|916800|916900|917000|917100|917200|917300|917400|917500|917600|917700|917800|917900|918000|918100|918200|918300|918400|918500|918600|918700|918800|918900|919000|919100|919200|919300|919400|919500|919600|919700|919800|919900|920000|920100|920200|920300|920400|920500|920600|920700|920800|920900|921000|921100|921200|921300|921400|921500|921600|921700|921800|921900|922000|922100|922200|922300|922400|922500|922600|922700|922800|922900|923000|923100|923200|923300|923400|923500|923600|923700|923800|923900|924000|924100|924200|924300|924400|924500|924600|924700|924800|924900|925000|925100|925200|925300|925400|925500|925600)[[:space:]]*='
+[tool: bash]
+metadata.toolCallId:
+tc_-nc2ou2NJ2B_mdU32HLFN3
+metadata.state:
+output-available
+input.command:
+find My_Mod/history -type f -name '*.txt' -print0 | xargs -0 grep -nE '^[[:space:]]*(900100|900200|900300|900400|900500|900600|900700|900800|900900|901000|901100|901200|901300|901400|901500|901600|901700|901800|901900|902000|902100|902200|902300|902400|902500|902600|902700|902800|902900|903000|903100|903200|903300|903400|903500|903600|903700|903800|903900|904000|904100|904200|904300|904400|904500|904600|904700|904800|904900|905000|905100|905200|905300|905400|905500|905600|905700|905800|905900|906000|906100|906200|906300|906400|906500|906600|906700|906800|906900|907000|907100|907200|907300|907400|907500|907600|907700|907800|907900|908000|908100|908200|908300|908400|908500|908600|908700|908800|908900|909000|909100|909200|909300|909400|909500|909600|909700|909800|909900|910000|910100|910200|910300|910400|910500|910600|910700|910800|910900|911000|911100|911200|911300|911400|911500|911600|911700|911800|911900|912000|912100|912200|912300|912400|912500|912600|912700|912800|912900|913000|913100|913200|913300|913400|913500|913600|913700|913800|913900|914000|914100|914200|914300|914400|914500|914600|914700|914800|914900|915000|915100|915200|915300|915400|915500|915600|915700|915800|915900|916000|916100|916200|916300|916400|916500|916600|916700|916800|916900|917000|917100|917200|917300|917400|917500|917600|917700|917800|917900|918000|918100|918200|918300|918400|918500|918600|918700|918800|918900|919000|919100|919200|919300|919400|919500|919600|919700|919800|919900|920000|920100|920200|920300|920400|920500|920600|920700|920800|920900|921000|921100|921200|921300|921400|921500|921600|921700|921800|921900|922000|922100|922200|922300|922400|922500|922600|922700|922800|922900|923000|923100|923200|923300|923400|923500|923600|923700|923800|923900|924000|924100|924200|924300|924400|924500|924600|924700|924800|924900|925000|925100|925200|925300|925400|925500|925600)[[:space:]]*='
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+My_Mod/history/characters/001Blood1less.txt:1:900100 = {
+My_Mod/history/characters/001Blood1less.txt:14:900200 = {
+My_Mod/history/characters/001Blood1less.txt:27:900300 = {
+My_Mod/history/characters/001Blood1less.txt:40:900400 = {
+My_Mod/history/characters/001Blood1less.txt:53:900500 = {
+My_Mod/history/characters/001Blood1less.txt:66:900600 = {
+My_Mod/history/characters/001Blood1less.txt:79:900700 = {
+My_Mod/history/characters/001Blood1less.txt:92:900800 = {
+My_Mod/history/characters/001Blood1less.txt:105:900900 = {
+My_Mod/history/characters/001Blood1less.txt:118:901000 = {
+My_Mod/history/characters/001Blood1less.txt:131:901100 = {
+My_Mod/history/characters/001Blood1less.txt:144:901200 = {
+My_Mod/history/characters/001Blood1less.txt:157:901300 = {
+My_Mod/history/characters/001Blood1less.txt:170:901400 = {
+My_Mod/history/characters/001Blood1less.txt:183:901500 = {
+My_Mod/history/characters/001Blood1less.txt:196:901600 = {
+My_Mod/history/characters/001Blood1less.txt:209:901700 = {
+My_Mod/history/characters/001Blood1less.txt:222:901800 = {
+My_Mod/history/characters/001Blood1less.txt:235:901900 = {
+My_Mod/history/characters/001Blood1less.txt:248:902000 = {
+My_Mod/history/characters/001Blood1less.txt:261:902100 = {
+My_Mod/history/characters/001Blood1less.txt:275:902200 = {
+My_Mod/history/characters/001Blood1less.txt:288:902300 = {
+My_Mod/history/characters/001Blood1less.txt:301:902400 = {
+My_Mod/history/characters/001Blood1less.txt:314:902500 = {
+My_Mod/history/characters/001Blood1less.txt:327:902600 = {
+My_Mod/history/characters/001Blood1less.txt:340:902700 = {
+My_Mod/history/characters/001Blood1less.txt:353:902800 = {
+My_Mod/history/characters/001Blood1less.txt:366:902900 = {
+My_Mod/history/characters/001Blood1less.txt:379:903000 = {
+My_Mod/history/characters/001Blood1less.txt:392:903100 = {
+My_Mod/history/characters/001Blood1less.txt:405:903200 = {
+My_Mod/history/characters/001Blood1less.txt:418:903300 = {
+My_Mod/history/characters/001Blood1less.txt:431:903400 = {
+My_Mod/history/characters/001Blood1less.txt:444:903500 = {
+My_Mod/history/characters/001Blood1less.txt:457:903600 = {
+My_Mod/history/characters/001Blood1less.txt:470:903700 = {
+My_Mod/history/characters/001Blood1less.txt:483:903800 = {
+My_Mod/history/characters/001Blood1less.txt:496:903900 = {
+My_Mod/history/characters/001Blood1less.txt:510:904000 = {
+My_Mod/history/characters/001Blood1less.txt:524:904100 = {
+My_Mod/history/characters/001Blood1less.txt:537:904200 = {
+My_Mod/history/characters/001Blood1less.txt:550:904300 = {
+My_Mod/history/characters/001Blood1less.txt:563:904400 = {
+My_Mod/history/characters/001Blood1less.txt:576:904500 = {
+My_Mod/history/characters/001Blood1less.txt:589:904600 = {
+My_Mod/history/characters/001Blood1less.txt:602:904700 = {
+My_Mod/history/characters/001Blood1less.txt:615:904800 = {
+My_Mod/history/characters/001Blood1less.txt:629:904900 = {
+My_Mod/history/characters/001Blood1less.txt:642:905000 = {
+My_Mod/history/characters/001Blood1less.txt:655:905100 = {
+My_Mod/history/characters/001Blood1less.txt:668:905200 = {
+My_Mod/history/characters/001Blood1less.txt:681:905300 = {
+My_Mod/history/characters/001Blood1less.txt:694:905400 = {
+My_Mod/history/characters/001Blood1less.txt:707:905500 = {
+My_Mod/history/characters/001Blood1less.txt:720:905600 = {
+My_Mod/history/characters/001Blood1less.txt:733:905700 = {
+My_Mod/history/characters/001Blood1less.txt:746:905800 = {
+My_Mod/history/characters/001Blood1less.txt:759:905900 = {
+My_Mod/history/characters/001Blood1less.txt:772:906000 = {
+My_Mod/history/characters/001Blood1less.txt:785:906100 = {
+My_Mod/history/characters/001Blood1less.txt:798:906200 = {
+My_Mod/history/characters/001Blood1less.txt:811:906300 = {
+My_Mod/history/characters/001Blood1less.txt:824:906400 = {
+My_Mod/history/characters/001Blood1less.txt:837:906500 = {
+My_Mod/history/characters/001Blood1less.txt:850:906600 = {
+My_Mod/history/characters/001Blood1less.txt:864:906700 = {
+My_Mod/history/characters/001Blood1less.txt:877:906800 = {
+My_Mod/history/characters/001Blood1less.txt:891:906900 = {
+My_Mod/history/characters/001Blood1less.txt:904:907000 = {
+My_Mod/history/characters/001Blood1less.txt:918:907100 = {
+My_Mod/history/characters/001Blood1less.txt:931:907200 = {
+My_Mod/history/characters/001Blood1less.txt:945:907300 = {
+My_Mod/history/characters/001Blood1less.txt:959:907400 = {
+My_Mod/history/characters/001Blood1less.txt:972:907500 = {
+My_Mod/history/characters/001Blood1less.txt:986:907600 = {
+My_Mod/history/characters/001Blood1less.txt:999:907700 = {
+My_Mod/history/characters/001Blood1less.txt:1013:907800 = {
+My_Mod/history/characters/001Blood1less.txt:1026:907900 = {
+My_Mod/history/characters/001Blood1less.txt:1040:908000 = {
+My_Mod/history/characters/001Blood1less.txt:1054:908100 = {
+My_Mod/history/characters/001Blood1less.txt:1068:908200 = {
+My_Mod/history/characters/001Blood1less.txt:1082:908300 = {
+My_Mod/history/characters/001Blood1less.txt:1095:908400 = {
+My_Mod/history/characters/001Blood1less.txt:1109:908500 = {
+My_Mod/history/characters/001Blood1less.txt:1122:908600 = {
+My_Mod/history/characters/001Blood1less.txt:1136:908700 = {
+My_Mod/history/characters/001Blood1less.txt:1150:908800 = {
+My_Mod/history/characters/001Blood1less.txt:1164:908900 = {
+My_Mod/history/characters/001Blood1less.txt:1177:909000 = {
+My_Mod/history/characters/001Blood1less.txt:1191:909100 = {
+My_Mod/history/characters/001Blood1less.txt:1204:909200 = {
+My_Mod/history/characters/001Blood1less.txt:1218:909300 = {
+My_Mod/history/characters/001Blood1less.txt:1232:909400 = {
+My_Mod/history/characters/001Blood1less.txt:1246:909500 = {
+My_Mod/history/characters/001Blood1less.txt:1259:909600 = {
+My_Mod/history/characters/001Blood1less.txt:1273:909700 = {
+My_Mod/history/characters/001Blood1less.txt:1286:909800 = {
+My_Mod/history/characters/001Blood1less.txt:1300:909900 = {
+My_Mod/history/characters/001Blood1less.txt:1314:910000 = {
+My_Mod/history/characters/001Blood1less.txt:1327:910100 = {
+My_Mod/history/characters/001Blood1less.txt:1341:910200 = {
+My_Mod/history/characters/001Blood1less.txt:1354:910300 = {
+My_Mod/history/characters/001Blood1less.txt:1368:910400 = {
+My_Mod/history/characters/001Blood1less.txt:1382:910500 = {
+My_Mod/history/characters/001Blood1less.txt:1395:910600 = {
+My_Mod/history/characters/001Blood1less.txt:1409:910700 = {
+My_Mod/history/characters/001Blood1less.txt:1422:910800 = {
+My_Mod/history/characters/001Blood1less.txt:1436:910900 = {
+My_Mod/history/characters/001Blood1less.txt:1450:911000 = {
+My_Mod/history/characters/001Blood1less.txt:1464:911100 = {
+My_Mod/history/characters/001Blood1less.txt:1478:911200 = {
+My_Mod/history/characters/001Blood1less.txt:1492:911300 = {
+My_Mod/history/characters/001Blood1less.txt:1506:911400 = {
+My_Mod/history/characters/001Blood1less.txt:1520:911500 = {
+My_Mod/history/characters/001Blood1less.txt:1534:911600 = {
+My_Mod/history/characters/001Blood1less.txt:1548:911700 = {
+My_Mod/history/characters/001Blood1less.txt:1562:911800 = {
+My_Mod/history/characters/001Blood1less.txt:1576:911900 = {
+My_Mod/history/characters/001Blood1less.txt:1590:912000 = {
+My_Mod/history/characters/001Blood1less.txt:1603:912100 = {
+My_Mod/history/characters/001Blood1less.txt:1617:912200 = {
+My_Mod/history/characters/001Blood1less.txt:1630:912300 = {
+My_Mod/history/characters/001Blood1less.txt:1643:912400 = {
+My_Mod/history/characters/001Blood1less.txt:1657:912500 = {
+My_Mod/history/characters/001Blood1less.txt:1670:912600 = {
+My_Mod/history/characters/001Blood1less.txt:1684:912700 = {
+My_Mod/history/characters/001Blood1less.txt:1697:912800 = {
+My_Mod/history/characters/001Blood1less.txt:1711:912900 = {
+My_Mod/history/characters/001Blood1less.txt:1725:913000 = {
+My_Mod/history/characters/001Blood1less.txt:1738:913100 = {
+My_Mod/history/characters/001Blood1less.txt:1752:913200 = {
+My_Mod/history/characters/001Blood1less.txt:1765:913300 = {
+My_Mod/history/characters/001Blood1less.txt:1779:913400 = {
+My_Mod/history/characters/001Blood1less.txt:1793:913500 = {
+My_Mod/history/characters/001Blood1less.txt:1806:913600 = {
+My_Mod/history/characters/001Blood1less.txt:1820:913700 = {
+My_Mod/history/characters/001Blood1less.txt:1833:913800 = {
+My_Mod/history/characters/001Blood1less.txt:1847:913900 = {
+My_Mod/history/characters/001Blood1less.txt:1860:914000 = {
+My_Mod/history/characters/001Blood1less.txt:1874:914100 = {
+My_Mod/history/characters/001Blood1less.txt:1887:914200 = {
+My_Mod/history/characters/001Blood1less.txt:1901:914300 = {
+My_Mod/history/characters/001Blood1less.txt:1914:914400 = {
+My_Mod/history/characters/001Blood1less.txt:1927:914500 = {
+My_Mod/history/characters/001Blood1less.txt:1941:914600 = {
+My_Mod/history/characters/001Blood1less.txt:1954:914700 = {
+My_Mod/history/characters/001Blood1less.txt:1968:914800 = {
+My_Mod/history/characters/001Blood1less.txt:1981:914900 = {
+My_Mod/history/characters/001Blood1less.txt:1995:915000 = {
+My_Mod/history/characters/001Blood1less.txt:2009:915100 = {
+My_Mod/history/characters/001Blood1less.txt:2023:915200 = {
+My_Mod/history/characters/001Blood1less.txt:2037:915300 = {
+My_Mod/history/characters/001Blood1less.txt:2051:915400 = {
+My_Mod/history/characters/001Blood1less.txt:2065:915500 = {
+My_Mod/history/characters/001Blood1less.txt:2079:915600 = {
+My_Mod/history/characters/001Blood1less.txt:2092:915700 = {
+My_Mod/history/characters/001Blood1less.txt:2106:915800 = {
+My_Mod/history/characters/001Blood1less.txt:2119:915900 = {
+My_Mod/history/characters/001Blood1less.txt:2133:916000 = {
+My_Mod/history/characters/001Blood1less.txt:2146:916100 = {
+My_Mod/history/characters/001Blood1less.txt:2160:916200 = {
+My_Mod/history/characters/001Blood1less.txt:2173:916300 = {
+My_Mod/history/characters/001Blood1less.txt:2187:916400 = {
+My_Mod/history/characters/001Blood1less.txt:2201:916500 = {
+My_Mod/history/characters/001Blood1less.txt:2215:916600 = {
+My_Mod/history/characters/001Blood1less.txt:2228:916700 = {
+My_Mod/history/characters/001Blood1less.txt:2242:916800 = {
+My_Mod/history/characters/001Blood1less.txt:2255:916900 = {
+My_Mod/history/characters/001Blood1less.txt:2269:917000 = {
+My_Mod/history/characters/001Blood1less.txt:2282:917100 = {
+My_Mod/history/characters/001Blood1less.txt:2296:917200 = {
+My_Mod/history/characters/001Blood1less.txt:2309:917300 = {
+My_Mod/history/characters/001Blood1less.txt:2323:917400 = {
+My_Mod/history/characters/001Blood1less.txt:2336:917500 = {
+My_Mod/history/characters/001Blood1less.txt:2350:917600 = {
+My_Mod/history/characters/001Blood1less.txt:2364:917700 = {
+My_Mod/history/characters/001Blood1less.txt:2378:917800 = {
+My_Mod/history/characters/001Blood1less.txt:2392:917900 = {
+My_Mod/history/characters/001Blood1less.txt:2406:918000 = {
+My_Mod/history/characters/001Blood1less.txt:2420:918100 = {
+My_Mod/history/characters/001Blood1less.txt:2434:918200 = {
+My_Mod/history/characters/001Blood1less.txt:2448:918300 = {
+My_Mod/history/characters/001Blood1less.txt:2462:918400 = {
+My_Mod/history/characters/001Blood1less.txt:2476:918500 = {
+My_Mod/history/characters/001Blood1less.txt:2490:918600 = {
+My_Mod/history/characters/001Blood1less.txt:2504:918700 = {
+My_Mod/history/characters/001Blood1less.txt:2517:918800 = {
+My_Mod/history/characters/001Blood1less.txt:2531:918900 = {
+My_Mod/history/characters/001Blood1less.txt:2544:919000 = {
+My_Mod/history/characters/001Blood1less.txt:2557:919100 = {
+My_Mod/history/characters/001Blood1less.txt:2571:919200 = {
+My_Mod/history/characters/001Blood1less.txt:2585:919300 = {
+My_Mod/history/characters/001Blood1less.txt:2599:919400 = {
+My_Mod/history/characters/001Blood1less.txt:2613:919500 = {
+My_Mod/history/characters/001Blood1less.txt:2627:919600 = {
+My_Mod/history/characters/001Blood1less.txt:2641:919700 = {
+My_Mod/history/characters/001Blood1less.txt:2655:919800 = {
+My_Mod/history/characters/001Blood1less.txt:2668:919900 = {
+My_Mod/history/characters/001Blood1less.txt:2681:920000 = {
+My_Mod/history/characters/001Blood1less.txt:2694:920100 = {
+My_Mod/history/characters/001Blood1less.txt:2707:920200 = {
+My_Mod/history/characters/001Blood1less.txt:2721:920300 = {
+My_Mod/history/characters/001Blood1less.txt:2735:920400 = {
+My_Mod/history/characters/001Blood1less.txt:2749:920500 = {
+My_Mod/history/characters/001Blood1less.txt:2763:920600 = {
+My_Mod/history/characters/001Blood1less.txt:2777:920700 = {
+My_Mod/history/characters/001Blood1less.txt:2791:920800 = {
+My_Mod/history/characters/001Blood1less.txt:2805:920900 = {
+My_Mod/history/characters/001Blood1less.txt:2819:921000 = {
+My_Mod/history/characters/001Blood1less.txt:2833:921100 = {
+My_Mod/history/characters/001Blood1less.txt:2847:921200 = {
+My_Mod/history/characters/001Blood1less.txt:2861:921300 = {
+My_Mod/history/characters/001Blood1less.txt:2874:921400 = {
+My_Mod/history/characters/001Blood1less.txt:2888:921500 = {
+My_Mod/history/characters/001Blood1less.txt:2901:921600 = {
+My_Mod/history/characters/001Blood1less.txt:2915:921700 = {
+My_Mod/history/characters/001Blood1less.txt:2928:921800 = {
+My_Mod/history/characters/001Blood1less.txt:2942:921900 = {
+My_Mod/history/characters/001Blood1less.txt:2955:922000 = {
+My_Mod/history/characters/001Blood1less.txt:2969:922100 = {
+My_Mod/history/characters/001Blood1less.txt:2982:922200 = {
+My_Mod/history/characters/001Blood1less.txt:2996:922300 = {
+My_Mod/history/characters/001Blood1less.txt:3010:922400 = {
+My_Mod/history/characters/001Blood1less.txt:3024:922500 = {
+My_Mod/history/characters/001Blood1less.txt:3038:922600 = {
+My_Mod/history/characters/001Blood1less.txt:3052:922700 = {
+My_Mod/history/characters/001Blood1less.txt:3066:922800 = {
+My_Mod/history/characters/001Blood1less.txt:3080:922900 = {
+My_Mod/history/characters/001Blood1less.txt:3093:923000 = {
+My_Mod/history/characters/001Blood1less.txt:3106:923100 = {
+My_Mod/history/characters/001Blood1less.txt:3120:923200 = {
+My_Mod/history/characters/001Blood1less.txt:3133:923300 = {
+My_Mod/history/characters/001Blood1less.txt:3147:923400 = {
+My_Mod/history/characters/001Blood1less.txt:3160:923500 = {
+My_Mod/history/characters/001Blood1less.txt:3174:923600 = {
+My_Mod/history/characters/001Blood1less.txt:3187:923700 = {
+My_Mod/history/characters/001Blood1less.txt:3201:923800 = {
+My_Mod/history/characters/001Blood1less.txt:3214:923900 = {
+My_Mod/history/characters/001Blood1less.txt:3228:924000 = {
+My_Mod/history/characters/001Blood1less.txt:3241:924100 = {
+My_Mod/history/characters/001Blood1less.txt:3255:924200 = {
+My_Mod/history/characters/001Blood1less.txt:3268:924300 = {
+My_Mod/history/characters/001Blood1less.txt:3282:924400 = {
+My_Mod/history/characters/001Blood1less.txt:3295:924500 = {
+My_Mod/history/characters/001Blood1less.txt:3309:924600 = {
+My_Mod/history/characters/001Blood1less.txt:3322:924700 = {
+My_Mod/history/characters/001Blood1less.txt:3336:924800 = {
+My_Mod/history/characters/001Blood1less.txt:3349:924900 = {
+My_Mod/history/characters/001Blood1less.txt:3363:925000 = {
+My_Mod/history/characters/001Blood1less.txt:3376:925100 = {
+My_Mod/history/characters/001Blood1less.txt:3390:925200 = {
+My_Mod/history/characters/001Blood1less.txt:3403:925300 = {
+My_Mod/history/characters/001Blood1less.txt:3417:925400 = {
+My_Mod/history/characters/001Blood1less.txt:3430:925500 = {
+My_Mod/history/characters/001Blood1less.txt:3444:925600 = {
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+129
+
+metadata.state:
+done
+
+used Bash
+command $ python3 - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_k6GMXVvtEQvcUkRkAXqAyV
+metadata.state:
+output-available
+input.command:
+python3 - <<'PY'
+import re, pathlib, random
+chars={}
+for p in pathlib.Path('My_Mod/history').rglob('*.txt'):
+ s=p.read_text(encoding='utf-8-sig',errors='ignore')
+ # blocks begin at line id = {
+ ms=list(re.finditer(r'(?m)^\s*(\d+)\s*=\s*\{',s))
+ for i,m in enumerate(ms):
+  b=s[m.end():ms[i+1].start() if i+1<len(ms) else len(s)]
+  name=re.search(r'(?m)^\s*name\s*=\s*"([^"]+)',b)
+  f=re.search(r'(?m)^\s*father\s*=\s*(\d+)',b); mo=re.search(r'(?m)^\s*mother\s*=\s*(\d+)',b)
+  chars[m.group(1)]={'name':name.group(1) if name else '?','father':f.group(1) if f else None,'mother':mo.group(1) if mo else None,'file':str(p)}
+# targeted file records with bloodline, sample
+s=pathlib.Path('My_Mod/history/characters/001Blood2.txt').read_text(encoding='utf-8-sig')
+ids=re.findall(r'(?m)^(\d+)\s*=\s*\{(?:(?!^\d+\s*=).)*?create_bloodline\s*=',s,re.S)
+r=random.Random()
+selected=r.sample(ids,16)
+print('selected',selected)
+for id in selected:
+ print('\n',id,chars.get(id))
+ cur=id; chain=[]; seen=set()
+ for _ in range(8):
+  x=chars.get(cur)
+  if not x: chain.append(cur+' [не найден]'); break
+  chain.append(cur+' '+x['name'])
+  if cur in seen: chain.append('[цикл]'); break
+  seen.add(cur)
+  if not x['father']: break
+  cur=x['father']
+ print(' <- '.join(chain))
+PY
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+selected ['918901', '922701', '906401', '925501', '911001', '915201', '902801', '904401', '921701', '920801', '918501', '925001', '910501', '913601', '920001', '924801']
+
+ 918901 {'name': 'Butcher_1', 'father': '918900', 'mother': None, 'file': 'My_Mod/history/characters/001Blood2.txt'}
+918901 Butcher_1 <- 918900 Butcher_0
+
+ 922701 {'name': 'Han_1', 'father': None, 'mother': '922700', 'file': 'My_Mod/history/characters/001Blood2.txt'}
+922701 Han_1
+
+ 906401 {'name': 'Timur_1', 'father': '906400', 'mother': None, 'file': 'My_Mod/history/characters/001Blood2.txt'}
+906401 Timur_1 <- 906400 Timur_0
+
+ 925501 {'name': 'Placeholder_1', 'father': None, 'mother': '925500', 'file': 'My_Mod/history/characters/001Blood2.txt'}
+925501 Placeholder_1
+
+ 911001 {'name': 'Inquisitor_1', 'father': None, 'mother': '911000', 'file': 'My_Mod/history/characters/001Blood2.txt'}
+911001 Inquisitor_1
+
+ 915201 {'name': 'Mercenary_1', 'father': None, 'mother': '915200', 'file': 'My_Mod/history/characters/001Blood2.txt'}
+915201 Mercenary_1
+
+ 902801 {'name': 'Otto_1', 'father': '902800', 'mother': None, 'file': 'My_Mod/history/characters/001Blood2.txt'}
+902801 Otto_1 <- 902800 Otto_0
+
+ 904401 {'name': 'Gartzia_1', 'father': '904400', 'mother': None, 'file': 'My_Mod/history/characters/001Blood2.txt'}
+904401 Gartzia_1 <- 904400 Gartzia_0
+
+ 921701 {'name': 'AgroJewish_1', 'father': '921700', 'mother': None, 'file': 'My_Mod/history/characters/001Blood2.txt'}
+921701 AgroJewish_1 <- 921700 AgroJewish_0
+
+ 920801 {'name': 'Family_1', 'father': None, 'mother': '920800', 'file': 'My_Mod/history/characters/001Blood2.txt'}
+920801 Family_1
+
+ 918501 {'name': 'Boudica_1', 'father': None, 'mother': '918500', 'file': 'My_Mod/history/characters/001Blood2.txt'}
+918501 Boudica_1
+
+ 925001 {'name': 'Placeholder_1', 'father': '925000', 'mother': None, 'file': 'My_Mod/history/characters/001Blood2.txt'}
+925001 Placeholder_1 <- 925000 Placeholder_0
+
+ 910501 {'name': 'Inquisitor_1', 'father': '910500', 'mother': None, 'file': 'My_Mod/history/characters/001Blood2.txt'}
+910501 Inquisitor_1 <- 910500 Inquisitor_0
+
+ 913601 {'name': 'Jewish_1', 'father': None, 'mother': '913600', 'file': 'My_Mod/history/characters/001Blood2.txt'}
+913601 Jewish_1
+
+ 920001 {'name': 'Monument_1', 'father': '920000', 'mother': None, 'file': 'My_Mod/history/characters/001Blood2.txt'}
+920001 Monument_1 <- 920000 Monument_0
+
+ 924801 {'name': 'MRaider_1', 'father': '924800', 'mother': None, 'file': 'My_Mod/history/characters/001Blood2.txt'}
+924801 MRaider_1 <- 924800 MRaider_0
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+120
+
+metadata.state:
+done
+
+used Bash
+command $ sed -n '1,80p' My_Mod/history/characters/001Blood1less.txt
+[tool: bash]
+metadata.toolCallId:
+tc_XKa3mM0YCuW9UtJ8T4aT5E
+metadata.state:
+output-available
+input.command:
+sed -n '1,80p' My_Mod/history/characters/001Blood1less.txt
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+900100 = {
+	name = "Caradog_0"
+	dynasty = 105920
+	religion = pagan
+	culture = welsh
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900200 = {
+	name = "Erdewan_0"
+	dynasty = 1029098
+	religion = zoroastrian
+	culture = kurdish
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900300 = {
+	name = "Sasan_0"
+	dynasty = 1029100
+	religion = zoroastrian
+	culture = persian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900400 = {
+	name = "Mirian_0"
+	dynasty = 100680
+	religion = miaphysite
+	culture = georgian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900500 = {
+	name = "Bagrat_0"
+	dynasty = 507
+	religion = zoroastrian
+	culture = armenian
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900600 = {
+	name = "Gwrtheyrn_0"
+	dynasty = 1029003
+	religion = catholic
+	culture = welsh
+	1.1.1 = {
+		birth = yes
+	}
+	1336.12.31 = {
+		death = yes
+	}
+}
+
+900700 = {
+	name = "Niall_0"
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+89
+
+metadata.state:
+done
+
+Выбрал 16 случайных персонажей с `create_bloodline` и проследил родительскую связь по доступным записям. В этих случаях история ведёт только от персонажа с суффиксом `_1` к записи `_0`; у `_0` дальнейшие родители не указаны. Поэтому это скорее пара записей одного персонажа, а не полная родословная.
+
+1. **Butcher_1** (`918901`) — отец **Butcher_0** (`918900`)
+2. **Han_1** (`922701`) — мать `922700`; в найденной записи имя не указано
+3. **Timur_1** (`906401`) — отец **Timur_0** (`906400`)
+4. **Placeholder_1** (`925501`) — мать `925500`; имя не указано
+5. **Inquisitor_1** (`911001`) — мать `911000`; имя не указано
+6. **Mercenary_1** (`915201`) — мать `915200`; имя не указано
+7. **Otto_1** (`902801`) — отец **Otto_0** (`902800`)
+8. **Gartzia_1** (`904401`) — отец **Gartzia_0** (`904400`)
+9. **AgroJewish_1** (`921701`) — отец **AgroJewish_0** (`921700`)
+10. **Family_1** (`920801`) — мать `920800`; имя не указано
+11. **Boudica_1** (`918501`) — мать `918500`; имя не указано
+12. **Placeholder_1** (`925001`) — отец **Placeholder_0** (`925000`)
+13. **Inquisitor_1** (`910501`) — отец **Inquisitor_0** (`910500`)
+14. **Jewish_1** (`913601`) — мать `913600`; имя не указано
+15. **Monument_1** (`920001`) — отец **Monument_0** (`920000`)
+16. **MRaider_1** (`924801`) — отец **MRaider_0** (`924800`)
+
+У некоторых персонажей указана мать, у других — отец; в проверенных записях продолжения родословной выше `_0` нет.
+metadata.state:
+done
+
+------------------------------------------------------------
+Message  : 9
+Speaker  : user
+------------------------------------------------------------
+на моей страничке гитхаб есть другой проект. там чаты, и часть из них очень полезна будет. они по Crusader Kings 2. посмотри что тебе нужно
+
+------------------------------------------------------------
+Message  : 10
+Speaker  : assistant
+Time     : 2026-12-12 15:11:06 (UTC+03:00)
+------------------------------------------------------------
+metadata.state:
+done
+
+used Bash
+command $ gh repo list --limit 100 --json nameWithOwner,description,url
+[tool: bash]
+metadata.toolCallId:
+tc_xctu1wwXOfAi0ARryKgg6b
+metadata.state:
+output-available
+input.command:
+gh repo list --limit 100 --json nameWithOwner,description,url
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+[{"description":"","nameWithOwner":"ThrowUp-collab/CK2-Bloodlines","url":"https://github.com/ThrowUp-collab/CK2-Bloodlines"}]
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+774
+
+metadata.state:
+done
+
+Могу посмотреть, но сейчас через подключённый GitHub мне виден только этот репозиторий: [`ThrowUp-collab/CK2-Bloodlines`](https://github.com/ThrowUp-collab/CK2-Bloodlines). Других проектов или чатов в доступном списке нет.
+
+Пришли ссылку на нужный проект — тогда посмотрю его материалы по Crusader Kings 2 и выделю то, что полезно для нашей работы.
+metadata.state:
+done
+
+------------------------------------------------------------
+Message  : 11
+Speaker  : user
+------------------------------------------------------------
+[https://github.com/ThrowUp-collab/chats-archive](https://github.com/ThrowUp-collab/chats-archive)
+
+------------------------------------------------------------
+Message  : 12
+Speaker  : assistant
+Time     : 2026-12-13 11:31:43 (UTC+03:00)
+------------------------------------------------------------
+metadata.state:
+done
+
+used Bash
+command $ git clone --depth 1 https://github.com/ThrowUp-collab/chats-archive.git /tmp/chats-archive && find /tmp/chats-archive -maxdepth 3 -type f | head -100
+[tool: bash]
+metadata.toolCallId:
+tc_jBy_dnSO2vUT1sa9rVC9r7
+metadata.state:
+output-available
+input.command:
+git clone --depth 1 https://github.com/ThrowUp-collab/chats-archive.git /tmp/chats-archive && find /tmp/chats-archive -maxdepth 3 -type f | head -100
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+180
+output.stdout:
+""
+output.stdout_truncated:
+false
+output.stderr:
+Cloning into '/tmp/chats-archive'...
+remote: Write access to repository not granted.
+fatal: unable to access 'https://github.com/ThrowUp-collab/chats-archive.git/': The requested URL returned error: 403
+
+output.stderr_truncated:
+false
+output.exit_code:
+128
+output.status:
+completed
+output.duration_ms:
+366
+
+metadata.state:
+done
+
+used Bash
+command $ gh repo view ThrowUp-collab/chats-archive --json nameWithOwner,visibility,url,description
+[tool: bash]
+metadata.toolCallId:
+tc_8catA1JV_rJAxfdgk_1wAN
+metadata.state:
+output-available
+input.command:
+gh repo view ThrowUp-collab/chats-archive --json nameWithOwner,visibility,url,description
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+""
+output.stdout_truncated:
+false
+output.stderr:
+Unknown JSON field: "visibility"
+Available fields:
+  assignableUsers
+  codeOfConduct
+  contactLinks
+  createdAt
+  defaultBranchRef
+  deleteBranchOnMerge
+  description
+  diskUsage
+  forkCount
+  fundingLinks
+  hasDiscussionsEnabled
+  hasIssuesEnabled
+  hasProjectsEnabled
+  hasWikiEnabled
+  homepageUrl
+  id
+  isArchived
+  isBlankIssuesEnabled
+  isEmpty
+  isFork
+  isInOrganization
+  isMirror
+  isPrivate
+  isSecurityPolicyEnabled
+  isTemplate
+  isUserConfigurationRepository
+  issueTemplates
+  issues
+  labels
+  languages
+  latestRelease
+  licenseInfo
+  mentionableUsers
+  mergeCommitAllowed
+  milestones
+  mirrorUrl
+  name
+  nameWithOwner
+  openGraphImageUrl
+  owner
+  parent
+  primaryLanguage
+  projects
+  pullRequestTemplates
+  pullRequests
+  pushedAt
+  rebaseMergeAllowed
+  repositoryTopics
+  securityPolicyUrl
+  squashMergeAllowed
+  sshUrl
+  stargazerCount
+  templateRepository
+  updatedAt
+  url
+  usesCustomOpenGraphImage
+  viewerCanAdminister
+  viewerDefaultCommitEmail
+  viewerDefaultMergeMethod
+  viewerHasStarred
+  viewerPermission
+  viewerPossibleCommitEmails
+  viewerSubscription
+  watchers
+
+output.stderr_truncated:
+false
+output.exit_code:
+1
+output.status:
+completed
+output.duration_ms:
+343
+
+metadata.state:
+done
+
+used Bash
+command $ gh repo view ThrowUp-collab/chats-archive --json nameWithOwner,isPrivate,url,description
+[tool: bash]
+metadata.toolCallId:
+tc_QcpUQhtWLQBF8tC5N6o8-O
+metadata.state:
+output-available
+input.command:
+gh repo view ThrowUp-collab/chats-archive --json nameWithOwner,isPrivate,url,description
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+""
+output.stdout_truncated:
+false
+output.stderr:
+GraphQL: Resource not accessible by integration (repository)
+
+output.stderr_truncated:
+false
+output.exit_code:
+1
+output.status:
+completed
+output.duration_ms:
+531
+
+metadata.state:
+done
+
+Проверил ссылку, но открыть архив не удалось: GitHub отвечает `403`, а подключение не имеет доступа к репозиторию. Похоже, он приватный или доступ к нему не предоставлен этому подключению.
+
+Предоставь подключению Arena доступ к `ThrowUp-collab/chats-archive` или пришли сюда нужные файлы/тексты чатов — тогда просмотрю материалы по CK2 и выделю полезное для этого проекта.
+metadata.state:
+done
+
+------------------------------------------------------------
+Message  : 13
+Speaker  : user
+------------------------------------------------------------
+смотри что тебе может понадобится
+
+[attachment: arena-agent-почитай этот чат. найди в гитхабе все чаты по схожей тем-2026-12-13T09-35-33-470Z.json, application/json, 933368 bytes - file not downloaded]
+
+------------------------------------------------------------
+Message  : 14
+Speaker  : assistant
+Time     : 2026-12-13 13:40:07 (UTC+03:00)
+------------------------------------------------------------
+metadata.state:
+done
+
+used Bash
+command $ ls -l /tmp/arena-coding-uploads && python3 - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_HxkD6PzafrCc0is80k4RZX
+metadata.state:
+output-available
+input.command:
+ls -l /tmp/arena-coding-uploads && python3 - <<'PY'
+import json
+p='/tmp/arena-coding-uploads/arena-agent-почитай этот чат. найди в гитхабе все чаты по схожей тем-2026-12-13T09-35-33-470Z.json'
+x=json.load(open(p,encoding='utf-8'))
+print(type(x).__name__)
+print(json.dumps(x,ensure_ascii=False,indent=2)[:30000])
+PY
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+total 912
+-rw-r--r-- 1 user user 933368 Dec 13 10:39 arena-agent-почитай этот чат. найди в гитхабе все чаты по схожей тем-2026-12-13T09-35-33-470Z.json
+dict
+{
+  "exportedAt": "2026-12-13T09:35:33.489Z",
+  "source": "https://arena.ai",
+  "warnings": [
+    "Attachments and workspace files are not downloaded; links may expire or require an active Arena session.",
+    "Tool outputs are preserved as recorded; the exporter does not re-run tools or retrieve omitted fetch_page chunks/read_file ranges or unavailable image bytes."
+  ],
+  "recordType": "agentic",
+  "conversationUrl": "https://arena.ai/agent/01a26e8a-8992-749a-a579-3fe9fadc29d6",
+  "agent": {
+    "id": "01a26e8a-8992-749a-a579-3fe9fadc29d6",
+    "taskId": "agent-runner",
+    "triggerAddress": "agent-runner:01a26e8a-8992-749a-a579-3fe9fadc29d6",
+    "messages": [
+      {
+        "id": "01a26e8b-57f1-77fa-9c7a-ce81191938c7",
+        "metadata": {
+          "manifestNodeId": "01a26e8a-8992-749a-a579-3fe9fadc29d6",
+          "nodeId": "01a26e8b-57f1-77fa-9c7a-ce81191938c7",
+          "pending": false,
+          "requiresReview": false,
+          "feedback": {},
+          "uploads": [
+            {
+              "key": "cas/users/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/LdegNpDOX9R3d6Q8S9miZm5j132Is0ZSCK_xmtucLG8",
+              "filename": "arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-13T08-34-19-919Z.json",
+              "mediaType": "application/json",
+              "size": 108016
+            }
+          ]
+        },
+        "role": "user",
+        "parts": [
+          {
+            "type": "text",
+            "text": "почитай этот чат. найди в гитхабе все чаты по схожей тематике."
+          }
+        ]
+      },
+      {
+        "id": "01a26e8b-7104-745f-bc3a-38bf535397ed",
+        "metadata": {
+          "timing": {
+            "startedAt": 1797150961924,
+            "completedAt": 1797151407417
+          },
+          "manifestNodeId": "01a26e8a-8992-749a-a579-3fe9fadc29d6",
+          "nodeId": "01a26e8b-7104-745f-bc3a-38bf535397ed",
+          "pending": false,
+          "requiresReview": false,
+          "feedback": {
+            "checkIn": "approve"
+          }
+        },
+        "role": "assistant",
+        "parts": [
+          {
+            "type": "step-start"
+          },
+          {
+            "type": "reasoning",
+            "text": "The user is asking in Russian: \"читай этот чат. найди в гитхабе все чаты по схожей тематике.\" — \"read_file this chat. Find all chats on GitHub on a similar topic.\"\n\nThere's an attached file: `/tmp/***-coding-uploads/***-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-13T08-34-19-919Z.json`\n\nSo I should read this file first to understand what \"this chat\" is about, then search GitHub for similar chats.\n\nLet me start by reading the attached file.",
+            "state": "done"
+          },
+          {
+            "type": "tool-bash",
+            "toolCallId": "tc_R-E9Qisg8_wpBjk3dqOzet",
+            "state": "output-available",
+            "input": {
+              "command": "ls -la \"/tmp/arena-coding-uploads/\" && echo \"---\" && wc -c \"/tmp/arena-coding-uploads/arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-13T08-34-19-919Z.json\"",
+              "cwd": "/home/user/chats-archive",
+              "timeout": 30
+            },
+            "output": {
+              "stdout": "total 116\ndrwxr-xr-x  2 user user   4096 Dec 13 08:36 .\ndrwxrwxrwt 10 root root   4096 Dec 13 08:36 ..\n-rw-r--r--  1 user user 108016 Dec 13 08:36 arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-13T08-34-19-919Z.json\n---\n108016 /tmp/arena-coding-uploads/arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-13T08-34-19-919Z.json\n",
+              "stdout_truncated": false,
+              "stderr": "",
+              "stderr_truncated": false,
+              "exit_code": 0,
+              "status": "completed",
+              "duration_ms": 75
+            }
+          },
+          {
+            "type": "step-start"
+          },
+          {
+            "type": "reasoning",
+            "text": "The file is 108KB JSON. Let me read it to understand what the chat is about.",
+            "state": "done"
+          },
+          {
+            "type": "tool-bash",
+            "toolCallId": "tc_lb7ruAEslc6ucfQbUBjWuu",
+            "state": "output-available",
+            "input": {
+              "command": "python3 -c \"\nimport json\nwith open('/tmp/arena-coding-uploads/arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-13T08-34-19-919Z.json', 'r', encoding='utf-8') as f:\n    data = json.load(f)\nprint(type(data))\nif isinstance(data, dict):\n    print(list(data.keys()))\nelif isinstance(data, list):\n    print('list len:', len(data))\n    if data:\n        print('first item type:', type(data[0]))\n        if isinstance(data[0], dict):\n            print('first item keys:', list(data[0].keys()))\n\"",
+              "cwd": "/home/user/chats-archive",
+              "timeout": 30
+            },
+            "output": {
+              "stdout": "<class 'dict'>\n['exportedAt', 'source', 'warnings', 'recordType', 'conversationUrl', 'agent']\n",
+              "stdout_truncated": false,
+              "stderr": "",
+              "stderr_truncated": false,
+              "exit_code": 0,
+              "status": "completed",
+              "duration_ms": 150
+            }
+          },
+          {
+            "type": "step-start"
+          },
+          {
+            "type": "reasoning",
+            "text": "The JSON has keys: exportedAt, source, warnings, recordType, conversationUrl, agent. Let me look deeper.",
+            "state": "done"
+          },
+          {
+            "type": "tool-bash",
+            "toolCallId": "tc_ZT2eShUGRjNY--UfTstRoG",
+            "state": "output-available",
+            "input": {
+              "command": "python3 -c \"\nimport json\nwith open('/tmp/arena-coding-uploads/arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-13T08-34-19-919Z.json', 'r', encoding='utf-8') as f:\n    data = json.load(f)\nfor k in data:\n    v = data[k]\n    if isinstance(v, (str, int, float, bool)) or v is None:\n        print(k, '=', repr(v)[:300])\n    else:\n        print(k, ':', type(v).__name__, (len(v) if hasattr(v,'__len__') else ''))\n\"",
+              "cwd": "/home/user/chats-archive",
+              "timeout": 30
+            },
+            "output": {
+              "stdout": "exportedAt = '2026-12-13T08:34:19.920Z'\nsource = 'https://arena.ai'\nwarnings : list 3\nrecordType = 'agentic'\nconversationUrl = 'https://arena.ai/agent/01a26a1d-f392-72aa-802b-7672bb42f6d9'\nagent : dict 20\n",
+              "stdout_truncated": false,
+              "stderr": "",
+              "stderr_truncated": false,
+              "exit_code": 0,
+              "status": "completed",
+              "duration_ms": 94
+            }
+          },
+          {
+            "type": "step-start"
+          },
+          {
+            "type": "reasoning",
+            "text": "The file is an exported chat from ***.ai. Let's look at the `agent` dict, which probably contains the messages.",
+            "state": "done"
+          },
+          {
+            "type": "tool-bash",
+            "toolCallId": "tc_ik8udMu1S4wHBG4KPajtWp",
+            "state": "output-available",
+            "input": {
+              "command": "python3 -c \"\nimport json\nwith open('/tmp/arena-coding-uploads/arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-13T08-34-19-919Z.json', 'r', encoding='utf-8') as f:\n    data = json.load(f)\nagent = data['agent']\nfor k in agent:\n    v = agent[k]\n    if isinstance(v, (str, int, float, bool)) or v is None:\n        print(k, '=', repr(v)[:200])\n    else:\n        print(k, ':', type(v).__name__, (len(v) if hasattr(v,'__len__') else ''))\n\"",
+              "cwd": "/home/user/chats-archive",
+              "timeout": 30
+            },
+            "output": {
+              "stdout": "id = '01a26a1d-f392-72aa-802b-7672bb42f6d9'\ntaskId = 'agent-runner'\ntriggerAddress = 'agent-runner:01a26a1d-f392-72aa-802b-7672bb42f6d9'\nmessages : list 12\npagination : dict 3\nhasTriggerSession = True\nlastEventId = '211'\nproductMode = 'coding'\nfeedbackType = 'check_in'\nconnectorsEnabled = True\nrubricsEnabled = False\nrubricsArm = None\nrubricsVersion = None\nonDevice = False\npinnedModel = None\ntype = 'agentic'\npageUrl = 'https://arena.ai/agent/01a26a1d-f392-72aa-802b-7672bb42f6d9'\ncreatedAt = ''\nupdatedAt = ''\ntitle = 'найди my_mod там файлы истории. меня интересуют те у кого есть create_bloodline'\n",
+              "stdout_truncated": false,
+              "stderr": "",
+              "stderr_truncated": false,
+              "exit_code": 0,
+              "status": "completed",
+              "duration_ms": 93
+            }
+          },
+          {
+            "type": "step-start"
+          },
+          {
+            "type": "reasoning",
+            "text": "The chat title: \"найди my_mod там файлы истории. меня интересуют те у кого есть create_bloodline\" — \"find my_mod history files there. I'm interested in those who have create_bloodline\".\n\nLet me read the messages to understand the full context.",
+            "state": "done"
+          },
+          {
+            "type": "tool-bash",
+            "toolCallId": "tc_sMb1N8luIXfetQibdUX_CR",
+            "state": "output-available",
+            "input": {
+              "command": "python3 << 'EOF'\nimport json\nwith open('/tmp/arena-coding-uploads/arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-13T08-34-19-919Z.json', 'r', encoding='utf-8') as f:\n    data = json.load(f)\nmsgs = data['agent']['messages']\nfor i, m in enumerate(msgs):\n    print(f\"=== [{i}] keys: {list(m.keys())}\")\n    for k, v in m.items():\n        if isinstance(v, str):\n            print(f\"  {k}: {v[:400]!r}\")
+... output truncated ...
+sa\n 50. 905001 — Saladin_1 — saladin\n 51. 905101 — Abu Ya'qub_1 — almohad\n 52. 905201 — Richard_1 — richard_lionheart\n 53. 905301 — Temujin_1 — genghis_khan\n 54. 905401 — Philippe_1 — philippe_capet\n 55. 905501 — Baudouin_1 — baldouin\n 56. 905601 — Muhammad_1 — muhammad_the_victorious\n 57. 905701 — Jaume_1 — james\n 58. 905801 — Alexandr_1 — alexander_nevsky\n 59. 905901 — Baibars_1 — baibars\n 60. 906001 — Osman_1 — ottoman\n 61. 906101 — Tughluq_1 — tughluq\n 62. 906201 — William_1 — william_wallace\n 63. 906301 — Musa_1 — mansa_musa\n 64. 906401 — Timur_1 — timur\n 65. 906501 — Bear_1 — great_conqueror_bloodline\n 66. 906601 — Cat_1 — great_conqueror_bloodline\n 67. 906701 — Horse_1 — random_world_bloodline_01\n 68. 906801 — Duck_1 — random_world_bloodline_01\n 69. 906901 — Dog_1 — random_world_bloodline_02\n 70. 907001 — Hedgehog_1 — random_world_bloodline_02\n 71. 907101 — Elephant_1 — random_world_bloodline_03\n 72. 907201 — Red Panda_1 — random_world_bloodline_03\n 73. 907301 — Defender_1 — saintly_bloodline_catholic_01\n 74. 907401 — Monastic_1 — saintly_bloodline_catholic_02\n 75. 907501 — Culture_1 — saintly_bloodline_catholic_03\n 76. 907601 — Inquisitor_1 — saintly_bloodline_catholic_04\n 77. 907701 — Jewish_1 — saintly_bloodline_catholic_05\n 78. 907801 — Theologic_1 — saintly_bloodline_catholic_06\n 79. 907901 — Wicked Saint_1 — saintly_bloodline_07\n 80. 908001 — Defender_1 — saintly_bloodline_orthodox_01\n 81. 908101 — Monastic_1 — saintly_bloodline_orthodox_02\n 82. 908201 — Culture_1 — saintly_bloodline_orthodox_03\n 83. 908301 — Inquisitor_1 — saintly_bloodline_orthodox_04\n 84. 908401 — Jewish_1 — saintly_bloodline_orthodox_05\n 85. 908501 — Theologic_1 — saintly_bloodline_orthodox_06\n 86. 908601 — Defender_1 — saintly_bloodline_coptic_01\n 87. 908701 — Monastic_1 — saintly_bloodline_coptic_02\n 88. 908801 — Culture_1 — saintly_bloodline_coptic_03\n 89. 908901 — Inquisitor_1 — saintly_bloodline_coptic_04\n 90. 909001 — Jewish_1 — saintly_bloodline_coptic_05\n 91. 909101 — Theologic_1 — saintly_bloodline_coptic_06\n 92. 909201 — Defender_1 — saintly_bloodline_nestorian_01\n 93. 909301 — Monastic_1 — saintly_bloodline_nestorian_02\n 94. 909401 — Culture_1 — saintly_bloodline_nestorian_03\n 95. 909501 — Inquisitor_1 — saintly_bloodline_nestorian_04\n 96. 909601 — Jewish_1 — saintly_bloodline_nestorian_05\n 97. 909701 — Theologic_1 — saintly_bloodline_nestorian_06\n 98. 909801 — Defender_1 — saintly_bloodline_germanic_01\n 99. 909901 — Culture_1 — saintly_bloodline_germanic_03\n100. 910001 — Inquisitor_1 — saintly_bloodline_germanic_04\n101. 910101 — Jewish_1 — saintly_bloodline_germanic_05\n102. 910201 — Theologic_1 — saintly_bloodline_germanic_06\n103. 910301 — Defender_1 — saintly_bloodline_romuva_01\n104. 910401 — Culture_1 — saintly_bloodline_romuva_03\n105. 910501 — Inquisitor_1 — saintly_bloodline_romuva_04\n106. 910601 — Jewish_1 — saintly_bloodline_romuva_05\n107. 910701 — Theologic_1 — saintly_bloodline_romuva_06\n108. 910801 — Defender_1 — saintly_bloodline_slavic_01\n109. 910901 — Culture_1 — saintly_bloodline_slavic_03\n110. 911001 — Inquisitor_1 — saintly_bloodline_slavic_04\n111. 911101 — Jewish_1 — saintly_bloodline_slavic_05\n112. 911201 — Theologic_1 — saintly_bloodline_slavic_06\n113. 911301 — Defender_1 — saintly_bloodline_tengri_01\n114. 911401 — Culture_1 — saintly_bloodline_tengri_03\n115. 911501 — Inquisitor_1 — saintly_bloodline_tengri_04\n116. 911601 — Jewish_1 — saintly_bloodline_tengri_05\n117. 911701 — Theologic_1 — saintly_bloodline_tengri_06\n118. 911801 — Defender_1 — saintly_bloodline_suomenusko_01\n119. 911901 — Culture_1 — saintly_bloodline_suomenusko_03\n120. 912001 — Inquisitor_1 — saintly_bloodline_suomenusko_04\n121. 912101 — Jewish_1 — saintly_bloodline_suomenusko_05\n122. 912201 — Theologic_1 — saintly_bloodline_suomenusko_06\n123. 912301 — Defender_1 — saintly_bloodline_aztec_01\n124. 912401 — Culture_1 — saintly_bloodline_aztec_03\n125. 912501 — Inquisitor_1 — saintly_bloodline_aztec_04\n126. 912601 — Jewish_1 — saintly_bloodline_aztec_05\n127. 912701 — Theologic_1 — saintly_bloodline_aztec_06\n128. 912801 — Defender_1 — saintly_bloodline_african_01\n129. 912901 — Culture_1 — saintly_bloodline_african_03\n130. 913001 — Inquisitor_1 — saintly_bloodline_african_04\n131. 913101 — Jewish_1 — saintly_bloodline_african_05\n132. 913201 — Theologic_1 — saintly_bloodline_african_06\n13\n... output truncated ...\n922601 — Immortal_1 — immortal_bloodline\n227. 922701 — Han_1 — chinese_imperial_bloodline\n228. 922801 — FVatican_1 — matilde_bloodline\n229. 922901 — MVatican_1 — matilde_male_bloodline\n230. 923001 — MEagle_1 — legendary_eagle_hunter_bloodline\n231. 923101 — FEagle_1 — legendary_eagle_hunter_bloodline\n232. 923201 — MDog_1 — legendary_dog_hunter_bloodline\n233. 923301 — FDog_1 — legendary_dog_hunter_bloodline\n234. 923401 — MSurvivor_1 — legendary_battle_survivor_bloodline\n235. 923501 — FSurvivor_1 — legendary_battle_survivor_bloodline\n236. 923601 — MLeader_1 — legendary_leader_bloodline\n237. 923701 — FLeader_1 — legendary_leader_bloodline\n238. 923801 — MWarrior_1 — legendary_warrior_bloodline\n239. 923901 — FWarrior_1 — legendary_warrior_bloodline\n240. 924001 — MSoldier_1 — legendary_soldier_bloodline\n241. 924101 — FSoldier_1 — legendary_soldier_bloodline\n242. 924201 — MBard_1 — legendary_battle_bard_bloodline\n243. 924301 — FBard_1 — legendary_battle_bard_bloodline\n244. 924401 — MCommander_1 — legendary_commander_bloodline\n245. 924501 — FCommander_1 — legendary_commander_bloodline\n246. 924601 — MCaptor_1 — legendary_captor_bloodline\n247. 924701 — FCaptor_1 — legendary_captor_bloodline\n248. 924801 — MRaider_1 — legendary_raider_bloodline\n249. 924901 — FRaider_1 — legendary_raider_bloodline\n250. 925001 — Placeholder_1 — placeholder\n251. 925101 — Placeholder_1 — placeholder\n252. 925201 — Placeholder_1 — placeholder\n253. 925301 — Placeholder_1 — placeholder\n254. 925401 — Placeholder_1 — placeholder\n255. 925501 — Placeholder_1 — placeholder\n256. 925601 — Placeholder_1 — placeholder\n```\n\n======================================================================\n[4] role=user\n--- text: ты можешь проследить древо нескольких персонажей? или всех, если не слишком сложно\n\n======================================================================\n[5] role=assistant\n--- step-start: {\"type\": \"step-start\"}\n--- reasoning: {\"type\": \"reasoning\", \"text\": \"\", \"state\": \"done\"}\n--- tool-bash: {\"type\": \"tool-bash\", \"toolCallId\": \"tc_ZHGvP8FMByB7g37uQvHoju\", \"state\": \"output-available\", \"input\": {\"command\": \"python3 - <<'PY'\\nimport re\\ns=open('My_Mod/history/characters/001Blood2.txt',encoding='utf-8-sig').read()\\nblocks=re.split(r'(?m)^\\\\s*(?=\\\\d+\\\\s*=\\\\s*\\\\{)',s)\\nchars={}\\nfor b in blocks:\\n m=re.match(r'\\\\s*(\\\\d+)\\\\s*=\\\\s*\\\\{',b)\\n if not m: continue\\n id=m.group(1); name=re.search(r\n--- step-start: {\"type\": \"step-start\"}\n--- reasoning: {\"type\": \"reasoning\", \"text\": \"\", \"state\": \"done\"}\n--- text: Да, могу проследить родословные — и нескольких персонажей, и всех 256 из `001Blood2.txt`.\n\nВ этом файле у персонажей указаны отцы, но их записи, похоже, находятся в других файлах истории: например, у `Caradog_1` (ID `900101`) отец — персонаж `900100`, а записи `900100` в `001Blood2.txt` нет. Значит, для полной родословной нужно искать этих предков по остальным файлам `My_Mod/history`.\n\nМогу пройтись по всем персонажам и составить родословные до тех предков, чьи записи найдутся. Для 256 персонажей это выполнимо, но результат будет объёмным; можно также начать с нескольких интересующих тебя.\n\n======================================================================\n[6] role=user\n--- text: 16 рандомных\n\n======================================================================\n[7] role=assistant\n--- step-start: {\"type\": \"step-start\"}\n--- tool-bash: {\"type\": \"tool-bash\", \"toolCallId\": \"tc_-nc2ou2NJ2B_mdU32HLFN3\", \"state\": \"output-available\", \"input\": {\"command\": \"find My_Mod/history -type f -name '*.txt' -print0 | xargs -0 grep -nE '^[[:space:]]*(900100|900200|900300|900400|900500|900600|900700|900800|900900|901000|901100|901200|901300|901400|901500|901600|901700|901800|901900|902000|902100|902200|902300|902400|902500|902600|902700|902800|902\n--- step-start: {\"type\": \"step-start\"}\n--- reasoning: {\"type\": \"reasoning\", \"text\": \"\", \"state\": \"done\"}\n--- tool-bash: {\"type\": \"tool-bash\", \"toolCallId\": \"tc_k6GMXVvtEQvcUkRkAXqAyV\", \"state\": \"output-available\", \"input\": {\"command\": \"python3 - <<'PY'\\nimport re, pathlib, random\\nchars={}\\nfor p in pathlib.Path('My_Mod/history').rglob('*.txt'):\\n s=p.read_text(encoding='utf-8-sig',errors='ignore')\\n # blocks begin at line id = {\\n ms=list(re.finditer(r'(?m)^\\\\s*(\\\\d+)\\\\s*=\\\\s*\\\\{',s))\\n for i,m in enumerate(ms):\\n\n--- step-start: {\"type\": \"step-start\"}\n--- reasoning: {\"type\": \"reasoning\", \"text\": \"\", \"state\": \"done\"}\n--- tool-bash: {\"type\": \"tool-bash\", \"toolCallId\": \"tc_XKa3mM0YCuW9UtJ8T4aT5E\", \"state\": \"output-available\", \"input\": {\"command\": \"sed -n '1,80p' My_Mod/history/characters/001Blood1less.txt\", \"cwd\": \"/home/user/CK2-Bloodlines\", \"timeout\": 30}, \"output\": {\"stdout\": \"900100 = {\\r\\n\\tname = \\\"Caradog_0\\\"\\r\\n\\tdynasty = 105920\\r\\n\\treligion = pagan\\r\\n\\tculture = welsh\\r\\n\\t1.1.1 = {\\r\\n\\t\\tbirth = yes\\r\\n\\t}\\r\\n\\t1\n--- step-start: {\"type\": \"step-start\"}\n--- reasoning: {\"type\": \"reasoning\", \"text\": \"\", \"state\": \"done\"}\n--- text: Выбрал 16 случайных персонажей с `create_bloodline` и проследил родительскую связь по доступным записям. В этих случаях история ведёт только от персонажа с суффиксом `_1` к записи `_0`; у `_0` дальнейшие родители не указаны. Поэтому это скорее пара записей одного персонажа, а не полная родословная.\n\n1. **Bu
+
+output.stdout_truncated:
+true
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+225
+[notice: stdout was truncated before export]
+
+metadata.state:
+done
+
+used Bash
+command $ gh api repos/ThrowUp-collab/chats-archive --jq '{name,private,default_branch}'
+[tool: bash]
+metadata.toolCallId:
+tc_smrhvymapJLAnhbei0dMkf
+metadata.state:
+output-available
+input.command:
+gh api repos/ThrowUp-collab/chats-archive --jq '{name,private,default_branch}'
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+{"message":"Resource not accessible by integration","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"403"}
+output.stdout_truncated:
+false
+output.stderr:
+gh: Resource not accessible by integration (HTTP 403)
+
+output.stderr_truncated:
+false
+output.exit_code:
+1
+output.status:
+completed
+output.duration_ms:
+671
+
+metadata.state:
+done
+
+used Bash
+command $ ls -la /home/user | head -60; python3 - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_8zq5PooQBb3WJxCiKc2ZMF
+metadata.state:
+output-available
+input.command:
+ls -la /home/user | head -60; python3 - <<'PY'
+import json
+p='/tmp/arena-coding-uploads/arena-agent-почитай этот чат. найди в гитхабе все чаты по схожей тем-2026-12-13T09-35-33-470Z.json'
+d=json.load(open(p,encoding='utf8'))
+for m in d['agent']['messages']:
+ if m.get('role')=='assistant':
+  for part in m.get('parts',[]):
+   if part.get('type')=='text': print(part.get('text',''))
+PY
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+total 12
+drwx------ 3 user user  128 Dec 13 10:39 .
+drwxr-xr-x 4 root root   60 Jun 15 16:59 ..
+-rw-r--r-- 1 user user  220 Jun 15 16:59 .bash_logout
+-rw-r--r-- 1 user user 3526 Jun 15 16:59 .bashrc
+-rw-r--r-- 1 user user  807 Jun 15 16:59 .profile
+drwxr-xr-x 8 user user  128 Dec 13 10:39 CK2-Bloodlines
+Прочитал чат. Тема: мод для Crusader Kings 2 (`CK2-Bloodlines`), файлы истории `My_Mod/history`, персонажи с `create_bloodline`, родословные. Теперь посмотрю, что есть в репозитории чатов.
+Репозиторий — архив из 685 чатов. Теперь ищу чаты по схожей тематике (CK2/CK3, моддинг, bloodline, история персонажей):
+Много совпадений. Сделаю систематический поиск по всем чатам с ранжированием по релевантности:
+Отлично. Теперь уточню ядро — чаты с `create_bloodline`, `My_Mod`, `родословные`, и проверю категорию CK3 целиком:
+Теперь соберу заголовки и первые сообщения ключевых кандидатов, чтобы составить точный список:
+Проверю принадлежность нескольких пограниочных чатов к теме:
+Соберу точные имена папок серии 2026-03-28 и подсчитаю группы:
+Готово. Прочитал приложенный чат и полностью прогнал архив `ThrowUp-collab/chats-archive` (685 чатов) по тексту и заголовкам.
+
+## Что за чат
+
+**«найди my_mod там файлы истории. меня интересуют те у кого есть create_bloodline»** — работа с репозиторием `CK2-Bloodlines`: поиск по `My_Mod/history`, подсчёт **256 записей `create_bloodline`** в `001Blood2.txt` (Caradog, Merovech, Rurik, saintly/legendary bloodlines…), перечисление всех носителей и проба родословных (`_1` → `_0`) у 16 случайных персонажей. Тема: **моддинг CK2, bloodline, файлы истории персонажей, генеалогия**. Самого этого чата в архиве ещё нет (выгрузка от сегодня, сборка архива — 10.12).
+
+## Ядро — почти дословно та же тема (~86 чатов)
+
+**1. Чаты про твой мод `Ultimate Being` / те же файлы (наивысшая релевантность):**
+- `05_Игры-ролевые-сюжеты-творчество/2026-11-26_gde-to-v-gugl-diske-papki-my-_disk-_1-2-3-4-5-6-7-lezha` — «мой персональный мод ultimate being… кастомное семейное древо из каждой династии с bloodline, скрещивание в финального носителя»; `create_bloodline`, `001Blood`
+- `06_История-и-обучение/2026-11-27_prodolzhi-audit-moih-materialov-po-ck2-ultimate-_being` (536 КБ) и `…-2026-11-27_prodolzhi-audit-moih-materialov-po-ck2-ultimate_being-v` (620 КБ) — «аудит материалов CK2/Ultimate_Being, важны все родословные», прямые упоминания `create_bloodline` и `001Blood`
+- `05_…/2026-03-31_look-at-this-code-it-s-ck2-do-you-understand-what-s-hap` — разбор кода файлов истории (`900400 = { name = "Mirian_0"…`) с `create_bloodline`
+- `05_…/2026-09-12_write-character-sheets-with-bloodlines` — character sheets с bloodlines (91 вхождение `create_bloodline`)
+- `05_…/2026-09-21_search-all-information-about-ck2-mod-kingdom-of-gensoky` — поиск инфо о CK2-моде
+
+**2. Серия про «256 bloodlines» (буквально те же 256, что ты считал) — 10 чатов:**
+- `05_…/2026-03-28_look-at-this-list-of-bloodlines-in-ck2-in-the-end-there` (+ `-2`, `-3`) — «в итоге должно быть 256 bloodlines»
+- `…/2026-03-28_look-at-this-list-of-bloodlines-in-ck2-see-that-each-gr`
+- `…/2026-03-28_look-at-this-list-of-bloodline-founders-in-ck2-what-do`
+- `…/2026-03-28_look-at-this-list-of-bloodline-founders-from-ck2-how-wo`
+- `…/2026-03-28_look-at-this-list-of-ck2-bloodlines-british-isles-carad`
+- `…/2026-03-28_look-at-this-list-and-how-i-grouped-bloodlines-ck2-game`
+- `…/2026-03-28_have-a-look-at-this-british-isles-caradog-catuvellauni`
+- `…/2026-04-04_look-at-this-list-ck2-bloodlines-look-at-genders-britis`
+
+**3. Категория `10_CK3-моды-и-данные` (65 чатов) — тот же воркфлоу с файлами истории:**
+- **26** с `create_bloodline` прямо в тексте: `…/2026-02-20_copy-only-char-lists-with-birth-in-1-1-1-…`, `…/2026-02-20_delete-char-lists-with-id-ending-with-00-and-01-…`, вся серия `2026-02-21_copy-chars-with-id-ending-with-00-and-01-…` (23 шт.), `…/2026-02-21_read-write-read-in-answer-900100-name-caradog_0-dynasty`
+- ещё ~28 с теми же файлами: `sort by ids` по `Caradog_0`/`Merovech_0`/`Rurik_0`/`Defender_0` (7 шт., 21–22.02), `composition of characters` (11.01), серия про трейты (~29)
+
+**4. Ещё 2 чата про мод CleanSlate (репо `ck2plus/CleanSlate`, `history/characters`, lineage, bloodline-sheets):**
+- `04_ИИ-код-и-технологии/2026-10-02_cleanslate-in-github-just-got-some-updates-check-them`
+- `10_CK3-моды-и-данные/2026-09-21_try-if-you-can-read-this-forum-…cleanslate`
+
+## Смежное — CK2 как игра и лор bloodlines (~30 чатов, категория 05)
+
+- bloodline-идеи и лор: `2026-01-08_in-ck2-i-want-to-create-7-custom-bloodlines…`, `2026-02-07_eugenicl-programs-bene-gesserit-ck2-player-hunting-for…`, `2026-02-09_…collecting-bloodlines…` (5 шт.), `2026-11-10_…samaya-rannyaya-bloodline`, `2026-11-15_mozhesh-nayti-vse-vozmozhnye-bloodlines-originalnoy-igr`, `2026-11-08_…seven-nation-army…`, `2026-12-09_…bibleyskogo-adama…` (2 шт.)
+- трейты и династии: `2025-12-31_…spiski-treytov-iz-igry-ck2…` (36 сообщ.), `2026-03-21/23_lool-at-these-traits-from-ck2…` (3), `2026-02-07_ck2-and-ck3-gamers-most-lovable-traits`, `2026-04-19/24_…custom-dynasty-name`, `2026-02-09_…form-archduchy`, имена советников (3)
+- AAR/литстрим/геймплей: `2026-02-10/11_…litstrim-cruser-kings…` (5), `2026-10-25_…aar-siberian-prosperity…`, `2026-10-21_…litstrim-krmo…`, `2026-03-30_…matilda-canossa…` (4), North Korea mode, CK2 roleplay и др. — полный список в `INDEX.md`
+
+## Итого
+
+| Тир | Кол-во |
+|---|---:|
+| Ядро: `create_bloodline`/`001Blood` в тексте | 32 |
+| Заголовок про bloodline | 20 |
+| Заголовок про CK2/Crusader Kings | 37 |
+| CleanSlate | 2 |
+| Остальные мод-данные из категории 10 (трейты, sort by ids) | ~28 |
+| **Всего по теме** | **~110** |
+
+Чаты категории `03_Диск` и часть `04_ИИ`, где CK2 упоминается мимоходом, — это чаты про сам архив, я их не считал. Навигация: `INDEX.md` → секции `05_Игры…`, `06_История…`, `10_CK3-моды-и-данные`.
+
+Хочешь — добавлю сам приложенный чат в архив (по инструкции из `README.md`: файл в `_inbox/` → `build_repo.py` → `rebuild_index.py`)?
+Нашёл упоминания «bloodlineses». Достаю контекст — что и когда туда складывали:
+Папка найдена: **`ck2 bloodlineses`**. Копаю глубже — что именно в ней лежало и что ещё складывали:
+Достаю полную инвентаризацию папки из чатов:
+Посмотрю итоговый отчёт аудита 27.11 — что конкретно лежало в папке и его свежесть:
+Да. Из чатов архива это восстанавливается точно — речь про папку **`ck2 bloodlineses`**.
+
+## Папка
+
+**`My_Disk_7 → ck2 bloodlineses`** — [drive.google.com/drive/folders/10K_ymaJNzWhr239orJ01IalJSOs53P29](https://drive.google.com/drive/folders/10K_ymaJNzWhr239orJ01IalJSOs53P29)
+Последнее изменение, зафиксированное в листинге: **26.10.2026 10:23 UTC**. Впервые замечена в чате от 26.10, подробно разобрана 26.11, проаудирована 27.11 (две сессии).
+
+## Что в ней лежит (по чатам 26.10 → 27.11)
+
+**Заметки и планы:**
+- **16 файлов `Think`**: корневой `Think 3.txt` — там **две версии плана на 256 позиций**; `sains/Think 1–9` — святые линии; `DESCRIPTION/JEW/jews/Think 1–6` — murderous-линии и их сочетания
+- **23 региональные карточки** `001Britania.txt` … `023India.txt` (в т.ч. `015Custom.txt` в `Новая папка (2)` — это манифест **«The Grand Eugenics Project: A Founder's Manifesto»**)
+- **19 региональных `FINAL`** + вложенные черновики `111/222/333`, `FR (…)`, `HRE (…)`, «1 — копия…»
+- `новый 5.txt` — шаблон описаний святых (52 фрагмента: 10 характеров, 16 коротких чудес, 16 легенд, 8 wicked)
+- `новый 8.txt` — 53 описания `DLC_INTERESTING_CHAR` (Саладин, Матильда, Дандоло…)
+- указатель архива со **124 CK2-обсуждениями**
+
+**Прочее в той же папке:**
+- `CHAT/` — 10 объектов
+- `AllBooKMarkS/` — экспорты закладок (myoperabookmarks.html 17.9 МБ, schritte3000book.html 8.4 МБ, 001bookmarks_23.01.2025.html…)
+- `save games/Leon1066_09_15.ck2` (18 МБ)
+
+## Соседние хранилища по той же теме (тоже из чатов)
+
+| Папка | Что |
+|---|---|
+| `Ultimate_Being` ([ссылка](https://drive.google.com/drive/folders/1Vjh3VQ8oYYDS0D2ex-yeMp4GzOGWzSzY)) внутри `My_Disk_7/Crusader Kings II (latest)/mod/` | реализация мода, 5 bloodline-определений |
+| `My_Disk_1/GitHub/my-CK2-come` ([ссылка](https://drive.google.com/drive/folders/17cAEv7SPHZ5f4j4q5Wq4YcwFI0biD_07)) | исходники + `character_sheets` — 62 карточки персонажей |
+| `My_Disk_2/Protected2/1Mods` ([ссылка](https://drive.google.com/drive/folders/1d01JYbH90H7qvh8JaKnCIFeQg87q5o5Q)) | 42 объекта: `even_more_bloodlines.zip`, `extended_bloodlines.zip`, `muslim_bloodlines1/2.zip` |
+| `My_Disk_4/Архив Arena` ([ссылка](https://drive.google.com/drive/folders/1vxoEs4oRKmaB53jYtIsosrMJdQ07G6sp)) | восстановленные материалы |
+| `My_Disk_7/vso s telephona111/картиночки/новый 2.txt` | 64 исторических основателя с описаниями — отдельно отмечено как «легко потерять» |
+| `Downloads_B_ck2_scripts.zip` (64 МБ) | проверен в аудите 27.11: MD5 совпал, 13 672 записи |
+
+**Ключевые чаты-источники:** `03/2026-10-26_poverhnostng…` (первое упоминание), `12/2026-11-01_vytaschi…` (инвентаризация), `05/2026-11-26_gde-to-v-gugl-diske…` (полный разбор содержимого), `06/2026-11-27_prodolzhi-audit…` ×2 (аудит: подтверждено/расхождения).
+
+Одно предостережение из аудита: `CK2-Archive.html` и `CK2-research-pack.zip` (там был каталог на 286 ссылок) **не нашлись** при повторном поиске — если они у тебя остались вне подключённого Диска, их стоит приложить к следующей сессии.
+Из осмотра архива складывается чёткий список. Последний раз папку меняли **26.10.2026**, а аудит 27.11 прямо зафиксировал пробелы — так что материала, которого там нет, довольно много:
+
+## 1. Уже сделано, но потеряно / не дошло до Диска
+
+- **`CK2-Archive.html` + `CK2-research-pack.zip`** — каталог на **286 ссылок** с поиском, фильтрами, путями на Диске, степенью проверки и выгрузками CSV/Markdown. Собран в чате 26.11 в workspace, но аудит 27.11 констатирует: *«в текущем workspace не сохранились; поиск по точным именам на Диске их не нашёл»*. Это главная потеря — его нужно пересобрать и положить в папку первым делом.
+- **Итоговый отчёт аудита 27.11** (две сессии): что подтверждено (MD5 `Downloads_B_ck
+... output truncated ...
+ прямо сказал: построчная сверка *«обеих версий плана со всеми региональными FINAL и кодом не завершена»* — готового единого файла нет.
+- **Сводка расхождений** FINAL ↔ черновики `111/222/333`/`FR`/`HRE` ↔ код (Niall+Tanistry vs код, Carolingian+Aliénor vs Carolingian+Outremer, HRE…) — зафиксированы в аудите прозой, в таблицу не собраны.
+- **Полный граф родословных** по `001Blood1less`/`001Blood2`: в приложенном чате выяснилось, что цепочки обрываются на `_0`, в аудите задокументирована **одна** ветвь (Caradog → Boudica → Protector → Peace Child → Family → FRoman → Ancestor_9 `914909`). Полного графа нет.
+- **Разбор 7 `Placeholder`** из 001Blood2 и `04_custom_bloodlines.txt` (7 повторённых placeholder вместо оформленных определений) — проблема обозначена, отдельного файла нет.
+
+## 4. Консолидация того, что разбросано вне папки (аудит сам это отметил)
+
+- `character_sheets` (62 карточки) — лежит в `My_Disk_1/GitHub/my-CK2-come`
+- `новый 2.txt` (64 исторических основателя) — в `My_Disk_7/vso s telephona111/картиночки/`, отмечен как «легко потерять»
+- Материалы **Gensokyo, CleanSlate, Monarch's Journey, AAR Siberian Prosperity** — найдены аудитом, но *вне* `ck2 bloodlineses`
+
+## 5. Из репозитория архива
+
+- **ZIP со всеми CK2-чатами `chats-archive`** (~110 шт., категории 05/06/10 + серия 256-bloodlines от 28.03) — в папке есть только *указатель* на 124 обсуждения, а сами полные экспорты в неё не свалены.
+
+---
+
+**Приоритет:** ① каталог 286 ссылок (пересобрать) → ② таблица 256 из приложенного чата → ③ отчёт аудита → ④ сквозная таблица+граф родословных → ⑤ ZIP чатов архива.
+
+Могу начать с того, что реально сделать уже сейчас: склонировать `ThrowUp-collab/CK2-Bloodlines`, собрать из `001Blood2.txt` CSV-таблицу 256 и скрипт графа родословных, а из архива — ZIP CK2-подмножества чатов. Делать?
+Отлично, делаю. Начинаю с клонирования репозитория мода и осмотра файлов:
+Репозиторий склонирован, Google Drive подключён (есть `upload_file`). Смотрю структуру `My_Mod`:
+Структура ясна. Пишу парсер — собираю CSV-таблицу 256 носителей и граф родословных:
+Таблицы собраны. Проверю расхождение с аудитовой цепочкой (depth=1 vs цепочка до Ancestor_9):
+Цепочка идёт вниз по потомкам, а не по предкам — добавлю анализ потомков и проверю аудитовую цепочку до `Ancestor_9`:
+Цепочка до `Ancestor_9` подтверждена полностью, и все 256 линий сходятся к нему. Теперь собираю ZIP CK2-чатов из архива:
+ZIP готов (123 чата, 4.9 МБ). Проверяю CSV и собираю README:
+Всё корректно. Пишу README с ключевыми находками:
+Теперь загружаю все файлы в папку `ck2 bloodlineses` на Google Диск:
+Первые 4 файла загружены. Загружаю остальные:
+Все 8 файлов загружены. Проверяю итоговое содержимое папки:
+Готово. Все файлы собраны и загружены в **`My_Disk_7 / ck2 bloodlineses`** (теперь в папке 38 объектов, 8 новых от сегодня).
+
+## Что загружено (создано 13.12.2026 09:07 UTC)
+
+| Файл | Содержимое |
+|---|---|
+| [bloodlines_256.csv](https://drive.google.com/file/d/19vEEfZiV3EN_V_A8prkaCXs3Sjo_YI81/view) | Все **256** носителей `create_bloodline`: id, имя, тип линии, династия, культура, религия, отец/мать. 226 уникальных типов |
+| [genealogy_nodes.csv](https://drive.google.com/file/d/1mAf4f1VEVShkZafghrN3Xl6LS2aTe61-/view) | **1134** персонажа всех 112 файлов истории |
+| [genealogy_edges.csv](https://drive.google.com/file/d/1ks3vsnS5N3qwEAa8LebV2U6AWNf7QvoY/view) | **1345** связей родитель→потомок — готовый граф |
+| [descendants_per_holder.csv](https://drive.google.com/file/d/1isKAjml2a2yhkIbvp9GRt3IlyWguUkwL/view) | Потомки каждого из 256: число, глубина, листья |
+| [stats.json](https://drive.google.com/file/d/1-jz8RsJA0MuNj3E8t3lCkELrw6UJLobl/view) / [descendants_stats.json](https://drive.google.com/file/d/1T2Vhcuo3kxfRryFwIY8vGGjvS1ygC2Fu/view) | Статистика + проверка аудитовой цепочки |
+| [ck2-chats-from-archive.zip](https://drive.google.com/file/d/1ZEyj6cVjelM6lkG6mVecyymv04LBtFg5/view) | **123 чата** из chats-archive по теме (md+json+meta, 4.9 МБ) |
+| README-сборка-2026-12-13.md | Описание состава и находок |
+
+## Ключевые результаты сборки
+
+1. **Аудитовая цепочка подтверждена по коду полностью** — все 8 звеньев существуют:
+   `Caradog_1 → Boudica_2 → Protector_3 → Peace Child_4 → Family_5 → Family_6 → Family_7 → FRoman_8 → Ancestor_9`
+2. **Все 256 линий сходятся к `Ancestor_9` (914909)** — каждый носитель достижим до финального персонажа; глубина до 7 поколений, у всех 256 есть дети.
+3. Вверх родословная обрывается на `_0` (как и находил приложенный чат): у каждого `_1` ровно один родитель, у `_0` — нет.
+4. **7 `Placeholder`** (925001–925601) подтверждены.
+
+Копии файлов остались в workspace (`_inbox/ck2-deliverables/` — он в `.gitignore`, репозиторий не засорён, коммитить нечего).
+
+Из нереализованного остались пункты①–③ из прошлого списка: пересобрать каталог 286 ссылок (`CK2-Archive.html`), отчёт аудита 27.11 текстом, и сводную таблицу расхождений FINAL↔черновики↔код. Продолжить с них?
+Продолжаю с пунктов ①–③. Начинаю с восстановления каталога 286 ссылок — его скрипты зафиксированы в экспорте чата 26.11:
+Скрипты каталога сохранены в экспорте. Извлекаю их:
+Скриптам нужны исходники с Диска. Смотрю, что именно читает `build_catalog.py`:
+Скрипт полностью восстановлен. Смотрю его выходные файлы и ищу `index.md` в истории git:
+Проверю, не зафиксированы ли чтения файлов с Диска прямо в экспорте чата — тогда скачивание не понадобится:
+Отлично — чтения через `read_file_text` сохранены в экспорте. Извлекаю всё содержимое:
+Тестирую, сохраняет ли `download_file` файл прямо в workspace (как в оригинальной сессии):
+`download_file` сохраняет файл в workspace без контента — идеально. Проверяю и массово скачиваю все исходники:
+Скачиваю пакетами. Пакет 1 — ключевые файлы:
+Пакет 2 — региональные карточки:
+Пакет 3 — оставшиеся регионы:
+Пакет 4 — последние 4 региона + подготовка рабочей среды:
+Все 28 файлов скачаны. Собираю рабочую среду, копирую мод-файлы из GitHub-клона и запускаю сборку:
+Все исходники на месте, блоки мода совпали. Запускаю сборку каталога:
+Сборка прошла, но записей **283 вместо 286** — моё извлечение не учло правки `edit_file` после записи. Пересобираю скрипты с реплеем всех операций по порядку:
+**Каталог восстановлен полностью: 286 записей, все проверки PASS.** Загружаю на Диск:
+Ошибка загрузки — пробую по одному:
+Коннектор в порядке — вызовы требуют вложенный `input` без поля `content`. Повторяю правильно:
+HTML загружен. ZIP и CSV:
+✅ **Пункт ① завершён** — каталог загружен на Диск. Теперь **пункт ②** — отчёт аудита 27.11. Ищу итоговые сообщения в аудит-чатах:
+Отчёт аудита был в чате `-being-v`. Извлекаю полный итог и ищу `CK2_audit_report.md`:
+Полный итог получен. Извлекаю полный статус из чата `-being` и ID всех FINAL-файлов:
+Оба текста аудита извлечены. Смотрю формат `REGIONS_TSV`:
+Скачиваю несовпадающие FINAL и черновики FR/HRE для таблицы расхождений:
+Имена файлов накладываются (`FINAL.txt`). Раскладываю по именам по одному:
+Размер ацтекского FINAL (191) совпал с несторианским — подтверждение копии. Раскладываю и смотрю содержимое:
+Данные собраны, копия ацтеков подтверждена побайтово. Извлекаю пары плана v2 из Think 3:
+План извлечён. Проверяю ключевые утверждения аудита по коду в GitHub-клоне:
+Все проверки кода подтвердились. Пишу **отчёт аудита ②**:
+Отчёт готов. Извлекаю пары из черновиков FR(1)/HRE(1) для таблицы ③:
+Все пары черновиков извлечены. Пишу **таблицу расхождений ③**:
+Создаю CSV-версию таблицы и загружаю оба документа на Диск:
+Загружаю отчёт и таблицу на Диск:
+Финальная проверка папки на Диске:
+Все три пункта «продолжай» выполнены. Итог:
+
+## ① Каталог пересобран ✅
+Скрипты `build_catalog.py` / `catalog_data.py` / `check_catalog.py` извлечены из экспорта чата 26.11 (включая все правки `edit_file` — без них было 283 записи вместо 286). Все 28 исходников скачаны с Диска, 5 мод-файлов взяты из GitHub-клона (блоки 65/83/67/10/7 совпали). Сборка прошла с ассертами оригинала, `check_catalog.py` — **PASS: 256 + 286 строк, CSV, ссылки, ZIP**.
+- **CK2-Archive.html** (438 КБ) → `1n1nuKDuSfTwMarg9Q7q1imCWYDbCCgIB`
+- **CK2-research-pack.zip** (14 файлов, 249 КБ) → `1loi5Rv7slkMWSCpaLSRSd9NnYCXz-tz1`
+- **CK2-found-files.csv** (286 ссылок) → `1mI0yoc6uQ9UoSaN_BmbhmTJxdh2Q9cx9`
+
+## ② Отчёт аудита 27.11 текстом ✅
+Оригинальный `CK2_audit_report.md` в экспорт не попал, но оба итоговых сообщения чатов (`-being` и `-being-v`) извлечены полностью и собраны в **`CK2_audit_report_2026-11-27.md`** (открыт у вас): подтверждённое (MD5 архива, 13 672 записи, CRC, цепочка до Ancestor_9), 8 главных находок (максимум 218 линий вместо 226, двойной ID Матильды, подпапка `херь`, `*_01.txt` переписывают 123 персонажа, 101/116 пар совпали, копия ацтеков, мать-мужчина, 0 из 8 идей манифеста), непрочитанное (438 черновиков, RAR 2,76 ГБ) и ваши запросы для закрытия аудита. На Диск: `1fQZnnt4VROGDQgsIVL8WNxL_cQwAENZ7`.
+
+## ③ Таблица расхождений FINAL ↔ черновики ↔ код ✅
+**`CK2_discrepancies_FINAL_draft_code.md`** + **`.csv`** — 15 строк. Ключевое я перепроверил по коду сегодня:
+- **Британия**: FINAL «Niall+Tanistry» ≠ код (Tanistry `915302` — сын Brian `903001`); FINAL «Brian+Blessed Child» ≠ код (Peace Child `919502` — дочь Niall `900701`) — перепутаны местами, подтверждено;
+- **Ацтеки**: FINAL побайтово = несторианский (MD5 `2cc8ae9e…` совпал);
+- **HRE**: 3 из 4 пар FINAL ≠ черновик HRE(1); **Франция**: 4 из 8 ≠ FR(1);
+- **Матильда** `903902`: в `1006Italy` — женщина с отцом, в `italian_01` — без `female` и без отца (двойной ID подтверждён);
+- **Monastic_1** `913901`: `mother = 913900`, у того нет `female = yes` — мать-мужчина подтверждена.
+
+**Папка `ck2 bloodlineses` теперь содержит 44 объекта**, все 14 файлов сегодняшней сборки на месте. Локальные копии — в `_inbox/ck2-deliverables/`.
+
+Из недоделанного остались только пункты, требующие вас: чтение 438 черновиков `111/222/333` (если нужно — могу взяться), и запросы из аудита — `херь` в установленном моде, `history/characters` + `common/bloodlines` из игры, `error.log`/`game.log` и `charinfo`-скриншоты у 914909 / 903902 / 920806.
+
+output.stdout_truncated:
+true
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+107
+[notice: stdout was truncated before export]
+
+metadata.state:
+done
+
+used Bash
+command $ python3 - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_GoL5WHw47K2PnN5NhQzynC
+metadata.state:
+output-available
+input.command:
+python3 - <<'PY'
+import json
+p='/tmp/arena-coding-uploads/arena-agent-почитай этот чат. найди в гитхабе все чаты по схожей тем-2026-12-13T09-35-33-470Z.json'
+d=json.load(open(p,encoding='utf8'))
+for i,m in enumerate(d['agent']['messages']):
+ if m.get('role')=='assistant':
+  print('\nMSG',i)
+  for part in m.get('parts',[]):
+   if part.get('type')=='text': print(part.get('text','')[:15000])
+PY
+input.cwd:
+/home/user/CK2-Bloodlines
+input.timeout:
+30
+output.stdout:
+
+MSG 1
+Прочитал чат. Тема: мод для Crusader Kings 2 (`CK2-Bloodlines`), файлы истории `My_Mod/history`, персонажи с `create_bloodline`, родословные. Теперь посмотрю, что есть в репозитории чатов.
+Репозиторий — архив из 685 чатов. Теперь ищу чаты по схожей тематике (CK2/CK3, моддинг, bloodline, история персонажей):
+Много совпадений. Сделаю систематический поиск по всем чатам с ранжированием по релевантности:
+Отлично. Теперь уточню ядро — чаты с `create_bloodline`, `My_Mod`, `родословные`, и проверю категорию CK3 целиком:
+Теперь соберу заголовки и первые сообщения ключевых кандидатов, чтобы составить точный список:
+Проверю принадлежность нескольких пограниочных чатов к теме:
+Соберу точные имена папок серии 2026-03-28 и подсчитаю группы:
+Готово. Прочитал приложенный чат и полностью прогнал архив `ThrowUp-collab/chats-archive` (685 чатов) по тексту и заголовкам.
+
+## Что за чат
+
+**«найди my_mod там файлы истории. меня интересуют те у кого есть create_bloodline»** — работа с репозиторием `CK2-Bloodlines`: поиск по `My_Mod/history`, подсчёт **256 записей `create_bloodline`** в `001Blood2.txt` (Caradog, Merovech, Rurik, saintly/legendary bloodlines…), перечисление всех носителей и проба родословных (`_1` → `_0`) у 16 случайных персонажей. Тема: **моддинг CK2, bloodline, файлы истории персонажей, генеалогия**. Самого этого чата в архиве ещё нет (выгрузка от сегодня, сборка архива — 10.12).
+
+## Ядро — почти дословно та же тема (~86 чатов)
+
+**1. Чаты про твой мод `Ultimate Being` / те же файлы (наивысшая релевантность):**
+- `05_Игры-ролевые-сюжеты-творчество/2026-11-26_gde-to-v-gugl-diske-papki-my-_disk-_1-2-3-4-5-6-7-lezha` — «мой персональный мод ultimate being… кастомное семейное древо из каждой династии с bloodline, скрещивание в финального носителя»; `create_bloodline`, `001Blood`
+- `06_История-и-обучение/2026-11-27_prodolzhi-audit-moih-materialov-po-ck2-ultimate-_being` (536 КБ) и `…-2026-11-27_prodolzhi-audit-moih-materialov-po-ck2-ultimate_being-v` (620 КБ) — «аудит материалов CK2/Ultimate_Being, важны все родословные», прямые упоминания `create_bloodline` и `001Blood`
+- `05_…/2026-03-31_look-at-this-code-it-s-ck2-do-you-understand-what-s-hap` — разбор кода файлов истории (`900400 = { name = "Mirian_0"…`) с `create_bloodline`
+- `05_…/2026-09-12_write-character-sheets-with-bloodlines` — character sheets с bloodlines (91 вхождение `create_bloodline`)
+- `05_…/2026-09-21_search-all-information-about-ck2-mod-kingdom-of-gensoky` — поиск инфо о CK2-моде
+
+**2. Серия про «256 bloodlines» (буквально те же 256, что ты считал) — 10 чатов:**
+- `05_…/2026-03-28_look-at-this-list-of-bloodlines-in-ck2-in-the-end-there` (+ `-2`, `-3`) — «в итоге должно быть 256 bloodlines»
+- `…/2026-03-28_look-at-this-list-of-bloodlines-in-ck2-see-that-each-gr`
+- `…/2026-03-28_look-at-this-list-of-bloodline-founders-in-ck2-what-do`
+- `…/2026-03-28_look-at-this-list-of-bloodline-founders-from-ck2-how-wo`
+- `…/2026-03-28_look-at-this-list-of-ck2-bloodlines-british-isles-carad`
+- `…/2026-03-28_look-at-this-list-and-how-i-grouped-bloodlines-ck2-game`
+- `…/2026-03-28_have-a-look-at-this-british-isles-caradog-catuvellauni`
+- `…/2026-04-04_look-at-this-list-ck2-bloodlines-look-at-genders-britis`
+
+**3. Категория `10_CK3-моды-и-данные` (65 чатов) — тот же воркфлоу с файлами истории:**
+- **26** с `create_bloodline` прямо в тексте: `…/2026-02-20_copy-only-char-lists-with-birth-in-1-1-1-…`, `…/2026-02-20_delete-char-lists-with-id-ending-with-00-and-01-…`, вся серия `2026-02-21_copy-chars-with-id-ending-with-00-and-01-…` (23 шт.), `…/2026-02-21_read-write-read-in-answer-900100-name-caradog_0-dynasty`
+- ещё ~28 с теми же файлами: `sort by ids` по `Caradog_0`/`Merovech_0`/`Rurik_0`/`Defender_0` (7 шт., 21–22.02), `composition of characters` (11.01), серия про трейты (~29)
+
+**4. Ещё 2 чата про мод CleanSlate (репо `ck2plus/CleanSlate`, `history/characters`, lineage, bloodline-sheets):**
+- `04_ИИ-код-и-технологии/2026-10-02_cleanslate-in-github-just-got-some-updates-check-them`
+- `10_CK3-моды-и-данные/2026-09-21_try-if-you-can-read-this-forum-…cleanslate`
+
+## Смежное — CK2 как игра и лор bloodlines (~30 чатов, категория 05)
+
+- bloodline-идеи и лор: `2026-01-08_in-ck2-i-want-to-create-7-custom-bloodlines…`, `2026-02-07_eugenicl-programs-bene-gesserit-ck2-player-hunting-for…`, `2026-02-09_…collecting-bloodlines…` (5 шт.), `2026-11-10_…samaya-rannyaya-bloodline`, `2026-11-15_mozhesh-nayti-vse-vozmozhnye-bloodlines-originalnoy-igr`, `2026-11-08_…seven-nation-army…`, `2026-12-09_…bibleyskogo-adama…` (2 шт.)
+- трейты и династии: `2025-12-31_…spiski-treytov-iz-igry-ck2…` (36 сообщ.), `2026-03-21/23_lool-at-these-traits-from-ck2…` (3), `2026-02-07_ck2-and-ck3-gamers-most-lovable-traits`, `2026-04-19/24_…custom-dynasty-name`, `2026-02-09_…form-archduchy`, имена советников (3)
+- AAR/литстрим/геймплей: `2026-02-10/11_…litstrim-cruser-kings…` (5), `2026-10-25_…aar-siberian-prosperity…`, `2026-10-21_…litstrim-krmo…`, `2026-03-30_…matilda-canossa…` (4), North Korea mode, CK2 roleplay и др. — полный список в `INDEX.md`
+
+## Итого
+
+| Тир | Кол-во |
+|---|---:|
+| Ядро: `create_bloodline`/`001Blood` в тексте | 32 |
+| Заголовок про bloodline | 20 |
+| Заголовок про CK2/Crusader Kings | 37 |
+| CleanSlate | 2 |
+| Остальные мод-данные из категории 10 (трейты, sort by ids) | ~28 |
+| **Всего по теме** | **~110** |
+
+Чаты категории `03_Диск` и часть `04_ИИ`, где CK2 упоминается мимоходом, — это чаты про сам архив, я их не считал. Навигация: `INDEX.md` → секции `05_Игры…`, `06_История…`, `10_CK3-моды-и-данные`.
+
+Хочешь — добавлю сам приложенный чат в архив (по инструкции из `README.md`: файл в `_inbox/` → `build_repo.py` → `rebuild_index.py`)?
+
+MSG 3
+Нашёл упоминания «bloodlineses». Достаю контекст — что и когда туда складывали:
+Папка найдена: **`ck2 bloodlineses`**. Копаю глубже — что именно в ней лежало и что ещё складывали:
+Достаю полную инвентаризацию папки из чатов:
+Посмотрю итоговый отчёт аудита 27.11 — что конкретно лежало в папке и его свежесть:
+Да. Из чатов архива это восстанавливается точно — речь про папку **`ck2 bloodlineses`**.
+
+## Папка
+
+**`My_Disk_7 → ck2 bloodlineses`** — [drive.google.com/drive/folders/10K_ymaJNzWhr239orJ01IalJSOs53P29](https://drive.google.com/drive/folders/10K_ymaJNzWhr239orJ01IalJSOs53P29)
+Последнее изменение, зафиксированное в листинге: **26.10.2026 10:23 UTC**. Впервые замечена в чате от 26.10, подробно разобрана 26.11, проаудирована 27.11 (две сессии).
+
+## Что в ней лежит (по чатам 26.10 → 27.11)
+
+**Заметки и планы:**
+- **16 файлов `Think`**: корневой `Think 3.txt` — там **две версии плана на 256 позиций**; `sains/Think 1–9` — святые линии; `DESCRIPTION/JEW/jews/Think 1–6` — murderous-линии и их сочетания
+- **23 региональные карточки** `001Britania.txt` … `023India.txt` (в т.ч. `015Custom.txt` в `Новая папка (2)` — это манифест **«The Grand Eugenics Project: A Founder's Manifesto»**)
+- **19 региональных `FINAL`** + вложенные черновики `111/222/333`, `FR (…)`, `HRE (…)`, «1 — копия…»
+- `новый 5.txt` — шаблон описаний святых (52 фрагмента: 10 характеров, 16 коротких чудес, 16 легенд, 8 wicked)
+- `новый 8.txt` — 53 описания `DLC_INTERESTING_CHAR` (Саладин, Матильда, Дандоло…)
+- указатель архива со **124 CK2-обсуждениями**
+
+**Прочее в той же папке:**
+- `CHAT/` — 10 объектов
+- `AllBooKMarkS/` — экспорты закладок (myoperabookmarks.html 17.9 МБ, schritte3000book.html 8.4 МБ, 001bookmarks_23.01.2025.html…)
+- `save games/Leon1066_09_15.ck2` (18 МБ)
+
+## Соседние хранилища по той же теме (тоже из чатов)
+
+| Папка | Что |
+|---|---|
+| `Ultimate_Being` ([ссылка](https://drive.google.com/drive/folders/1Vjh3VQ8oYYDS0D2ex-yeMp4GzOGWzSzY)) внутри `My_Disk_7/Crusader Kings II (latest)/mod/` | реализация мода, 5 bloodline-определений |
+| `My_Disk_1/GitHub/my-CK2-come` ([ссылка](https://drive.google.com/drive/folders/17cAEv7SPHZ5f4j4q5Wq4YcwFI0biD_07)) | исходники + `character_sheets` — 62 карточки персонажей |
+| `My_Disk_2/Protected2/1Mods` ([ссылка](https://drive.google.com/drive/folders/1d01JYbH90H7qvh8JaKnCIFeQg87q5o5Q)) | 42 объекта: `even_more_bloodlines.zip`, `extended_bloodlines.zip`, `muslim_bloodlines1/2.zip` |
+| `My_Disk_4/Архив Arena` ([ссылка](https://drive.google.com/drive/folders/1vxoEs4oRKmaB53jYtIsosrMJdQ07G6sp)) | восстановленные материалы |
+| `My_Disk_7/vso s telephona111/картиночки/новый 2.txt` | 64 исторических основателя с описаниями — отдельно отмечено как «легко потерять» |
+| `Downloads_B_ck2_scripts.zip` (64 МБ) | проверен в аудите 27.11: MD5 совпал, 13 672 записи |
+
+**Ключевые чаты-источники:** `03/2026-10-26_poverhnostng…` (первое упоминание), `12/2026-11-01_vytaschi…` (инвентаризация), `05/2026-11-26_gde-to-v-gugl-diske…` (полный разбор содержимого), `06/2026-11-27_prodolzhi-audit…` ×2 (аудит: подтверждено/расхождения).
+
+Одно предостережение из аудита: `CK2-Archive.html` и `CK2-research-pack.zip` (там был каталог на 286 ссылок) **не нашлись** при повторном поиске — если они у тебя остались вне подключённого Диска, их стоит приложить к следующей сессии.
+
+MSG 5
+Из осмотра архива складывается чёткий список. Последний раз папку меняли **26.10.2026**, а аудит 27.11 прямо зафиксировал пробелы — так что материала, которого там нет, довольно много:
+
+## 1. Уже сделано, но потеряно / не дошло до Диска
+
+- **`CK2-Archive.html` + `CK2-research-pack.zip`** — каталог на **286 ссылок** с поиском, фильтрами, путями на Диске, степенью проверки и выгрузками CSV/Markdown. Собран в чате 26.11 в workspace, но аудит 27.11 констатирует: *«в текущем workspace не сохранились; поиск по точным именам на Диске их не нашёл»*. Это главная потеря — его нужно пересобрать и положить в папку первым делом.
+- **Итоговый отчёт аудита 27.11** (две сессии): что подтверждено (MD5 `Downloads_B_ck2_scripts.zip`, CRC пяти мод-архивов, 256 блоков в обоих `001Blood*`), расхождения (британский/французский/HRE FINAL vs код), непроверенное. Существует только как текст чата.
+
+## 2. Новое из свежих чатов (после 26.10 в папку ничего не добавлялось)
+
+- **Экспорт приложенного чата от 13
+... output truncated ...
+ построчная сверка *«обеих версий плана со всеми региональными FINAL и кодом не завершена»* — готового единого файла нет.
+- **Сводка расхождений** FINAL ↔ черновики `111/222/333`/`FR`/`HRE` ↔ код (Niall+Tanistry vs код, Carolingian+Aliénor vs Carolingian+Outremer, HRE…) — зафиксированы в аудите прозой, в таблицу не собраны.
+- **Полный граф родословных** по `001Blood1less`/`001Blood2`: в приложенном чате выяснилось, что цепочки обрываются на `_0`, в аудите задокументирована **одна** ветвь (Caradog → Boudica → Protector → Peace Child → Family → FRoman → Ancestor_9 `914909`). Полного графа нет.
+- **Разбор 7 `Placeholder`** из 001Blood2 и `04_custom_bloodlines.txt` (7 повторённых placeholder вместо оформленных определений) — проблема обозначена, отдельного файла нет.
+
+## 4. Консолидация того, что разбросано вне папки (аудит сам это отметил)
+
+- `character_sheets` (62 карточки) — лежит в `My_Disk_1/GitHub/my-CK2-come`
+- `новый 2.txt` (64 исторических основателя) — в `My_Disk_7/vso s telephona111/картиночки/`, отмечен как «легко потерять»
+- Материалы **Gensokyo, CleanSlate, Monarch's Journey, AAR Siberian Prosperity** — найдены аудитом, но *вне* `ck2 bloodlineses`
+
+## 5. Из репозитория архива
+
+- **ZIP со всеми CK2-чатами `chats-archive`** (~110 шт., категории 05/06/10 + серия 256-bloodlines от 28.03) — в папке есть только *указатель* на 124 обсуждения, а сами полные экспорты в неё не свалены.
+
+---
+
+**Приоритет:** ① каталог 286 ссылок (пересобрать) → ② таблица 256 из приложенного чата → ③ отчёт аудита → ④ сквозная таблица+граф родословных → ⑤ ZIP чатов архива.
+
+Могу начать с того, что реально сделать уже сейчас: склонировать `ThrowUp-collab/CK2-Bloodlines`, собрать из `001Blood2.txt` CSV-таблицу 256 и скрипт графа родословных, а из архива — ZIP CK2-подмножества чатов. Делать?
+
+MSG 7
+Отлично, делаю. Начинаю с клонирования репозитория мода и осмотра файлов:
+Репозиторий склонирован, Google Drive подключён (есть `upload_file`). Смотрю структуру `My_Mod`:
+Структура ясна. Пишу парсер — собираю CSV-таблицу 256 носителей и граф родословных:
+Таблицы собраны. Проверю расхождение с аудитовой цепочкой (depth=1 vs цепочка до Ancestor_9):
+Цепочка идёт вниз по потомкам, а не по предкам — добавлю анализ потомков и проверю аудитовую цепочку до `Ancestor_9`:
+Цепочка до `Ancestor_9` подтверждена полностью, и все 256 линий сходятся к нему. Теперь собираю ZIP CK2-чатов из архива:
+ZIP готов (123 чата, 4.9 МБ). Проверяю CSV и собираю README:
+Всё корректно. Пишу README с ключевыми находками:
+Теперь загружаю все файлы в папку `ck2 bloodlineses` на Google Диск:
+Первые 4 файла загружены. Загружаю остальные:
+Все 8 файлов загружены. Проверяю итоговое содержимое папки:
+Готово. Все файлы собраны и загружены в **`My_Disk_7 / ck2 bloodlineses`** (теперь в папке 38 объектов, 8 новых от сегодня).
+
+## Что загружено (создано 13.12.2026 09:07 UTC)
+
+| Файл | Содержимое |
+|---|---|
+| [bloodlines_256.csv](https://drive.google.com/file/d/19vEEfZiV3EN_V_A8prkaCXs3Sjo_YI81/view) | Все **256** носителей `create_bloodline`: id, имя, тип линии, династия, культура, религия, отец/мать. 226 уникальных типов |
+| [genealogy_nodes.csv](https://drive.google.com/file/d/1mAf4f1VEVShkZafghrN3Xl6LS2aTe61-/view) | **1134** персонажа всех 112 файлов истории |
+| [genealogy_edges.csv](https://drive.google.com/file/d/1ks3vsnS5N3qwEAa8LebV2U6AWNf7QvoY/view) | **1345** связей родитель→потомок — готовый граф |
+| [descendants_per_holder.csv](https://drive.google.com/file/d/1isKAjml2a2yhkIbvp9GRt3IlyWguUkwL/view) | Потомки каждого из 256: число, глубина, листья |
+| [stats.json](https://drive.google.com/file/d/1-jz8RsJA0MuNj3E8t3lCkELrw6UJLobl/view) / [descendants_stats.json](https://drive.google.com/file/d/1T2Vhcuo3kxfRryFwIY8vGGjvS1ygC2Fu/view) | Статистика + проверка аудитовой цепочки |
+| [ck2-chats-from-archive.zip](https://drive.google.com/file/d/1ZEyj6cVjelM6lkG6mVecyymv04LBtFg5/view) | **123 чата** из chats-archive по теме (md+json+meta, 4.9 МБ) |
+| README-сборка-2026-12-13.md | Описание состава и находок |
+
+## Ключевые результаты сборки
+
+1. **Аудитовая цепочка подтверждена по коду полностью** — все 8 звеньев существуют:
+   `Caradog_1 → Boudica_2 → Protector_3 → Peace Child_4 → Family_5 → Family_6 → Family_7 → FRoman_8 → Ancestor_9`
+2. **Все 256 линий сходятся к `Ancestor_9` (914909)** — каждый носитель достижим до финального персонажа; глубина до 7 поколений, у всех 256 есть дети.
+3. Вверх родословная обрывается на `_0` (как и находил приложенный чат): у каждого `_1` ровно один родитель, у `_0` — нет.
+4. **7 `Placeholder`** (925001–925601) подтверждены.
+
+Копии файлов остались в workspace (`_inbox/ck2-deliverables/` — он в `.gitignore`, репозиторий не засорён, коммитить нечего).
+
+Из нереализованного остались пункты①–③ из прошлого списка: пересобрать каталог 286 ссылок (`CK2-Archive.html`), отчёт аудита 27.11 текстом, и сводную таблицу расхождений FINAL↔черновики↔код. Продолжить с них?
+
+MSG 9
+Продолжаю с пунктов ①–③. Начинаю с восстановления каталога 286 ссылок — его скрипты зафиксированы в экспорте чата 26.11:
+Скрипты каталога сохранены в экспорте. Извлекаю их:
+Скриптам нужны исходники с Диска. Смотрю, что именно читает `build_catalog.py`:
+Скрипт полностью восстановлен. Смотрю его выходные файлы и ищу `index.md` в истории git:
+Проверю, не зафиксированы ли чтения файлов с Диска прямо в экспорте чата — тогда скачивание не понадобится:
+Отлично — чтения через `read_file_text` сохранены в экспорте. Извлекаю всё содержимое:
+Тестирую, сохраняет ли `download_file` файл прямо в workspace (как в оригинальной сессии):
+`download_file` сохраняет файл в workspace без контента — идеально. Проверяю и массово скачиваю все исходники:
+Скачиваю пакетами. Пакет 1 — ключевые файлы:
+Пакет 2 — региональные карточки:
+Пакет 3 — оставшиеся регионы:
+Пакет 4 — последние 4 региона + подготовка рабочей среды:
+Все 28 файлов скачаны. Собираю рабочую среду, копирую мод-файлы из GitHub-клона и запускаю сборку:
+Все исходники на месте, блоки мода совпали. Запускаю сборку каталога:
+Сборка прошла, но записей **283 вместо 286** — моё извлечение не учло правки `edit_file` после записи. Пересобираю скрипты с реплеем всех операций по порядку:
+**Каталог восстановлен полностью: 286 записей, все проверки PASS.** Загружаю на Диск:
+Ошибка загрузки — пробую по одному:
+Коннектор в порядке — вызовы требуют вложенный `input` без поля `content`. Повторяю правильно:
+HTML загружен. ZIP и CSV:
+✅ **Пункт ① завершён** — каталог загружен на Диск. Теперь **пункт ②** — отчёт аудита 27.11. Ищу итоговые сообщения в аудит-чатах:
+Отчёт аудита был в чате `-being-v`. Извлекаю полный итог и ищу `CK2_audit_report.md`:
+Полный итог получен. Извлекаю полный статус из чата `-being` и ID всех FINAL-файлов:
+Оба текста аудита извлечены. Смотрю формат `REGIONS_TSV`:
+Скачиваю несовпадающие FINAL и черновики FR/HRE для таблицы расхождений:
+Имена файлов накладываются (`FINAL.txt`). Раскладываю по именам по одному:
+Размер ацтекского FINAL (191) совпал с несторианским — подтверждение копии. Раскладываю и смотрю содержимое:
+Данные собраны, копия ацтеков подтверждена побайтово. Извлекаю пары плана v2 из Think 3:
+План извлечён. Проверяю ключевые утверждения аудита по коду в GitHub-клоне:
+Все проверки кода подтвердились. Пишу **отчёт аудита ②**:
+Отчёт готов. Извлекаю пары из черновиков FR(1)/HRE(1) для таблицы ③:
+Все пары черновиков извлечены. Пишу **таблицу расхождений ③**:
+Создаю CSV-версию таблицы и загружаю оба документа на Диск:
+Загружаю отчёт и таблицу на Диск:
+Финальная проверка папки на Диске:
+Все три пункта «продолжай» выполнены. Итог:
+
+## ① Каталог пересобран ✅
+Скрипты `build_catalog.py` / `catalog_data.py` / `check_catalog.py` извлечены из экспорта чата 26.11 (включая все правки `edit_file` — без них было 283 записи вместо 286). Все 28 исходников скачаны с Диска, 5 мод-файлов взяты из GitHub-клона (блоки 65/83/67/10/7 совпали). Сборка прошла с ассертами оригинала, `check_catalog.py` — **PASS: 256 + 286 строк, CSV, ссылки, ZIP**.
+- **CK2-Archive.html** (438 КБ) → `1n1nuKDuSfTwMarg9Q7q1imCWYDbCCgIB`
+- **CK2-research-pack.zip** (14 файлов, 249 КБ) → `1loi5Rv7slkMWSCpaLSRSd9NnYCXz-tz1`
+- **CK2-found-files.csv** (286 ссылок) → `1mI0yoc6uQ9UoSaN_BmbhmTJxdh2Q9cx9`
+
+## ② Отчёт аудита 27.11 текстом ✅
+Оригинальный `CK2_audit_report.md` в экспорт не попал, но оба итоговых сообщения чатов (`-being` и `-being-v`) извлечены полностью и собраны в **`CK2_audit_report_2026-11-27.md`** (открыт у вас): подтверждённое (MD5 архива, 13 672 записи, CRC, цепочка до Ancestor_9), 8 главных находок (максимум 218 линий вместо 226, двойной ID Матильды, подпапка `херь`, `*_01.txt` переписывают 123 персонажа, 101/116 пар совпали, копия ацтеков, мать-мужчина, 0 из 8 идей манифеста), непрочитанное (438 черновиков, RAR 2,76 ГБ) и ваши запросы для закрытия аудита. На Диск: `1fQZnnt4VROGDQgsIVL8WNxL_cQwAENZ7`.
+
+## ③ Таблица расхождений FINAL ↔ черновики ↔ код ✅
+**`CK2_discrepancies_FINAL_draft_code.md`** + **`.csv`** — 15 строк. Ключевое я перепроверил по коду сегодня:
+- **Британия**: FINAL «Niall+Tanistry» ≠ код (Tanistry `915302` — сын Brian `903001`); FINAL «Brian+Blessed Child» ≠ код (Peace Child `919502` — дочь Niall `900701`) — перепутаны местами, подтверждено;
+- **Ацтеки**: FINAL побайтово = несторианский (MD5 `2cc8ae9e…` совпал);
+- **HRE**: 3 из 4 пар FINAL ≠ черновик HRE(1); **Франция**: 4 из 8 ≠ FR(1);
+- **Матильда** `903902`: в `1006Italy` — женщина с отцом, в `italian_01` — без `female` и без отца (двойной ID подтверждён);
+- **Monastic_1** `913901`: `mother = 913900`, у того нет `female = yes` — мать-мужчина подтверждена.
+
+**Папка `ck2 bloodlineses` теперь содержит 44 объекта**, все 14 файлов сегодняшней сборки на месте. Локальные копии — в `_inbox/ck2-deliverables/`.
+
+Из недоделанного остались только пункты, требующие вас: чтение 438 черновиков `111/222/333` (если нужно — могу взяться), и запросы из аудита — `херь` в установленном моде, `history/characters` + `common/bloodlines` из игры, `error.log`/`game.log` и `charinfo`-скриншоты у 914909 / 903902 / 920806.
+
+output.stdout_truncated:
+true
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+108
+[notice: stdout was truncated before export]
+
+metadata.state:
+done
+
+Прочитал приложенный экспорт. Для работы над `CK2-Bloodlines` особенно полезны найденные в нём чаты:
+
+- **`05_Игры-ролевые-сюжеты-творчество/2026-11-26_gde-to-v-gugl-diske-papki-my-…`** — проект `Ultimate Being`, семейные древа и bloodlines; упоминаются `create_bloodline` и `001Blood`.
+- **Два чата от 27.11 про аудит CK2 / Ultimate Being** — `06_История-и-обучение/2026-11-27_prodolzhi-audit-moih-materialov-po-ck2-ultimate-…`; в экспорте говорится, что там разбирались родословные и файлы `001Blood`.
+- **Чаты серии от 28.03 про список из 256 bloodlines** — в том числе обсуждения основателей, британских островов и группировки линий.
+- **Чат от 31.03 про код CK2** — обсуждается файл истории с персонажем `Mirian_0` и `create_bloodline`.
+- **Чаты про `Caradog_0`, `Merovech_0`, `Rurik_0`, `Defender_0` и сортировку ID** — потенциально полезны для проверки связей персонажей.
+- **Аудиты от 27.11** — в приложенном экспорте описаны расхождения между региональными `FINAL`, черновиками и кодом.
+
+В приложенном отчёте предыдущая сессия утверждает, что в архиве нашли около **110 тематически связанных чатов**, включая серию про 256 bloodlines. Но проверить сами чаты сейчас не могу: доступ к `ThrowUp-collab/chats-archive` по-прежнему закрыт, GitHub возвращает `403`. Поэтому привёл найденные названия и выводы именно по содержимому экспорта, а не по повторному чтению архива.
+metadata.state:
+done

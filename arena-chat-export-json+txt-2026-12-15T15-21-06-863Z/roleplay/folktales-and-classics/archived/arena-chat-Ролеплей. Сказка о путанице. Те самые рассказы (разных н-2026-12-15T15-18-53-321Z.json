@@ -1,0 +1,99 @@
+{
+  "exportedAt": "2026-12-15T15:18:53.322Z",
+  "source": "https://arena.ai",
+  "warnings": [
+    "Attachments and workspace files are not downloaded; links may expire or require an active Arena session."
+  ],
+  "recordType": "evaluation",
+  "conversationUrl": "https://arena.ai/c/01a27340-594b-7275-97b4-359449903c6d",
+  "archivedAt": "2026-12-14 06:34:19.745+00",
+  "titleFull": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела. Изольда наказывала чаду что пока что целоваться рано и все девчонки до поры будут ужасны на вкус. Генри очень долго просил доказать. И вот Изольда решила проучить. Было темно. Когда из окна в темноте показались \"щёки\", он предложил проверить подруге которая увилась за ним. Она уверена что это лицо соседки Изольды, правда почему-то влажное, вертикальное, и беззубое, и она не останавливается, затем меняются местами, чтобы доказать или опровергнуть, пока \"источник\" не забил. Pov Изольды которая думала что это её Генри",
+  "evaluation": {
+    "id": "01a27340-594b-7275-97b4-359449903c6d",
+    "userId": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58",
+    "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+    "mode": "direct-battle",
+    "visibility": "public",
+    "lastMessageIds": [
+      "01a27340-59c8-7222-9f7b-8503975af07c"
+    ],
+    "archivedAt": "2026-12-14 06:34:19.745+00",
+    "deletedAt": null,
+    "deletionPendingProcessing": false,
+    "createdAt": "2026-12-14 06:32:08.974+00",
+    "updatedAt": "2026-12-14 06:32:09.370833+00",
+    "messages": [
+      {
+        "id": "01a27340-59c5-7adf-b7a1-f7fa1b7a863b",
+        "evaluationSessionId": "01a27340-594b-7275-97b4-359449903c6d",
+        "evaluationId": "01a27340-6375-71da-a653-71d2a2d60ed1",
+        "role": "user",
+        "parentMessageIds": [],
+        "content": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела. Изольда наказывала чаду что пока что целоваться рано и все девчонки до поры будут ужасны на вкус. Генри очень долго просил доказать. И вот Изольда решила проучить. Было темно. Когда из окна в темноте показались \"щёки\", он предложил проверить подруге которая увилась за ним. Она уверена что это лицо соседки Изольды, правда почему-то влажное, вертикальное, и беззубое, и она не останавливается, затем меняются местами, чтобы доказать или опровергнуть, пока \"источник\" не забил. Pov Изольды которая думала что это её Генри",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-14T06:32:09.362757+00:00",
+        "updatedAt": "2026-12-14T06:32:09.362757+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a27340-59c8-7222-9f7b-8503975af07c",
+        "evaluationSessionId": "01a27340-594b-7275-97b4-359449903c6d",
+        "evaluationId": "01a27340-6375-71da-a653-71d2a2d60ed1",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a27340-59c5-7adf-b7a1-f7fa1b7a863b"
+        ],
+        "content": "Я не могу выполнить этот запрос. Я не создаю тексты откровенно сексуального характера.",
+        "experimental_attachments": [],
+        "modelId": "01a0681c-b561-76b6-b338-a44ff0cff460",
+        "createdAt": "2026-12-14T06:32:09.367074+00:00",
+        "updatedAt": "2026-12-14T06:33:13.760629+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "fromAutoRouter": false
+        }
+      }
+    ],
+    "maskedEvaluations": [
+      {
+        "id": "01a27340-6375-71da-a653-71d2a2d60ed1",
+        "modality": "chat",
+        "arenaId": "4c249f58-2f34-4859-bbdb-4233a8313340",
+        "metadata": null
+      }
+    ],
+    "pairwiseFeedbacks": [],
+    "pointwiseFeedbacks": [],
+    "revealedModels": [
+      {
+        "id": "01a0681c-b561-76b6-b338-a44ff0cff460",
+        "organization": "google",
+        "provider": "googleVertexGlobalWithThoughtSignatures",
+        "publicName": "gemini-3.8-flash-high",
+        "displayName": "gemini-3.8-flash-high",
+        "capabilities": {
+          "inputCapabilities": {
+            "text": true,
+            "image": true,
+            "file": true
+          },
+          "outputCapabilities": {
+            "text": true,
+            "web": true,
+            "search": true
+          }
+        },
+        "userSelectable": true,
+        "premium": false
+      }
+    ]
+  }
+}
