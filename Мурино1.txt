@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мурим ↔ Мурино — сравнение двух миров</title>
+<meta name="description" content="Сравнительная сетка: вымышленный мир боевых искусств из манхв и реальный город под Петербургом с надстроенной сетевой мифологией — мегаструктуры, туман, канон.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0d10;
+    --panel:#10151b;
+    --line:#1e2630;
+    --text:#dde5ea;
+    --muted:#8d99a2;
+    --murim:#c9564f;
+    --murim-dim:rgba(201,86,79,.14);
+    --murino:#9dc4ba;
+    --murino-dim:rgba(157,196,186,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:
+      radial-gradient(1200px 500px at 15% -10%, rgba(201,86,79,.06), transparent 60%),
+      radial-gradient(1200px 500px at 85% -10%, rgba(157,196,186,.07), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:"IBM Plex Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:64px 0 30px;overflow:hidden}
+  .kicker{
+    font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:18px;
+  }
+  .kicker b{color:var(--text);font-weight:600}
+  h1{
+    font-family:"Unbounded",sans-serif;font-weight:800;
+    font-size:clamp(30px,5vw,52px);letter-spacing:-.01em;line-height:1.1;
+  }
+  h1 .arrow{color:var(--muted);font-weight:400}
+  h1 .w-murim{color:var(--murim)}
+  h1 .w-murino{color:var(--murino)}
+  .lead{
+    max-width:760px;color:var(--muted);margin-top:18px;font-size:16.5px;
+  }
+  .lead strong{color:var(--text);font-weight:600}
+  .emblems{
+    display:flex;align-items:flex-end;gap:26px;margin-top:38px;flex-wrap:wrap;
+  }
+  .emblem{flex:1 1 260px;min-width:240px}
+  .emblem svg{width:100%;height:auto;display:block;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+  .emblem figcaption{
+    margin-top:10px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+    display:flex;align-items:center;gap:8px;
+  }
+  .dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+  .dot.murim{background:var(--murim)}
+  .dot.murino{background:var(--murino)}
+  .vs{
+    font-family:"Unbounded",sans-serif;color:var(--muted);font-size:18px;
+    padding-bottom:34px;flex:none;
+  }
+  /* fog strip at the bottom of the hero */
+  .fogband{position:relative;height:90px;margin-top:26px;pointer-events:none}
+  .fogband::before,.fogband::after{
+    content:"";position:absolute;left:-40%;right:-40%;top:0;bottom:0;
+    background:
+      radial-gradient(60% 100% at 30% 60%, rgba(157,196,186,.16), transparent 70%),
+      radial-gradient(50% 90% at 70% 40%, rgba(157,196,186,.10), transparent 70%);
+    filter:blur(14px);
+    animation:drift 26s ease-in-out infinite alternate;
+  }
+  .fogband::after{
+    background:
+      radial-gradient(55% 100% at 55% 70%, rgba(157,196,186,.12), transparent 70%),
+      radial-gradient(45% 80% at 20% 30%, rgba(157,196,186,.08), transparent 70%);
+    filter:blur(22px);
+    animation-duration:38s;animation-delay:-12s;
+  }
+  @keyframes drift{from{transform:translateX(-4%)}to{transform:translateX(4%)}}
+  @media (prefers-reduced-motion: reduce){
+    .fogband::before,.fogband::after{animation:none}
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:34px 0}
+  .sec-head{margin-bottom:22px}
+  .sec-num{
+    font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);
+  }
+  h2{
+    font-family:"Unbounded",sans-serif;font-weight:600;
+    font-size:clamp(20px,3vw,28px);margin-top:8px;letter-spacing:-.01em;
+  }
+
+  /* ---------- table ---------- */
+  .table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+  table{width:100%;min-width:780px;border-collapse:collapse;font-size:15px}
+  thead th{
+    text-align:left;padding:16px 18px;border-bottom:1px solid var(--line);
+    font-family:"Unbounded",sans-serif;font-weight:600;font-size:13px;letter-spacing:.06em;
+    position:sticky;top:0;background:var(--panel);z-index:2;
+  }
+  th.cat-h{width:160px}
+  th.h-murim{color:var(--murim);border-bottom:2px solid var(--murim)}
+  th.h-murino{color:var(--murino);border-bottom:2px solid var(--murino)}
+  tbody td{
+    vertical-align:top;padding:16px 18px;border-bottom:1px solid var(--line);
+    color:#c6d0d7;
+  }
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:hover td{background:rgba(255,255,255,.02)}
+  td.cat{
+    color:var(--muted);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;
+    padding-top:19px;font-weight:600;white-space:nowrap;
+  }
+  td.c-murim{background:var(--murim-dim)}
+  td.c-murino{background:var(--murino-dim)}
+  .chip{
+    display:inline-block;padding:1px 9px;margin:3px 4px 0 0;
+    border:1px solid rgba(157,196,186,.35);border-radius:999px;
+    font-size:12.5px;color:var(--murino);background:rgba(157,196,186,.06);
+  }
+  .note{color:var(--muted);font-size:13.5px;margin-top:14px}
+
+  /* ---------- parallels cards ---------- */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media (max-width:720px){.cards{grid-template-columns:1fr}}
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px;
+  }
+  .card h3{
+    font-family:"Unbounded",sans-serif;font-weight:600;font-size:15px;margin-bottom:8px;
+  }
+  .card p{color:#b9c4cc;font-size:14.5px}
+  .card .pair{font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+  .card .pair .m{color:var(--murim)} .card .pair .n{color:var(--murino)}
+
+  /* ---------- asymmetry ---------- */
+  .asym{
+    background:linear-gradient(90deg, rgba(201,86,79,.08), rgba(157,196,186,.08));
+    border:1px solid var(--line);border-radius:16px;padding:26px 28px;
+  }
+  .asym p{font-size:16.5px;max-width:860px;color:#d4dde3}
+  .asym p + p{margin-top:12px}
+  .asym strong{color:#fff}
+
+  footer{
+    border-top:1px solid var(--line);margin-top:26px;padding:24px 0 40px;
+    color:var(--muted);font-size:13px;
+  }
+  footer .src{max-width:860px}
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <div class="kicker">Сравнительная сетка · обновление: <b>мегаструктуры и туман</b></div>
+  <h1><span class="w-murim">Мурим</span> <span class="arrow">↔</span> <span class="w-murino">Мурино</span></h1>
+  <p class="lead">
+    Два мира, наложенные на одну сетку. <strong>Мурим</strong> — вымышленная вселенная корейских манхв:
+    общество боевых искусств со своими законами, сектами и иерархией мастерства.
+    <strong>Мурино</strong> — реальный город в Ленинградской области, поверх которого интернет
+    достроил второй слой: мегаструктуры-«гигахрущёвки», туман и его обитателей.
+  </p>
+
+  <div class="emblems">
+    <figure class="emblem">
+      <svg viewBox="0 0 220 120" role="img" aria-label="Схема: горы и луна — обитель сект">
+        <circle cx="170" cy="34" r="16" fill="#c9564f" opacity=".85"/>
+        <path d="M0 120 L58 34 L96 86 L132 46 L178 98 L220 120 Z" fill="#161d24"/>
+        <path d="M0 120 L42 64 L88 120 Z" fill="#11161c"/>
+        <path d="M96 86 L132 46 L178 98" fill="none" stroke="#c9564f" stroke-opacity=".35" stroke-width="1.5"/>
+      </svg>
+      <figcaption><span class="dot murim"></span>Мурим — вселенная манхв</figcaption>
+    </figure>
+    <div class="vs">↔</div>
+    <figure class="emblem">
+      <svg viewBox="0 0 220 120" role="img" aria-label="Схема: панельные мегаструктуры в тумане">
+        <defs>
+          <pattern id="win" width="12" height="15" patternUnits="userSpaceOnUse">
+            <rect x="3" y="4" width="5" height="8" fill="#9dc4ba" opacity=".26"/>
+          </pattern>
+          <linearGradient id="foggy" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#9dc4ba" stop-opacity="0"/>
+            <stop offset="1" stop-color="#9dc4ba" stop-opacity=".3"/>
+          </linearGradient>
+          <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+        <g fill="#151b22">
+          <rect x="8" y="52" width="34" height="68"/>
+          <rect x="46" y="24" width="28" height="96"/>
+          <rect x="78" y="8" width="36" height="112"/>
+          <rect x="118" y="34" width="28" height="86"/>
+          <rect x="150" y="18" width="34" height="102"/>
+          <rect x="188" y="46" width="26" height="74"/>
+        </g>
+        <g fill="url(#win)">
+          <rect x="8" y="52" width="34" height="68"/>
+          <rect x="46" y="24" width="28" height="96"/>
+          <rect x="78" y="8" width="36" height="112"/>
+          <rect x="118" y="34" width="28" height="86"/>
+          <rect x="150" y="18" width="34" height="102"/>
+          <rect x="188" y="46" width="26" height="74"/>
+        </g>
+        <ellipse cx="110" cy="118" rx="150" ry="22" fill="url(#foggy)" filter="url(#soft)"/>
+      </svg>
+      <figcaption><span class="dot murino"></span>Мурино — город и его туман</figcaption>
+    </figure>
+  </div>
+
+  <div class="fogband" aria-hidden="true"></div>
+</header>
+
+<main class="wrap">
+
+  <section id="grid">
+    <div class="sec-head">
+      <div class="sec-num">01</div>
+      <h2>Сетка сравнения</h2>
+    </div>
+
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th class="cat-h"></th>
+            <th class="h-murim">Мурим · мир манхвы</th>
+            <th class="h-murino">Мурино · город и туман</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="cat">Статус мира</td>
+            <td class="c-murim">Полностью вымышленная вселенная — декорация тысяч манхв и вебтунов. Внутри жанра она «настоящая»: со своей историей, географией и неписаными законами.</td>
+            <td class="c-murino">Реальный город (с 2019 года — город, около 116 тыс. жителей в 2025, у самой границы Петербурга, станция метро «Девяткино»). Мифологический слой надстроен сетью поверх реального каркаса.</td>
+          </tr>
+          <tr>
+            <td class="cat">Название</td>
+            <td class="c-murim">무림 — корейское чтение китайского 武林, «лес боевых искусств»: так называют мир мастеров и школ единоборств.</td>
+            <td class="c-murino">Имя старинной деревни под Петербургом. Сетевой фольклор добавил «Жмурино» — оно не прижилось и превратилось во внутримировой запрет: «Мурино — это не Жмурино!»</td>
+          </tr>
+          <tr>
+            <td class="cat">Мегаструктуры</td>
+            <td class="c-murim">Павильоны великих сект, горные обители, крепости-монастыри на скалах, «запретные земли», куда закрыт вход непосвящённым.</td>
+            <td class="c-murino">«Гигахрущёвки» — панельные многоэтажки длиной в квартал; жилые комплексы работают как миры в себе: свои дворы, своя инфраструктура, свои правила. В сети их называют «человейниками».</td>
+          </tr>
+          <tr>
+            <td class="cat">Среда и энергия</td>
+            <td class="c-murim">Ци — энергия, которую накапливают и культивируют. От её качества и объёма зависит место мастера в иерархии.</td>
+            <td class="c-murino">Туман (Фог) — среда, событие и, возможно, существо одновременно. Его не культивируют — его ждут. Появление тумана меняет правила города.</td>
+          </tr>
+          <tr>
+            <td class="cat">Иерархия</td>
+            <td class="c-murim">Ступени мастерства: ученик → мастер → пик → трансцендент. Наверху — союз праведных сект, внизу — демонические культы и «внешние» школы.</td>
+            <td class="c-murino">Лестница из этажности и очередей сдачи: чем выше и новее корпус — тем выше статус. Плюс отдельная таксономия обитателей тумана.</td>
+          </tr>
+          <tr>
+            <td class="cat">Обитатели</td>
+            <td class="c-murim">Мастера и ученики сект, странствующие мечники, торговцы эликсирами — и обязательно скрытый гроссмейстер, живущий в глуши.</td>
+            <td class="c-murino">Жители мегаструктур (реальные ~116 тысяч человек) и существо мифологического слоя:
+              <span class="chip">Ч</span><span class="chip">Друн</span><span class="chip">Ливт</span><span class="chip">Поез</span><span class="chip">Папс</span><span class="chip">Брал</span>
+              Реестр неполный — лор пополняется.</td>
+          </tr>
+          <tr>
+            <td class="cat">Канон</td>
+            <td class="c-murim">Тысячи манхв, фанатские вики, споры о «сильнейшем». Канон строгий: у каждой вселенной есть автор, и он решает.</td>
+            <td class="c-murino">Тиктоки, сабреддит r/ruMurino, вики-проекты сообщества. Канон мерцающий: авторов много, противоречия не устраняются, а считаются частью мира. Пик мифотворчества — август–сентябрь 2025; лор продолжал жить и в 2026.</td>
+          </tr>
+          <tr>
+            <td class="cat">Пророчества</td>
+            <td class="c-murim">Предсказания о приходе демонического владыки, возвращении мастера после регрессии, великой битве сект.</td>
+            <td class="c-murino">«Пророчество тумана» — ожидание события 26 июня 2026 года. Дата прошла; канон расходится в том, что именно произошло.</td>
+          </tr>
+          <tr>
+            <td class="cat">Порог мира</td>
+            <td class="c-murim">Горные перевалы, тайные долины, двери запретных земель — вход только для того, кто готов.</td>
+            <td class="c-murino">Последний вагон «Девяткино», равнина за КАД, дворы, в которых легко заблудиться. Монотонность — тоже граница.</td>
+          </tr>
+          <tr>
+            <td class="cat">Спор о слове</td>
+            <td class="c-murim">Вечные битвы переводчиков и читателей: ци или чи, секта или клан, «уровень» или «стадия».</td>
+            <td class="c-murino">Институт русского языка РАН против интернет-речи: норма — «в Мурине», «в Мурино» допустимо, «в городе Мурино» — несклоняемо. Интернет норму не принял; РАН не переубеждён.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Фактура по Мурино — официальная (статус города, население, метро); мифологический слой — по вики-проектам сообщества и сабреддиту.</p>
+  </section>
+
+  <section id="common">
+    <div class="sec-head">
+      <div class="sec-num">02</div>
+      <h2>Общее у двух миров</h2>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="pair"><span class="m">запретные земли</span> ↔ <span class="n">туман и монотонные дворы</span></div>
+        <h3>Мир за порогом</h3>
+        <p>Оба мира начинаются за границей: у Мурима это горные перевалы и закрытые обители, у Мурино — последний вагон метро, туман и дворы, в которых легко заблудиться.</p>
+      </div>
+      <div class="card">
+        <div class="pair"><span class="m">стадии культивации</span> ↔ <span class="n">этажи и очереди сдачи</span></div>
+        <h3>Таксономия силы</h3>
+        <p>У обоих миров есть лестница статуса. В Муриме мерилом — накопленная ци и уровень мастерства, в Мурино — этажность корпуса и очерёдность сдачи.</p>
+      </div>
+      <div class="card">
+        <div class="pair"><span class="m">вики и переводы</span> ↔ <span class="n">тиктоки и сабреддит</span></div>
+        <h3>Канон делает сообщество</h3>
+        <p>Ни в одном из миров «истина» не издаётся сверху. Её согласуют: читатели и переводчики манхв — у Мурима, авторы коротких видео и вики-статей — у Мурино.</p>
+      </div>
+      <div class="card">
+        <div class="pair"><span class="m">демонический владыка</span> ↔ <span class="n">пророчество тумана</span></div>
+        <h3>Непроверяемое ядро</h3>
+        <p>В центре каждого мира — событие, которое всё время вот-вот произойдёт. Владыка всё не приходит; туман приходит по расписанию, о котором спорят.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="asym">
+    <div class="sec-head">
+      <div class="sec-num">03</div>
+      <h2>Главная асимметрия</h2>
+    </div>
+    <div class="asym">
+      <p><strong>Мурим придуман целиком</strong> — поэтому его канон строг, правила прозрачны, а противоречия устраняются правкой автора.</p>
+      <p><strong>Мурино придуман наполовину.</strong> Город, жители и метро «Девяткино» реальны; миф надстроен сетью поверх реального. Именно поэтому мифология Мурино живая: она сталкивается с фактами — хроникой новостей, данными о населении, мнением РАН — и не отменяется ими, а достраивается вокруг них.</p>
+      <p>Мурим закрыт внутри жанра. Мурино открыт наружу — и в этом его главное отличие от любого вымышленного мира.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p class="src">
+    Источники фактуры: Википедия — «Мурино» (статус города, население 2025, метро «Девяткино»); online47.ru — позиция Института русского языка РАН о склонении топонима. Мифологический слой: вики сообщества (mems.fandom.com, jmurino.fandom.com), r/ruMurino. «Гигахрущёвки» — реальная застройка города и её сетевые интерпретации.
+  </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мурим и Мурино: сравнение через мегаструктуры</title>
+  <style>
+    :root {
+      --ink: #14191e;
+      --paper: #f4f1ea;
+      --card: #fffdf8;
+      --line: #ddd7c9;
+      --muted: #5f6872;
+      --murino: #4e6375;
+      --murino-soft: #e4eaf0;
+      --murino-ink: #2a3a48;
+      --murim: #2c6f60;
+      --murim-soft: #e1efe9;
+      --murim-ink: #1d4d42;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
+
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      color: #eef3f6;
+      padding: 72px 0 64px;
+      background:
+        radial-gradient(900px 360px at 12% 0%, rgba(110, 135, 155, 0.35), transparent 70%),
+        radial-gradient(760px 340px at 92% 8%, rgba(44, 111, 96, 0.42), transparent 70%),
+        linear-gradient(180deg, #192128 0%, #2a343e 100%);
+    }
+    .eyebrow {
+      margin: 0 0 14px;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #b5c3ce;
+    }
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(34px, 5.4vw, 58px);
+      line-height: 1.05;
+    }
+    .lead {
+      margin: 0 0 28px;
+      max-width: 720px;
+      font-size: 18px;
+      color: #d3dde5;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill {
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .pill.murino { border-color: #94a9ba; }
+    .pill.murim { border-color: #7fc6b2; }
+
+    /* ---------- Sections ---------- */
+    main.wrap { padding-bottom: 80px; }
+    section { margin-top: 56px; }
+    h2 { margin: 0 0 6px; font-size: 28px; }
+    .sub { margin: 0 0 22px; color: var(--muted); }
+
+    .cards, .duo {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+    }
+    .card h3 { margin: 0 0 10px; font-size: 21px; }
+    .card ul { margin: 0; padding-left: 18px; }
+    .card li { margin: 8px 0; }
+    .card.murino { border-top: 6px solid var(--murino); }
+    .card.murim { border-top: 6px solid var(--murim); }
+
+    /* ---------- Table ---------- */
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    table { width: 100%; border-collapse: collapse; }
+    thead th {
+      padding: 14px 18px;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-align: left;
+    }
+    thead th.col-murino { background: var(--murino-soft); color: var(--murino-ink); }
+    thead th.col-murim { background: var(--murim-soft); color: var(--murim-ink); }
+    tbody th,
+    tbody td {
+      padding: 14px 18px;
+      vertical-align: top;
+      text-align: left;
+      border-top: 1px solid var(--line);
+    }
+    tbody th { width: 18%; font-weight: 600; background: #faf8f2; }
+    tbody td { width: 41%; }
+
+    /* ---------- Figures ---------- */
+    .fig {
+      margin: 0;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .fig-art {
+      position: relative;
+      height: 240px;
+      overflow: hidden;
+    }
+    .murino-art { background: linear-gradient(180deg, #2b3640 0%, #161d24 100%); }
+    .murim-art { background: linear-gradient(180deg, #1f3a35 0%, #10201c 100%); }
+    .fig-art svg { display: block; width: 100%; height: 100%; }
+    .towers {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 12px;
+      padding: 0 16px;
+    }
+    .tower {
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 4px;
+      width: 46px;
+    }
+    .floor { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; }
+    .win { height: 6px; border-radius: 1px; background: #33414e; }
+    .win.on { background: #e6d6a0; }
+    .fog {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 62%;
+      background: linear-gradient(180deg, rgba(214, 222, 229, 0.92) 0%, rgba(214, 222, 229, 0) 100%);
+      pointer-events: none;
+    }
+    .fig figcaption { padding: 16px 20px 20px; font-size: 15px; }
+    .fig figcaption strong { display: block; margin-bottom: 4px; font-size: 16px; }
+
+    /* ---------- Takeaway & notes ---------- */
+    .takeaway {
+      margin: 0;
+      padding: 24px 28px;
+      border-radius: 16px;
+      background: #1f2a33;
+      color: #eef3f6;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+      line-height: 1.5;
+    }
+    .note { font-size: 14px; color: var(--muted); }
+    .sources { margin: 12px 0 0; padding-left: 20px; font-size: 14px; }
+    .sources li { margin: 6px 0; }
+    .sources a { color: var(--murino-ink); }
+    footer {
+      padding: 24px 0 40px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+    }
+
+    /* ---------- Mobile ---------- */
+    @media (max-width: 760px) {
+      .cards, .duo { grid-template-columns: 1fr; }
+      .hero { padding: 52px 0 44px; }
+      thead { display: none; }
+      table, tbody, tr, th, td { display: block; width: 100%; }
+      tbody tr { border-top: 1px solid var(--line); padding: 6px 0; }
+      tbody th { border-top: none; padding: 10px 18px 2px; background: #f3efe6; }
+      tbody td { border-top: none; padding: 4px 18px 10px; }
+      tbody td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Сравнение · мегаструктуры · лор</p>
+      <h1>Мурим и Мурино</h1>
+      <p class="lead">Гигахрущёвка против горной секты: два совсем разных мира, в которых здание решает многое. Что здесь реальность, что интернет-лор, а что жанровая условность.</p>
+      <div class="pills">
+        <span class="pill murino">Мурино — город под Петербургом и мем 2025 года</span>
+        <span class="pill murim">Мурим (무림) — мир боевых искусств в корейских манхва</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section>
+      <h2>Коротко</h2>
+      <p class="sub">Созвучие не означает связи: это разные вещи, которые просто похоже звучат.</p>
+      <div class="cards">
+        <div class="card murino">
+          <h3>Мурино</h3>
+          <ul>
+            <li>Реальный город в Ленинградской области, рядом с Петербургом, около 116 тыс. жителей.</li>
+            <li>Известен однотипной многоэтажной застройкой — из неё и выросла интернет-вселенная.</li>
+            <li>В мемах августа–сентября 2025 года дома становятся «гигахрущёвками», а главным врагом — туман Фог.</li>
+          </ul>
+        </div>
+        <div class="card murim">
+          <h3>Мурим</h3>
+          <ul>
+            <li>Корейское 무림 (武林, «мир боевых искусств») — жанр манхва о сектах, кланах и альянсах.</li>
+            <li>Вырос из корейского мухёп (무협) 1960–80-х; корни — китайская уся и Цзинь Юн.</li>
+            <li>Типичные темы: ранги силы, борьба ортодоксов и демонических сект, регрессия с памятью о будущем.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Сравнение по параметрам</h2>
+      <p class="sub">Одни и те же вопросы к двум мирам.</p>
+      <div class="table-wrap">
+        <table aria-label="Сравнение Мурино и Мурим">
+          <thead>
+            <tr>
+              <th scope="col">Параметр</th>
+              <th scope="col" class="col-murino">Мурино</th>
+              <th scope="col" class="col-murim">Мурим</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Что это</th>
+              <td data-label="Мурино">Реальный город в Ленинградской области (около 116 тыс. жителей). В интернет-лоре — «бесконечный город», где дома — гигахрущёвки.</td>
+              <td data-label="Мурим">Жанр корейских манхва о мире боевых искусств. Это не место, а сообщество школ и кланов.</td>
+            </tr>
+            <tr>
+              <th scope="row">Главная мегаструктура</th>
+              <td data-label="Мурино">Гигахрущёвка: по фан-лору — без выхода и окон, этажей — до 200 000.</td>
+              <td data-label="Мурим">Горная секта на горе, под защитой формаций. Их устройство знают только главы.</td>
+            </tr>
+            <tr>
+              <th scope="row">Пространство</th>
+              <td data-label="Мурино">Бесконечные однотипные этажи: заблудиться легко. Главный способ выжить — бежать.</td>
+              <td data-label="Мурим">Иерархия школы: ворота, залы, наставники. Ранги публичны, как воинские звания.</td>
+            </tr>
+            <tr>
+              <th scope="row">Угроза</th>
+              <td data-label="Мурино">Фог — туман-существо: по лору настигает почти сразу, смерть приходит от обитателей тумана. В фандоме три версии персонажа.</td>
+              <td data-label="Мурим">Ортодоксальные секты (정파) против неортодоксальных (사파) и Демонического культа (마교).</td>
+            </tr>
+            <tr>
+              <th scope="row">Укрытие</th>
+              <td data-label="Мурино">Почти нет: гермодвери встречаются редко (в «Самосборе» они спасают).</td>
+              <td data-label="Мурим">Формации секты, которые знают только главы.</td>
+            </tr>
+            <tr>
+              <th scope="row">Сила</th>
+              <td data-label="Мурино">Среда: туман, сырость, тревога. Правил почти нет.</td>
+              <td data-label="Мурим">Ци (внутренняя энергия), культивация и ранги.</td>
+            </tr>
+            <tr>
+              <th scope="row">Герой</th>
+              <td data-label="Мурино">Ч — «я» (по фан-лору — «вы»). Друн — «друг» с опечаткой, по лору живёт на 666-м этаже.</td>
+              <td data-label="Мурим">Ученик, наследник или регрессор с памятью о будущем — частый троп.</td>
+            </tr>
+            <tr>
+              <th scope="row">Корни</th>
+              <td data-label="Мурино">«Самосбор» (там тоже советская гигахрущёвка) и крипипаста «The Fog is coming».</td>
+              <td data-label="Мурим">Мухёп (무협) 1960–80-х; корни — китайская уся, Цзинь Юн.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Мегаструктуры</h2>
+      <p class="sub">Одна идея — здание как целый мир — решена в противоположных логиках.</p>
+      <div class="duo">
+        <figure class="fig">
+          <div class="fig-art murino-art" aria-hidden="true">
+            <div class="towers" id="towers"></div>
+            <div class="fog"></div>
+          </div>
+          <figcaption>
+            <strong>Гигахрущёвка</strong>
+            Однотипные корпуса, которые в лоре уходят вверх и вширь без конца. По фан-лору — ни выхода, ни окон; этажей в мемах — до сотен тысяч (гипербола).
+          </figcaption>
+        </figure>
+        <figure class="fig">
+          <div class="fig-art murim-art">
+            <svg viewBox="0 0 320 240" role="img" aria-label="Горная секта: пагода на вершине внутри защитного круга формации">
+              <circle cx="200" cy="112" r="98" fill="none" stroke="#86d8c3" stroke-width="1.6" stroke-dasharray="6 8" opacity="0.85"/>
+              <polygon points="18,230 110,128 150,150 178,92 222,92 250,150 290,128 302,230" fill="#2f5a50"/>
+              <path d="M150 230 L150 214 Q160 200 170 214 L170 230 Z" fill="#0b1714"/>
+              <g fill="#d8b35f">
+                <polygon points="184,92 216,92 214,80 186,80"/>
+                <polygon points="168,80 232,80 214,70 186,70"/>
+                <polygon points="190,70 210,70 208,58 192,58"/>
+                <polygon points="178,58 222,58 208,48 192,48"/>
+                <polygon points="195,48 205,48 204,40 196,40"/>
+                <polygon points="188,40 212,40 202,32 198,32"/>
+                <rect x="199" y="22" width="2" height="10"/>
+              </g>
+            </svg>
+          </div>
+          <figcaption>
+            <strong>Горная секта</strong>
+            Комплекс на горе, защищённый формациями. Устройство формаций знают только главы.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Что общего и что различается</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Общее</h3>
+          <ul>
+            <li><strong>Здание — это судьба.</strong> В Мурино этажи задают сюжет; в Мурим сюжет задаёт здание: кто внутри, кто снаружи.</li>
+            <li><strong>Высота как иерархия.</strong> Этажи и ранги подсказывают, где ты и насколько опасен.</li>
+            <li><strong>Реальные прототипы.</strong> Однотипная застройка под Петербургом и горные школы Китая, знакомые по жанру (Шаолинь, Уданшань).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Различия</h3>
+          <ul>
+            <li><strong>Место против сообщества.</strong> Мурино — конкретный город, ставший персонажем. Мурим — не география, а мир школ.</li>
+            <li><strong>Страх.</strong> В Мурино — не выбраться и потеряться; в Мурим — потерять школу, статус или наследие.</li>
+            <li><strong>Защита.</strong> В Мурино почти нет укрытия; в Мурим крепость защищена формациями.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="takeaway">В Мурино здание определяет сюжет, и от него не уйти. В Мурим сюжет определяет здание: кто внутри, кто снаружи и кто знает формацию.</p>
+    </section>
+
+    <section>
+      <h2>Оговорки и источники</h2>
+      <p class="note">Лор Мурино — фан-лор, а не канон; цифры этажей («666-й этаж», «до 200 000») — гипербола из мем-источников. Сопоставление «гигахрущёвка ↔ горная секта» — аналогия для сравнения, а не утверждение из источников. Описание Мурима опирается на жанровые обзоры.</p>
+      <ol class="sources">
+        <li><a href="https://comistitch.com/glossary/murim/">Comistitch — что такое мурим (무림)</a></li>
+        <li><a href="https://critavo.com/genre/murim/">Critavo — жанр мурим: секты, фракции, мухёп</a></li>
+        <li><a href="https://www.reddit.com/r/Manhua/comments/1cbp0cj/what_are_the_orthodox_unorthodox_and_demon_sects/">r/Manhua — ортодоксальные, неортодоксальные и демонические секты</a></li>
+        <li><a href="https://www.reddit.com/r/MurimLogin/comments/1fivpjg/a_murim_question/">r/MurimLogin — мурим как сообщество, а не место</a></li>
+        <li><a href="https://www.reddit.com/r/Neurath/comments/1nlv9bh/murino_lore/">r/Neurath — лор Мурино, население, сроки мема</a></li>
+        <li><a href="https://memexpert.net/ru/v-murino-beskonechnye-gigakhrushhevki">MemExpert — «В Мурино бесконечные гигахрущёвки»</a></li>
+        <li><a href="https://mems.fandom.com/ru/wiki/%D0%9C%D1%83%D1%80%D0%B8%D0%BD%D0%BE">Мем-вики Фэндома — «Мурино»</a></li>
+        <li><a href="https://jmurino.fandom.com/ru/wiki/Fog">Мурино-вики — «Фог»</a></li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">Статическая страница без сервера. Ссылки ведут на источники; сведения актуальны на декабрь 2026.</div>
+  </footer>
+
+  <script>
+    (function () {
+      var host = document.getElementById('towers');
+      if (!host) return;
+      var floors = [30, 44, 38, 52, 34];
+      floors.forEach(function (count, t) {
+        var tower = document.createElement('div');
+        tower.className = 'tower';
+        for (var r = 0; r < count; r++) {
+          var floor = document.createElement('div');
+          floor.className = 'floor';
+          for (var c = 0; c < 4; c++) {
+            var win = document.createElement('span');
+            win.className = 'win' + ((r * 3 + c * 5 + t * 7) % 5 === 0 ? ' on' : '');
+            floor.appendChild(win);
+          }
+          tower.appendChild(floor);
+        }
+        host.appendChild(tower);
+      });
+    })();
+  </script>
+</body>
+</html>
