@@ -1,0 +1,1420 @@
+============================================================
+arena.ai agent chat export
+============================================================
+Title    : Сделай поезентацию для 2 класса по английскому языку. По теме цифры, цвета, чтобы занять на весь уро…
+TitleFull: Сделай поезентацию для 2 класса по английскому языку. По теме цифры, цвета, чтобы занять на весь урок
+Type     : agentic
+Started  : 2026-12-14 11:03:06 (UTC+03:00)
+Updated  : 2026-12-14 11:06:55 (UTC+03:00)
+Messages : 4
+URL      : https://arena.ai/agent/01a27393-19ff-71d0-8c56-6d46f6187bce
+Attachments and workspace files are not downloaded; links may expire or require an active Arena session.
+Tool outputs are preserved as recorded; omitted fetch_page chunks/read_file lines and unavailable image bytes are not retrieved again.
+[notice: 14 of 14 reasoning part(s) arrived empty from Arena (model/run does not disclose reasoning); no reasoning text is present in this export]
+
+------------------------------------------------------------
+Message  : 1
+Speaker  : user
+------------------------------------------------------------
+Сделай поезентацию для 2 класса по английскому языку. По теме цифры, цвета, чтобы занять на весь урок
+
+------------------------------------------------------------
+Message  : 2
+Speaker  : assistant
+Time     : 2026-12-14 11:04:11 (UTC+03:00)
+------------------------------------------------------------
+metadata.state:
+done
+
+used Bash
+command $ python - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_cnAlrvmDbtsbL0AcubbbIu
+metadata.state:
+output-available
+input.command:
+python - <<'PY'
+import pptx
+print('pptx', pptx.__version__)
+PY
+input.cwd:
+/home/user
+input.timeout:
+30
+output.stdout:
+""
+output.stdout_truncated:
+false
+output.stderr:
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ModuleNotFoundError: No module named 'pptx'
+
+output.stderr_truncated:
+false
+output.exit_code:
+1
+output.status:
+completed
+output.duration_ms:
+128
+
+metadata.state:
+done
+
+used Bash
+command $ pip -q install python-pptx
+[tool: bash]
+metadata.toolCallId:
+tc_ypXzLFizhNhjbZroiI4Ish
+metadata.state:
+output-available
+input.command:
+pip -q install python-pptx
+input.cwd:
+/home/user
+input.timeout:
+180
+output.stdout:
+""
+output.stdout_truncated:
+false
+output.stderr:
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+2122
+
+metadata.state:
+done
+
+metadata.state:
+done
+
+used Bash
+command $ cat > /home/user/make_deck.py <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_7qb4kb5lXt_TP8rMP2vxYL
+metadata.state:
+output-available
+input.command:
+cat > /home/user/make_deck.py <<'PY'
+from pptx import Presentation
+from pptx.util import Inches, Pt
+from pptx.dml.color import RGBColor
+from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
+from pptx.enum.shapes import MSO_SHAPE
+from pptx.enum.dml import MSO_THEME_COLOR
+
+prs=Presentation()
+prs.slide_width= Inches(13.333)
+prs.slide_height= Inches(7.5)
+blank=prs.slide_layouts[6]
+# palette
+NAVY='172554'; INK='17233D'; MUTED='61708A'; BG='F7F8FC'; WHITE='FFFFFF'; TEAL='20B8A6'; YELLOW='FFD166'; CORAL='FF6B6B'; BLUE='4D96FF'; PURPLE='8B72E8'; GREEN='55C795'; PINK='F47EA6'; ORANGE='FFA94D'; BROWN='9A6B4F';
+COLORS={'red':CORAL,'blue':BLUE,'green':GREEN,'yellow':YELLOW,'orange':ORANGE,'purple':PURPLE,'pink':PINK,'black':'273043','white':'FFFFFF'}
+
+def rgb(h): return RGBColor.from_string(h)
+def rect(slide,x,y,w,h,color, radius=True, line=None):
+    sh=slide.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE if radius else MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
+    sh.fill.solid(); sh.fill.fore_color.rgb=rgb(color)
+    sh.line.fill.background() if line is None else None
+    if line:
+        sh.line.color.rgb=rgb(line); sh.line.width=Pt(1)
+    if radius:
+        try: sh.adjustments[0]=0.16
+        except: pass
+    return sh
+
+def circle(slide,x,y,d,color,line=None):
+    sh=slide.shapes.add_shape(MSO_SHAPE.OVAL, Inches(x), Inches(y), Inches(d), Inches(d))
+    sh.fill.solid(); sh.fill.fore_color.rgb=rgb(color)
+    if line: sh.line.color.rgb=rgb(line)
+    else: sh.line.fill.background()
+    return sh
+
+def text(slide,txt,x,y,w,h,size=20,color=INK,bold=False,align=PP_ALIGN.LEFT,font='Aptos',valign=MSO_ANCHOR.MIDDLE,margin=0.05):
+    box=slide.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
+    tf=box.text_frame; tf.clear(); tf.word_wrap=True
+    tf.margin_left=Inches(margin); tf.margin_right=Inches(margin); tf.margin_top=Inches(margin); tf.margin_bottom=Inches(margin); tf.vertical_anchor=valign
+    p=tf.paragraphs[0]; p.alignment=align
+    r=p.add_run(); r.text=txt; r.font.name=font; r.font.size=Pt(size); r.font.bold=bold; r.font.color.rgb=rgb(color)
+    return box
+
+def pill(slide,txt,x,y,w,color=TEAL,fg=WHITE,size=12):
+    rect(slide,x,y,w,0.34,color)
+    text(slide,txt,x+0.06,y,w-0.12,0.34,size,fg,True,PP_ALIGN.CENTER,margin=0)
+
+def base(title, mins, section='ENGLISH TIME'):
+    s=prs.slides.add_slide(blank)
+    s.background.fill.solid(); s.background.fill.fore_color.rgb=rgb(BG)
+    # top label and title
+    text(s,section.upper(),0.55,0.22,5.4,0.3,11,TEAL,True,margin=0)
+    text(s,title,0.55,0.56,11.7,0.66,28,NAVY,True,margin=0)
+    rect(s,0.55,1.29,12.2,0.025,'E2E7F0',False)
+    # footer
+    text(s,'ЧИСЛА + ЦВЕТА  •  2 КЛАСС',0.55,7.12,7.4,0.2,9,MUTED,True,margin=0)
+    pill(s,f'{mins} мин',11.78,7.02,0.95,NAVY,WHITE,10)
+    return s
+
+def cue(s,txt):
+    rect(s,0.65,6.55,12.0,0.4,'EAF7F5')
+    text(s,'УЧИТЕЛЮ  '+txt,0.82,6.57,11.65,0.35,11,'287B73',False,margin=0.02)
+
+def card(s,x,y,w,h,fill=WHITE):
+    sh=rect(s,x,y,w,h,fill)
+    return sh
+
+# 1 cover
+s=prs.slides.add_slide(blank); s.background.fill.solid(); s.background.fill.fore_color.rgb=rgb(NAVY)
+# confetti bubbles
+for x,y,d,c in [(10.9,.45,.7,YELLOW),(11.9,1.35,.42,CORAL),(10.45,2.2,.35,TEAL),(12.25,3.05,.55,PURPLE),(10.9,4.1,.52,BLUE),(12.15,5.2,.34,GREEN),(9.95,5.55,.27,PINK)]: circle(s,x,y,d,c)
+text(s,'ENGLISH\nTIME!',0.8,0.72,7.6,2.0,48,WHITE,True,margin=0)
+text(s,'NUMBERS & COLOURS',0.85,3.0,7.9,0.62,25,YELLOW,True,margin=0)
+text(s,'Цифры и цвета • урок для 2 класса',0.87,3.75,7.8,.5,20,'DCE7FF',False,margin=0)
+# colorful number tiles
+for i,c in enumerate([CORAL,BLUE,GREEN,YELLOW,PURPLE]):
+    x=.9+i*1.15; rect(s,x,5.0,.9,.95,c); text(s,str(i+1),x,5.0,.9,.95,28,WHITE if c!=YELLOW else NAVY,True,PP_ALIGN.CENTER,margin=0)
+pill(s,'45 МИНУТ',10.9,6.75,1.65,TEAL,WHITE,12)
+
+# 2 route
+s=base('Сегодня мы сможем…',1,'НАШ МАРШРУТ')
+items=[('1','Считать от 1 до 10',CORAL),('2','Называть цвета',BLUE),('3','Спросить: What colour? What number?',GREEN)]
+for i,(n,t,c) in enumerate(items):
+    y=1.72+i*1.28; card(s,.8,y,11.6,.95)
+    circle(s,1.05,y+.16,.62,c); text(s,n,1.05,y+.16,.62,.62,20,WHITE,True,PP_ALIGN.CENTER,margin=0)
+    text(s,t,1.95,y+.12,9.9,.68,22,INK,True,margin=0)
+cue(s,'Покажите маршрут: в конце каждый представит свою цветную картинку.')
+
+# 3 warm up
+s=base('Разогрев: считаем вместе!',2,'СТАРТ')
+text(s,'Скажи числа по порядку. Хлопай на каждом числе!',.85,1.52,11.6,.5,19,MUTED,False,margin=0)
+for i in range(5):
+    x=1.1+i*2.35; c=[CORAL,BLUE,GREEN,YELLOW,PURPLE][i]; circle(s,x,2.5,1.55,c)
+    text(s,str(i+1),x,2.5,1.55,1.55,42,WHITE if c!=YELLOW else NAVY,True,PP_ALIGN.CENTER,margin=0)
+text(s,'one  •  two  •  three  •  four  •  five',1.0,4.65,11.2,.6,26,NAVY,True,PP_ALIGN.CENTER,margin=0)
+cue(s,'Посчитайте всем классом дважды: обычно и шёпотом. Подсказка: показывайте пальцы.')
+
+# 4 numbers 1-5
+s=base('Числа 1–5',3,'СЛУШАЙ И ПОВТОРЯЙ')
+nums=[('1','one',CORAL),('2','two',BLUE),('3','three',GREEN),('4','four',ORANGE),('5','five',PURPLE)]
+for i,(n,w,c) in enumerate(nums):
+    x=.72+i*2.52; card(s,x,1.72,2.15,3.85)
+    circle(s,x+.42,2.08,1.3,c); text(s,n,x+.42,2.08,1.3,1.3,34,WHITE,True,PP_ALIGN.CENTER,margin=0)
+    text(s,w,x+.16,3.72,1.83,.55,22,NAVY,True,PP_ALIGN.CENTER,margin=0)
+    # dots
+    for d in range(i+1): circle(s,x+.57+(d%3)*.35,4.55+(d//3)*.35,.16,c)
+cue(s,'Произнесите слово и покажите соответствующее число пальцами. Особое внимание: three.')
+
+# 5 quick check
+s=base('Быстрая проверка: покажи пальцами',2,'ИГРА')
+text(s,'Учитель называет число — ты показываешь его пальцами.',.8,1.65,11.6,.56,20,MUTED,False,margin=0)
+for i,(n,w,c) in enumerate(nums):
+    x=.8+i*2.48; rect(s,x,2.65,2.15,1.35,c); text(s,w,x,2.65,2.15,1.35,25,WHITE,True,PP_ALIGN.CENTER,margin=0)
+text(s,'Готов?  2  •  5  •  1  •  4  •  3',1.0,4.65,11.2,.65,26,NAVY,True,PP_ALIGN.CENTER,margin=0)
+cue(s,'Называйте числа вразброс; дети отвечают без подсказки на экране. Затем поменяйтесь ролями.')
+
+# 6 numbers 6-10
+s=base('Числа 6–10',3,'СЛУШАЙ И ПОВТОРЯЙ')
+nums2=[('6','six',TEAL),('7','seven',CORAL),('8','eight',BLUE),('9','nine',PURPLE),('10','ten',GREEN)]
+for i,(n,w,c) in enumerate(nums2):
+    x=.72+i*2.52; card(s,x,1.72,2.15,3.85)
+    circle(s,x+.42,2.08,1.3,c); text(s,n,x+.42,2.08,1.3,1.3,34,WHITE,True,PP_ALIGN.CENTER,margin=0)
+    text(s,w,x+.16,3.72,1.83,.55,22,NAVY,True,PP_ALIGN.CENTER,margin=0)
+    for d in range(min(i+6,10)):
+        # compact dot patterns
+        circle(s,x+.35+(d%5)*.31,4.48+(d//5)*.31,.14,c)
+cue(s,'Повторите хором и по цепочке. Обратите внимание: eight начинается со звука “эй”.')
+
+# 7 count clap
+s=base('Ритм-счёт до десяти',2,'ДВИГАЙСЯ')
+text(s,'Считаем по кругу: каждый говорит следующее число.',.8,1.62,11.5,.55,20,MUTED,False,margin=0)
+for i in range(10):
+    x=.73+(i%5)*2.48; y=2.55+(i//5)*1.4; c=[CORAL,BLUE,GREEN,YELLOW,PURPLE,TEAL,ORANGE,PINK,BROWN,NAVY][i]
+    circle(s,x,y,.85,c); text(s,str(i+1),x,y,.85,.85,24,WHITE,True,PP_ALIGN.CENTER,margin=0)
+text(s,'Число 5 — хлопок!  •  Число 10 — руки вверх!',1.0,5.5,11.2,.5,19,NAVY,True,PP_ALIGN.CENTER,margin=0)
+cue(s,'Проговаривайте один-два круга. Для быстрого темпа можно хлопать на каждое число.')
+
+# 8 colors palette
+s=base('Цвета: слушай, повторяй, запоминай',4,'НОВЫЕ СЛОВА')
+color_words=[('red','красный',CORAL),('blue','синий',BLUE),('green','зелёный',GREEN),('yellow','жёлтый',YELLOW),('orange','оранжевый',ORANGE),('purple','фиолетовый',PURPLE),('pink','розовый',PINK),('black','чёрный','273043')]
+for i,(en,ru,c) in enumerate(color_words):
+    x=.75+(i%4)*3.12; y=1.68+(i//4)*2.13
+    card(s,x,y,2.75,1.72)
+    circle(s,x+.18,y+.27,.85,c, line='DDE2EC' if en=='yellow' else None)
+    text(s,en,x+1.12,y+.25,1.5,.47,19,NAVY,True,margin=0)
+    text(s,ru,x+1.12,y+.83,1.5,.36,14,MUTED,False,margin=0)
+cue(s,'Произнесите цвет, дети повторяют и находят глазами предмет такого цвета в классе.')
+
+# 9 color chant
+s=base('Цветная перекличка',2,'ПРОИЗНОСИМ')
+text(s,'Учитель говорит цвет — класс отвечает фразой:',.8,1.6,11.7,.55,20,MUTED,False,margin=0)
+rect(s,1.05,2.45,11.2,1.1,NAVY); text(s,'“It is red!”',1.2,2.45,10.9,1.1,32,WHITE,True,PP_ALIGN.CENTER,margin=0)
+for i,(en,ru,c) in enumerate(color_words[:6]):
+    x=1.2+i*1.85; circle(s,x,4.1,.75,c, line='DDE2EC' if en=='yellow' else None); text(s,en,x-.35,4.98,1.45,.35,14,NAVY,True,PP_ALIGN.CENTER,margin=0)
+cue(s,'Указывайте на кружок, дети отвечают “It is …!” Можно ускорять темп.')
+
+# 10 matching number-color
+s=base('Соедини число и цвет',3,'ТРЕНИРУЕМСЯ')
+text(s,'Скажи вслух: “Number … is …”',.8,1.48,11.6,.5,19,MUTED,False,margin=0)
+left=[('1',CORAL),('2',BLUE),('3',YELLOW),('4',GREEN)]
+right=[('green',GREEN),('red',CORAL),('yellow',YELLOW),('blue',BLUE)]
+for i,(n,c) in enumerate(left):
+    y=2.14+i*.88; circle(s,1.3,y,.62,c); text(s,n,1.3,y,.62,.62,20,WHITE,True,PP_ALIGN.CENTER,margin=0)
+for i,(w,c) in enumerate(right):
+    y=2.14+i*.88; rect(s,8.25,y,3.2,.62,c); text(s,w,8.25,y,3.2,.62,19,WHITE,True,PP_ALIGN.CENTER,margin=0)
+text(s,'Подумай сам, прежде чем отвечать!',3.0,5.95,7.3,.35,17,NAVY,True,PP_ALIGN.CENTER,margin=0)
+cue(s,'Задание устное: соответствия 1–red, 2–blue, 3–yellow, 4–green. Пусть дети проговорят целиком.')
+
+# 11 I spy
+s=base('Игра “I spy…”',2,'ИЩЕМ В КЛАССЕ')
+text(s,'Найди вокруг себя предмет нужного цвета.',.8,1.55,11.7,.55,20,MUTED,False,margin=0)
+rect(s,.95,2.35,5.35,2.05,'E8F2FF'); text(s,'“I spy something\nblue!”',1.18,2.5,4.9,1.7,28,NAVY,True,PP_ALIGN.CENTER,margin=0)
+# abstract objects
+rect(s,7.15,2.2,1.15,1.8,BLUE); rect(s,8.72,2.75,1.4,1.25,GREEN); circle(s,10.65,2.62,1.3,YELLOW)
+text(s,'blue   •   green   •   yellow',6.6,4.55,5.8,.42,18,NAVY,True,PP_ALIGN.CENTER,margin=0)
+cue(s,'Назовите цвет или фразу “I spy something…”. Дети показывают предмет, не вставая с места.')
+
+# 12 movement simon
+s=base('Игра “Simon says”',2,'МИНУТКА ДВИЖЕНИЯ')
+text(s,'Выполняй команду только если слышишь “Simon says”.',.8,1.55,11.7,.58,19,MUTED,False,margin=0)
+commands=[('Touch something red!',CORAL),('Point to something blue!',BLUE),('Show me 5 fingers!',PURPLE),('Jump 3 times!',GREEN)]
+for i,(t,c) in enumerate(commands):
+    y=2.35+i*.78; rect(s,1.05,y,11.15,.58,c); text(s,t,1.3,y,10.65,.58,20,WHITE,True,PP_ALIGN.CENTER,margin=0)
+cue(s,'Сначала покажите пример. Команды можно дать без “Simon says” как проверку внимательности.')
+
+#13 worksheet
+s=base('Мини-задание: раскрась по коду',4,'РАБОТА В ТЕТРАДИ')
+text(s,'Нарисуй 5 кружков и раскрась по инструкции:',.8,1.48,11.6,.5,19,MUTED,False,margin=0)
+steps=[('1','red',CORAL),('2','blue',BLUE),('3','green',GREEN),('4','yellow',YELLOW),('5','purple',PURPLE)]
+for i,(n,w,c) in enumerate(steps):
+    x=.85+i*2.48; card(s,x,2.2,2.1,2.95)
+    text(s,f'{n} = {w}',x+.08,2.45,1.94,.55,19,NAVY,True,PP_ALIGN.CENTER,margin=0)
+    circle(s,x+.57,3.28,.95,'FFFFFF',line='CBD3E1')
+text(s,'Bonus: напиши под кружками числа словами!',1.0,5.55,11.0,.42,18,TEAL,True,PP_ALIGN.CENTER,margin=0)
+cue(s,'Дайте 3 минуты на рисунок и 1 минуту на сверку в парах. Нужны карандаши или фломастеры.')
+
+#14 pair dialogue
+s=base('Говорим в парах',3,'СПРОСИ И ОТВЕТЬ')
+rect(s,.85,1.68,5.5,3.8,'EAF7F5'); text(s,'A: What colour is it?\n\nB: It is green.',1.15,2.12,4.9,2.85,23,NAVY,True,PP_ALIGN.CENTER,margin=0)
+rect(s,6.95,1.68,5.5,3.8,'FFF4E5'); text(s,'A: What number is it?\n\nB: It is number five.',7.25,2.12,4.9,2.85,23,NAVY,True,PP_ALIGN.CENTER,margin=0)
+text(s,'Поменяйтесь ролями. Показывайте на свои рисунки.',1.1,5.78,11.0,.38,17,MUTED,False,PP_ALIGN.CENTER,margin=0)
+cue(s,'Сначала прочитайте по ролям вместе, затем пары задают вопросы друг другу.')
+
+#15 art assignment
+s=base('Творческая миссия: Colorful monster',4,'ТВОЙ ПРОЕКТ')
+text(s,'Нарисуй смешного монстрика: используй 3 цвета и 3 числа.',.8,1.47,11.7,.55,19,MUTED,False,margin=0)
+# illustration simple monster
+circle(s,2.0,2.22,2.35,PURPLE); circle(s,2.55,2.88,.44,WHITE); circle(s,3.35,2.88,.44,WHITE); circle(s,2.7,3.0,.18,NAVY); circle(s,3.5,3.0,.18,NAVY)
+rect(s,2.6,3.75,1.3,.25,CORAL)
+# leg/arms shapes
+rect(s,1.17,3.2,.95,.27,TEAL); rect(s,4.05,3.2,.95,.27,YELLOW); rect(s,2.52,4.45,.32,.8,BLUE); rect(s,3.48,4.45,.32,.8,GREEN)
+rect(s,6.25,2.1,5.8,3.3,WHITE)
+text(s,'Моя подсказка:',6.62,2.45,5.1,.4,19,TEAL,True,margin=0)
+text(s,'It is purple.\nIt has 2 blue eyes.\nIt has 3 green spots.',6.62,3.02,5.0,1.8,20,NAVY,True,margin=0)
+cue(s,'Пусть дети выберут цвета и числа сами. Для начинающих достаточно одной фразы: “It is …”.')
+
+# 16 show and tell
+s=base('Покажи и расскажи',2,'МИНИ-ВЫСТАВКА')
+text(s,'Представь своего монстрика классу:',.8,1.55,11.5,.5,20,MUTED,False,margin=0)
+rect(s,1.25,2.3,10.8,1.15,NAVY); text(s,'“It is blue. It has 3 eyes.”',1.45,2.3,10.4,1.15,27,WHITE,True,PP_ALIGN.CENTER,margin=0)
+text(s,'Можно заменить слова на свои: red • green • 2 • 5 • 10',1.0,4.35,11.2,.55,18,TEAL,True,PP_ALIGN.CENTER,margin=0)
+cue(s,'Пригласите 2–3 желающих. Остальные слушают и показывают пальцами услышанное число.')
+
+#17 quiz
+s=base('Финишная викторина',3,'ПРОВЕРЬ СЕБЯ')
+qs=[('1','Как сказать «семь»?','six  /  seven  /  ten'),('2','Какой цвет “yellow”?','жёлтый  /  синий  /  розовый'),('3','Что значит “three”?','3  /  8  /  10')]
+for i,(n,q,a) in enumerate(qs):
+    y=1.65+i*1.38; card(s,.85,y,11.55,1.08)
+    pill(s,n,1.08,y+.22,.48,[CORAL,BLUE,GREEN][i],WHITE,13)
+    text(s,q,1.8,y+.1,4.5,.4,18,NAVY,True,margin=0)
+    text(s,a,1.8,y+.53,9.9,.35,17,MUTED,False,margin=0)
+cue(s,'Ответы: seven; жёлтый; 3. Можно отвечать хором или показывать вариант пальцами (1, 2, 3).')
+
+#18 exit
+s=base('Выходной билет',1,'ОДИН ПОСЛЕДНИЙ ШАГ')
+text(s,'Перед выходом назови:',.8,1.6,11.5,.5,22,NAVY,True,PP_ALIGN.CENTER,margin=0)
+rect(s,1.15,2.55,5.15,1.65,'EAF7F5'); text(s,'одно число\nна английском',1.35,2.65,4.75,1.4,23,NAVY,True,PP_ALIGN.CENTER,margin=0)
+rect(s,7.0,2.55,5.15,1.65,'FFF4E5'); text(s,'один цвет\nна английском',7.2,2.65,4.75,1.4,23,NAVY,True,PP_ALIGN.CENTER,margin=0)
+text(s,'Great job!',1.0,5.2,11.2,.7,32,TEAL,True,PP_ALIGN.CENTER,margin=0)
+cue(s,'Быстро оцените, кому нужна ещё одна тренировка со словами или числами.')
+
+#19 homework
+s=base('Домашнее задание',1,'НА СЛЕДУЮЩИЙ УРОК')
+rect(s,1.0,1.8,11.3,3.9,WHITE)
+text(s,'Найди дома 5 цветных предметов.',1.45,2.18,10.4,.6,23,NAVY,True,PP_ALIGN.CENTER,margin=0)
+text(s,'Запиши их по образцу:',1.45,3.0,10.4,.45,18,MUTED,False,PP_ALIGN.CENTER,margin=0)
+rect(s,3.1,3.72,7.1,.86,'EAF7F5'); text(s,'a red book  •  a blue pen',3.25,3.72,6.8,.86,22,TEAL,True,PP_ALIGN.CENTER,margin=0)
+text(s,'Можно нарисовать вместо записи.',1.45,4.95,10.4,.42,17,MUTED,False,PP_ALIGN.CENTER,margin=0)
+cue(s,'Домашнее задание необязательное: 5 предметов, слова по образцу или рисунок с подписями.')
+
+prs.core_properties.title='Numbers & Colours — английский язык, 2 класс'
+prs.core_properties.subject='Урок на 45 минут: числа и цвета'
+prs.core_properties.author='Arena.ai'
+prs.save('/home/user/Numbers_and_Colours_Grade2.pptx')
+print('saved',len(prs.slides))
+PY
+python /home/user/make_deck.py
+ls -lh /home/user/Numbers_and_Colours_Grade2.pptx
+input.cwd:
+/home/user
+input.timeout:
+180
+output.stdout:
+saved 19
+-rw-r--r-- 1 user user 69K Dec 14 08:04 /home/user/Numbers_and_Colours_Grade2.pptx
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+621
+
+metadata.state:
+done
+
+used Bash
+command $ which libreoffice || which soffice || true
+[tool: bash]
+metadata.toolCallId:
+tc_RoLDbhnhtRemppSwXEwBBZ
+metadata.state:
+output-available
+input.command:
+which libreoffice || which soffice || true
+input.cwd:
+/home/user
+input.timeout:
+30
+output.stdout:
+""
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+78
+
+metadata.state:
+done
+
+[tool: present_file]
+metadata.toolCallId:
+tc_gCYHKbmX_CF2eANwurg8Qb
+metadata.state:
+output-available
+input.path:
+/home/user/Numbers_and_Colours_Grade2.pptx
+output.status:
+success
+output.path:
+/home/user/Numbers_and_Colours_Grade2.pptx
+
+Готово — презентация **на весь урок (45 минут)**: 19 слайдов с числами 1–10, цветами, играми, заданиями в парах, творческой работой и домашним заданием. Инструкции для учителя и время на каждый этап добавлены в слайды.
+
+[Открыть презентацию «Numbers & Colours — 2 класс»](sandbox:/home/user/Numbers_and_Colours_Grade2.pptx)
+metadata.state:
+done
+
+------------------------------------------------------------
+Message  : 3
+Speaker  : user
+------------------------------------------------------------
+Есть ли в интернете готовые? Можешь скачать? Или скопировать. Даде если простотв виде фото
+
+------------------------------------------------------------
+Message  : 4
+Speaker  : assistant
+Time     : 2026-12-14 11:06:51 (UTC+03:00)
+------------------------------------------------------------
+metadata.state:
+done
+
+Searched for "презентация английский язык 2 класс numbers colours скачать pptx числа цвета урок"
+[tool: web_search]
+metadata.toolCallId:
+tc_K17WRrsN2pl4W-_RNhjzGg
+metadata.state:
+output-available
+input.query:
+презентация английский язык 2 класс numbers colours скачать pptx числа цвета урок
+input.depth:
+2
+output.status:
+success
+output.results:
+[
+  {
+    "id": 1,
+    "title": "Презентация powerpoint \"Цвета\", 2 класс, Иностранные языки. Смотреть онлайн",
+    "url": "https://pptcloud.ru/in-yaz/tsveta-419559",
+    "description": "- Цвета - Скачать презентацию (2.09 Мб)\n- 9 загрузок Презентация: Цвета Скачать презентацию (2.09 Мб). Тема: \"Цвета\". Предмет: иностранные языки. 19 слайдов. Для учеников 2 класса. Добавлена в 2021 году.\n- Формат pptx (powerpoint)\n- Количество слайдов 19\n- Аудитория 2 класс\n- Слова иностранные языки\n- Конспект Отсутствует\n- Презентация: Цвета Слайд 1 Colours Выполнила: Поцеловская К. А.. Учитель английского языка МБОУ № 39 г. Троицк\n- Слайд 2 orange yellow green blue purple brown white grey black pink red\n- Слайд 3 white\\[waιt\\] - белый black \\[blæk\\] - черный\n- Слайд 4 red\\[red\\] - красный\n- Слайд 5 Yellow \\[‘jelәu\\] – желтый\n- Слайд 6 green\\[grι:n\\] – зеленый\n- Слайд 7 blue \\[blu:\\] – синий\n- Слайд 8 orange \\[‘Ɔrιnʤ\\] – оранжевый\n- Слайд 9 pink\\[pιŋk\\] - розовый\n- Слайд 10 brown\\[braun\\] - коричневый\n- Слайд 11 Rainbow\\[΄reinbƆu\\] - радуга Назови цвета радуги\n- Слайд 12 Colours Red, white, blue, How do you do? Yellow, grey, green, Where have you been? Purple, orange, black, To London down and back.\n- Слайд 13 Вставь пропущенные буквы Wh..te, b..ack, r..d, .ellow, gre..n, bl..e, or..nge, pu..ple, gr..y, pin.., bro..n\n- Слайд 14 Проверь себя white, black, red, yellow, green, blue, orange, purple, grey, pink, brown\n- Слайд 15 Соедини: Red Green Pink Blue\n- Слайд 16 Red Purple Yellow Orange Blue Соедини: Light blue Pink\n- Слайд 17 Раскрась\n- Слайд 18\n- Слайд 19 Good Bye! Презентация: Презетация Цвета"
+  },
+  {
+    "id": 2,
+    "title": "Colours (2 класс, английский язык). Область знаний: английский язык. Тип материала: презентации учебные. Формат ppt. Опубликовано 28.09.2018 в 10:09:49. Автор Хайретдинова Алина Анваровна",
+    "url": "https://znanio.ru/media/colours_2_klass_anglijskij_yazyk-278765",
+    "description": "Скачать материал в формате ppt: Colours (2 класс, английский язык). Тип материала: презентации учебные. Автор Хайретдинова Алина Анваровна\nЛоготип «Знанио» Иконка меню Бесплатное участие. Свидетельство автора сразу. Мгновенные 10 документов в портфолио. Данная презентация предназначена для младшего школьного возраста (2 класс) и старшего дошкольного возраста (подготовительная группа в детском саду). Данная презентация поможет изучить тему по английскому языку \"Colours\" ( Цвета). В презентацию включены: все цвета с озвучиванием, транскрипцией, переводом и примером, задания по цветам.\nИконка файла материала Colours цвета.ppt\nyellow green orange red pink blue purple brown black grey white\nwhitewhite [wa[waιιt] t] белый белый black black [blæk] черный черный [blæk]\nredred [red] [red] красный красный\nyellow yellow [‘jelәәu] – u] – [‘jel желтый желтый\ngreen green [gr[grιι:n] – :n] – зеленый зеленый\nblue blue [blu:] – [blu:] – синий синий\nlight blue light blue [lait blu:] – голубой голубой [lait blu:] –\norange orange [‘[‘ƆƆrrιιn ]ʤn ]ʤ – – оранжевый оранжевый\npurple purple [‘p[‘pәә:pl] – :pl] – фиолетовый фиолетовый\ngreygrey [grei] – [grei] – серый серый\npinkpink [p[pιιŋk] ŋk] розовый розовый\nbrown brown [braun] [braun] коричневый коричневый\nНазови цвета радуги RRaaiinnbbooww [[΄΄reinb reinbƆƆu] u] радуга радуга\nColours Colours Red, white, blue, How do you do? Yellow, grey, green, Where have you been? Purple, orange, black, To London down and back.\nРеши «цветной» кроссворд. Реши «цветной» кроссворд. 2 Y E L L O W 4 T U H E I T 5 R E D 1 V I O L По горизонтали: По горизонтали: 1 – фиолетовый 3 B 3 – синий 4 – белый По вертикали: По вертикали: 2 – желтый 5 красный\nВставь пропущенные буквы Wh..te, b..ack, r..d, .ellow, gre..n, bl..e, or..nge, pu..ple, gr..y, pin.., bro..n\nПроверь себя Проверь себя white, black, red, yellow, green, blue, orange, purple, grey, pink, brown\nСоедини: Соедини: RedRed GreenGreen PinkPink BlueBlue\nСоедини: Соедини: RedRed Purple Purple Yellow Yellow Orange Orange BlueBlue Light blue Light blue PinkPink\nНайди слова Найди слова brown, grey, purple, blue, black, yellow yellow\nЦветик Семицветик Цветик Семицветик 11 22 77 66 33 44 55 This is a redred leaf. orange leaf. This is an orange yellow leaf. This is a yellow green leaf. This is a green light blue leaf. This is a light blue blue leaf. This is a blue purple leaf.\nThis is a purple Материалы на данной страницы взяты из открытых источников либо размещены пользователем в соответствии с договором-офертой сайта. Скачивание материала доступно только для авторизованных пользователей.",
+    "pageAge": "Friday, September 28, 2018"
+  },
+  {
+    "id": 3,
+    "title": "Презентация к уроку английского языка \"Цвета\" | Презентация к уроку по иностранному языку (2 класс): | Образовательная социальная сеть",
+    "url": "https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2021/01/10/prezentatsiya-k-uroku-angliyskogo-yazyka-tsveta",
+    "description": "Комбарова Наталья Николаевна Учитель английского языка, Оренбургская область совершенствование лексических навыков говорения по теме «Цвета».\nPPT\ncolours.pptx 1,6 МБ\nСкачать\nСлайд 1\nCOLOURS Unit 16\nСлайд 2\nU u [ ju :] M u sic Comp u ter U se Bl u e [ ʌ ] M u m U p N u t N u mber M u m M u ch\nСлайд 3\nu + r [ ə: ] B ur ger F ur S ur f T ur n o + u [ au ] H ou se M ou se Gr ou nd M ou nt Bl ou se\nСлайд 4\nBlue Green Yellow Red Orange Pink Purple Brown White black Синий Зелёный Жёлтый Красный Оранжевый Розовый Фиолетовый Коричневый Белый чёрный Colours\nСлайд 5\na banana What colour is it? It is yellow.\nСлайд 6\na cat What colour is it? It is black.\nСлайд 7\nan orange What colour is it? It is orange.\nСлайд 8\na rabbit What colour is it? It is white.\nСлайд 9\na lemon What colour is it? It is yellow.\nСлайд 10\nsky What colour is it? It is blue.\nСлайд 11\na sock What colour is it? It is purple.\nСлайд 12\na cucumber What colour is it? It is purple.\nСлайд 13\nan elephant What colour is it? It is pink.\nСлайд 14\nan apple What colour is it? It is red.\nСлайд 15\nYy [ aɪ ] Fl y M y Tr y sk y [ ɪ ] G y mnast S y dney S y stem\nСлайд 16\nYy Eas y Bod y ver y [ ɪ ]"
+  },
+  {
+    "id": 4,
+    "title": "Карточки \"Цифры\" английский язык",
+    "url": "https://infourok.ru/magazin-materialov/kartochki-cifry-anglijskij-yazyk-849299",
+    "description": "Скачать: Карточки \"Цифры\" английский язык Методическая разработка предназначена для изучения названия цифр на английском языке. Материал со... Инфоурок › Маркетплейс методических разработок ›Карточки \"Цифры\" английский язык Файл будет скачан в форматах: Файл будет скачан в форматах:\n- pdf\n- pptx - pdf\n- pptx Английский язык Английский язык Английский язык\n1 класс\n2 класс 1 класс\n2 класс\n«Инфоурок» «Инфоурок»\nМатериал разработан автором: Материал разработан автором:\nПолякова Мария Сергеевна Методическая разработка предназначена для изучения названия цифр на английском языке. Материал содержит 10 карточек, выполненных в едином стиле. На каждой карточке расположено изображение цифры, ее название на английском языке и на русском языке. Материал доступен в двух форматах (pdf и pptx). Грачева Ксения Александровна Набор обучающих карточек «Цифры» на английском языке - это полезный и универсальный дидактический материал для дошкольников и младших школьников, который помогает легко и увлекательно освоить числительные от 1 до 20 на английском языке. Их можно использовать как в индивидуальной работе, так и в игровой группе, применяя в различных обучающих и развивающих упражнениях: от тренировки счета и сравнения чисел до составления простых задач и изучения орфографии числительных. Карточки по английскому языку по теме «Цифры и цвета»\n- Карточки по английскому языку по теме «Цифры и цвета» Черноусова Оксана Владимировна\nПреподаватель английского языка Карточки по английскому языку по теме «Цифры и цвета» разработаны для быстрой проверки знаний по темам «Figures», «Colours» у дошкольников и учащихся младших классов в рамках уроков по английскому языку и дополнительных занятий индивидуально, в парах и группах. Методическая разработка состоит из 16 разных карточек с разными цифрами и заданием раскрасить цифру или число по указанному цвету.\nКарточки не требуют длительного времени на их выполнение и помогают детям развивать моторику, мышление и быстрое решение заданий. Разработка содержит лист ответов в конце документа, который представляет собой карточки с уже цветными цифрами и числами. При желании лист ответов можно использовать как отдельный дидактический материал для изучения цифр.\nКарточки доступны к загрузке в двух удобных форматах: в формате pdf для моментальной печати и в формате pptx для внесения в карточки изменений самостоятельно. Рахматулли Вадим Русланович В комплект входит 2 листа, на каждом из которых расположены по 10 карточек, всего 20 слов. Готовый к печати PDF-файл сохраняет высокое качество графики. Также есть редактируемый формат DOCX, позволяющий при необходимости добавлять новые слова. Карточки удобно распечатывать на форматах А4 или А5, выбрав в настройках принтера опцию \"печать двух страниц на листе\"."
+  },
+  {
+    "id": 5,
+    "title": "Презентация на тему: \"Цвета радуги. Английский язык. 2 класс\". Скачать бесплатно и без регистрации.",
+    "url": "http://www.myshared.ru/slide/819986",
+    "description": "Скачать презентацию Презентация была опубликована 10 лет назад пользователемАльбина Лалетина\n1 Английский язык. Цвета радуги 2010 Английский язык. 2 класс Тема: Цвета радуги 2010 4 Today we shall speak about colors Цвета радуги\n5 Watch your favorite cartoon Pluto and his family, and say in what colors the puppies soil themselves. Посмотрите ваш любимый мультфильм « Плуто и его семья», и скажите в какие цвета перепачкались собачки. 7 Red [red] красный Blue [blu:] синий Green [gri:n] з зеленый Yellow [jelәu] желтый White [wait] белый Brown [braun] коричневый Orange [orindз] оранжевый Grey [ [grei] серый Black [blәеk] черный Pink [pink] розовый\n8 Скажи который из предметов какого цвета\n9 RedWhite Brown Grey Blue Green Brown Yellow Pink Orange A pig A rose A crocodile A lemon A bear A mouseorange Boots Plum Snow-flakes\n10 Зарядка\n11 Назовите английски е цвета, которые есть на картинках 21 Да – red Да – red Не очень – blue Не очень – blue Нет - green Нет - green Скачать бесплатно презентацию на тему \"Цвета радуги. Английский язык. 2 класс\" в формате .ppt (PowerPoint)\nЗеленый – (грин) - Green Красный – (ред) - Red Черный – (блэк) - Black. Зеленый – (грин) - Green Красный – (ред) - Red Черный – (блэк) - Black. PRIMARY COLOURS ОСНОВНЫЕ ЦВЕТА Кузнецова Виктория. PRIMARY COLOURS ОСНОВНЫЕ ЦВЕТА Зеленый – (грин) - Green. Поросенок-озорник. Раньше розовый был, pink. Но однажды он пролил, целый пузырек чернил. С той поры наш недотепа фиолетовый весь, purple. «COLOURS» Автор: Гавричкина Елена Петровна Учитель английского языка МБОУ «СОШ 76» г.Барнаул. COLOURS YELLOW COLOURS YELLOW COLOURS YELLOW BLUE. COLOURS YELLOW COLOURS YELLOW COLOURS YELLOW BLUE. «Colours» Фонетическая зарядка Фонетическая зарядка Spring is green Spring is green Summer is bright Summer is bright Autumn is yellow Autumn is yellow. Повелительное наклонение глагола. Задачи урока: Повторить лексику (цвета). Ord likes painting!. red yellow pink green purple brown orange blue grey violet black. White [waιt] - белый Black [blæk] - черный Red [red] - красный. Цвета - colour. Green – зелёный Жил на свете крокодил. Был он добр и очень мил. По утрам лежал один На траве зеленой - green. Был он весел по утрам: Green. COLOURSCOLOURS. Blue [blu:] Green [gri:n] Yellow [jeləu] Yellow pink blue white black green red orange purple grey. ПРЕЗЕНТАЦИЯ НА ТЕМУ:«ЦВЕТА»для 2 классак учебнику М. З. Биболетова работу выполнила УЧИТЕЛЬ АНГЛИЙСКОГО ЯЗЫКА ВЫСШЕЙ КАТЕГОРИИ МОУ ЛИЦЕЯ 66 г. Цвета Нарисую кораблю Море синей краской, blue. А потом раскрашу смело Солнце желтой краской, yellow. Готово:",
+    "pageAge": "Wednesday, March 26, 2014"
+  }
+]
+
+metadata.state:
+done
+
+Fetched https://pptcloud.ru/in-yaz/tsveta-419559
+[tool: fetch_page]
+metadata.toolCallId:
+tc_Fq56KwS-k3evdOaP99D0kb
+metadata.state:
+output-available
+input.url:
+https://pptcloud.ru/in-yaz/tsveta-419559
+input.chunkIndex:
+0
+output.status:
+success
+output.url:
+https://pptcloud.ru/in-yaz/tsveta-419559
+output.title:
+Презентация powerpoint "Цвета", 2 класс, Иностранные языки. Смотреть онлайн
+output.content:
+Иностранные языки
+
+# Презентация на тему "Цвета" 2 класс
+
+- [Скачать презентацию (2.09 Мб)](https://pptcloud.ru/in-yaz/tsveta-419559#)
+- 25 загрузок
+
+- 4.0 оценка
+
+
+![Презентация: Цвета](https://pptcloud.ru/system/slides/pics/007/231/435/original/Slide1.jpg?1633092258)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/436/original/Slide2.jpg?1633092258)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/437/original/Slide3.jpg?1633092259)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/438/original/Slide4.jpg?1633092259)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/439/original/Slide5.jpg?1633092259)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/440/original/Slide6.jpg?1633092259)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/441/original/Slide7.jpg?1633092259)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/442/original/Slide8.jpg?1633092259)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/443/original/Slide9.jpg?1633092259)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/444/original/Slide10.jpg?1633092259)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/445/original/Slide11.jpg?1633092259)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/446/original/Slide12.jpg?1633092260)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/447/original/Slide13.jpg?1633092260)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/448/original/Slide14.jpg?1633092260)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/449/original/Slide15.jpg?1633092260)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/450/original/Slide16.jpg?1633092260)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/451/original/Slide17.jpg?1633092260)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/452/original/Slide18.jpg?1633092260)
+
+![](https://pptcloud.ru/system/slides/pics/007/231/453/original/Slide19.jpg?1633092260)
+
+Включить эффекты
+
+1 из 19
+
+Отключить эффекты
+
+Код для вставки[ВКонтакте](https://vk.com/share.php?url=https://pptcloud.ru/in-yaz/tsveta-419559&title=%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BC%D1%83%20%22%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%22%202%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81 "Поделиться в Vk") [Одноклассники](https://connect.ok.ru/dk?st.cmd=WidgetSharePreview&st.shareUrl=https://pptcloud.ru/in-yaz/tsveta-419559 "Поделиться в Ok") [Мой Мир](https://connect.mail.ru/share?url=https://pptcloud.ru/in-yaz/tsveta-419559&title=%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BC%D1%83%20%22%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%22%202%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81 "Поделиться в Мой Мир") [Телеграм](https://t.me/share/url?url=https://pptcloud.ru/in-yaz/tsveta-419559&text=%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BC%D1%83%20%22%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%22%202%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81 "Поделиться в Телеграм")
+
+Ваша оценка презентации
+
+Оцените презентацию по шкале от 1 до 5 баллов
+
+![1](https://pptcloud.ru/assets/star-off-9e9a33f11777e06b1d9c30357a7914645a648e441c53be44a9a3be0f5807d064.svg)![2](https://pptcloud.ru/assets/star-off-9e9a33f11777e06b1d9c30357a7914645a648e441c53be44a9a3be0f5807d064.svg)![3](https://pptcloud.ru/assets/star-off-9e9a33f11777e06b1d9c30357a7914645a648e441c53be44a9a3be0f5807d064.svg)![4](https://pptcloud.ru/assets/star-off-9e9a33f11777e06b1d9c30357a7914645a648e441c53be44a9a3be0f5807d064.svg)![5](https://pptcloud.ru/assets/star-off-9e9a33f11777e06b1d9c30357a7914645a648e441c53be44a9a3be0f5807d064.svg)
+
+- 1
+- 2
+- 3
+- 4
+- 5
+
+4.0
+
+
+1 оценка
+
+## Комментарии
+
+Нет комментариев для данной презентации
+
+Помогите другим пользователям — будьте первым, кто поделится своим мнением об этой презентации.
+
+Добавить свой комментарий
+
+[Зарегистрируйтесь](https://pptcloud.ru/review_sign_in), чтобы добавить комментарий.
+
+
+## Аннотация к презентации
+
+Скачать презентацию (2.09 Мб). Тема: "Цвета". Предмет: иностранные языки. 19 слайдов. Для учеников 2 класса. Добавлена в 2021 году. Средняя оценка: 4.0 балла из 5.
+
+- Формат
+
+pptx (powerpoint)
+
+- Количество слайдов
+
+19
+
+- Аудитория
+
+[2 класс](https://pptcloud.ru/2klass/in-yaz)
+
+- Слова
+
+[иностранные языки](https://pptcloud.ru/search_by_tag?tag_id=5309)
+
+- Конспект
+
+Отсутствует
+
+
+## Содержание
+
+- ![Презентация: Цвета](https://pptcloud.ru/system/slides/pics/007/231/435/thumb/Slide1.jpg?1633092258)
+
+Слайд 1
+
+
+
+Colours
+Выполнила: Поцеловская К. А..
+Учитель английского языка
+МБОУ № 39 г. Троицк
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/436/thumb/Slide2.jpg?1633092258)
+
+Слайд 2
+
+
+
+orange
+yellow
+green
+blue
+purple
+brown
+white
+grey
+black
+pink
+red
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/437/thumb/Slide3.jpg?1633092259)
+
+Слайд 3
+
+
+
+white\[waιt\] - белый
+black \[blæk\] - черный
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/438/thumb/Slide4.jpg?1633092259)
+
+Слайд 4
+
+
+
+red\[red\] - красный
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/439/thumb/Slide5.jpg?1633092259)
+
+Слайд 5
+
+
+
+Yellow \[‘jelәu\] – желтый
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/440/thumb/Slide6.jpg?1633092259)
+
+Слайд 6
+
+
+
+green\[grι:n\] – зеленый
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/441/thumb/Slide7.jpg?1633092259)
+
+Слайд 7
+
+
+
+blue \[blu:\] – синий
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/442/thumb/Slide8.jpg?1633092259)
+
+Слайд 8
+
+
+
+orange \[‘Ɔrιnʤ\] – оранжевый
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/443/thumb/Slide9.jpg?1633092259)
+
+Слайд 9
+
+
+
+pink\[pιŋk\] - розовый
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/444/thumb/Slide10.jpg?1633092259)
+
+Слайд 10
+
+
+
+brown\[braun\] - коричневый
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/445/thumb/Slide11.jpg?1633092259)
+
+Слайд 11
+
+
+
+Rainbow\[΄reinbƆu\] - радуга
+Назови цвета радуги
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/446/thumb/Slide12.jpg?1633092260)
+
+Слайд 12
+
+### Colours
+
+
+
+Red, white, blue,
+How do you do?
+Yellow, grey, green,
+Where have you been?
+Purple, orange, black,
+To London down and back.
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/447/thumb/Slide13.jpg?1633092260)
+
+Слайд 13
+
+### Вставь пропущенные буквы
+
+
+
+Wh..te, b..ack, r..d, .ellow, gre..n, bl..e, or..nge, pu..ple, gr..y, pin.., bro..n
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/448/thumb/Slide14.jpg?1633092260)
+
+Слайд 14
+
+### Проверь себя
+
+
+
+white, black, red, yellow, green, blue, orange, purple, grey, pink, brown
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/449/thumb/Slide15.jpg?1633092260)
+
+Слайд 15
+
+
+
+Соедини:
+Red
+Green
+Pink
+Blue
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/450/thumb/Slide16.jpg?1633092260)
+
+Слайд 16
+
+
+
+Red
+Purple
+Yellow
+Orange
+Blue
+Соедини:
+Light blue
+Pink
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/451/thumb/Slide17.jpg?1633092260)
+
+Слайд 17
+
+### Раскрась
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/452/thumb/Slide18.jpg?1633092260)
+
+Слайд 18
+
+- ![](https://pptcloud.ru/system/slides/pics/007/231/453/thumb/Slide19.jpg?1633092260)
+
+Слайд 19
+
+### Good Bye!
+
+
+Посмотреть все слайды
+
+[Сообщить об ошибке](https://pptcloud.ru/feedback?kind=error)
+
+## Похожие презентации
+
+[![](https://pptcloud.ru/assets/flags/en-be9c36bad3122b89f45fbfb1c58290c1e55c2ae484edc92538c2a96655fd698c.png)\
+![Презентация: Colours](https://pptcloud.ru/system/slides/pics/000/216/835/thumb/Slide1.jpg?1480177549)](https://pptcloud.ru/in-yaz/colours)
+
+3 класс
+
+25
+
+
+[Colours](https://pptcloud.ru/in-yaz/colours)
+
+[![Презентация: Colours](https://pptcloud.ru/system/slides/pics/002/372/967/thumb/Slide1.jpg?1487048155)](https://pptcloud.ru/in-yaz/colours-135300)
+
+12
+
+
+[Colours](https://pptcloud.ru/in-yaz/colours-135300)
+
+[![](https://pptcloud.ru/assets/flags/en-be9c36bad3122b89f45fbfb1c58290c1e55c2ae484edc92538c2a96655fd698c.png)\
+![Презентация: Цвета](https://pptcloud.ru/system/slides/pics/002/006/093/thumb/Slide1.jpg?1484243756)](https://pptcloud.ru/in-yaz/raduga-151772)
+
+1-4 класс
+
+30
+
+
+[
+output.chunkIndex:
+0
+output.hasMore:
+true
+output.totalChunks:
+2
+output.image:
+https://pptcloud.ru/system/slides/pics/007/231/435/original/Slide1.jpg?1633092258
+[notice: fetch_page response has more content (chunk 1 of 2); this exporter does not retrieve missing chunks]
+
+Fetched https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2021/01/10/prezentatsiya-k-uroku-angliyskogo-yazyka-tsveta
+[tool: fetch_page]
+metadata.toolCallId:
+tc_F6-m9RYbMJPuFSlwn6msL1
+metadata.state:
+output-available
+input.url:
+https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2021/01/10/prezentatsiya-k-uroku-angliyskogo-yazyka-tsveta
+input.chunkIndex:
+0
+output.status:
+success
+output.url:
+https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2021/01/10/prezentatsiya-k-uroku-angliyskogo-yazyka-tsveta
+output.title:
+Презентация к уроку английского языка "Цвета" | Презентация к уроку по иностранному языку (2 класс):  | Образовательная социальная сеть
+output.content:
+# Презентация к уроку английского языка "Цвета"  презентация к уроку по иностранному языку (2 класс)
+
+![<a href="/kombarova-natalya-nikolaevna" title="Комбарова Наталья Николаевна Учитель английского языка Оренбургская область" class="username">Комбарова Наталья Николаевна</a>](https://nsportal.ru/sites/default/files/pictures/2014/12/13/picture-288398-1418496651.jpg)
+
+[Комбарова Наталья Николаевна](https://nsportal.ru/kombarova-natalya-nikolaevna "Комбарова Наталья Николаевна Учитель английского языка Оренбургская область") Учитель английского языка, Оренбургская область
+
+10.01.2021
+
+совершенствование лексических навыков говорения по теме «Цвета».
+
+PPT
+
+[colours.pptx](https://nsportal.ru/sites/default/files/2021/01/10/colours.pptx) 1,6 МБ
+
+[Скачать](https://nsportal.ru/sites/default/files/2021/01/10/colours.pptx)
+
+#### Предварительный просмотр:
+
+## Подписи к слайдам:
+
+Слайд 1
+
+COLOURS Unit 16
+
+Слайд 2
+
+U u \[ ju :\] M u sic Comp u ter U se Bl u e \[ ʌ \] M u m U p N u t N u mber M u m M u ch
+
+Слайд 3
+
+u + r \[ ə: \] B ur ger F ur S ur f T ur n o + u \[ au \] H ou se M ou se Gr ou nd M ou nt Bl ou se
+
+Слайд 4
+
+Blue Green Yellow Red Orange Pink Purple Brown White black Синий Зелёный Жёлтый Красный Оранжевый Розовый Фиолетовый Коричневый Белый чёрный Colours
+
+Слайд 5
+
+a banana What colour is it? It is yellow.
+
+Слайд 6
+
+a cat What colour is it? It is black.
+
+Слайд 7
+
+an orange What colour is it? It is orange.
+
+Слайд 8
+
+a rabbit What colour is it? It is white.
+
+Слайд 9
+
+a lemon What colour is it? It is yellow.
+
+Слайд 10
+
+sky What colour is it? It is blue.
+
+Слайд 11
+
+a sock What colour is it? It is purple.
+
+Слайд 12
+
+a cucumber What colour is it? It is purple.
+
+Слайд 13
+
+an elephant What colour is it? It is pink.
+
+Слайд 14
+
+an apple What colour is it? It is red.
+
+Слайд 15
+
+Yy \[ aɪ \] Fl y M y Tr y sk y \[ ɪ \] G y mnast S y dney S y stem
+
+Слайд 16
+
+Yy Eas y Bod y ver y \[ ɪ \]
+
+- [Мне нравится](https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2021/01/10/prezentatsiya-k-uroku-angliyskogo-yazyka-tsveta#)
+
+## По теме: методические разработки, презентации и конспекты
+
+![](https://nsportal.ru/sites/default/files/pictures/2012/08/22/picture-101703.jpg)
+
+###### [Презентация к уроку английского языка по УМК "Enjoy English 3" урок 4,5.](https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2012/09/20/prezentatsiya-k-uroku-angliyskogo-yazyka-po-umk-enjoy)
+
+Введение и первичное закрепление лексического материала по теме "Продукты", чтение буквосочетания "ar"....
+
+![](https://nsportal.ru/sites/default/files/pictures/2014/09/21/picture-484663-1411329456.jpg)
+
+###### [Презентация к уроку английского языка во 2 классе по программе М.З. Биболетовой урок 12 "Буква K"П](https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2014/10/20/prezentatsiya-k-uroku-angliyskogo-yazyka-vo-2-klasse)
+
+Занимательная презентация для урока 12 "Буква K"...
+
+![](https://nsportal.ru/sites/default/files/pictures/2018/11/09/picture-1080175-1541788976.jpg)
+
+###### [Презентация к уроку английского языка "Английские гласные"](https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2018/11/11/prezentatsiya-k-uroku-angliyskogo-yazyka-angliyskie)
+
+Презентация "Итерактивный тренажер "Английские гласные"...
+
+![](https://nsportal.ru/sites/default/files/pictures/2020/09/21/picture-1270721-1600663025.jpg)
+
+###### [Презентация к уроку английского языка по теме "Дикие животные" ("Wild animals"), 4 класс (презентация)](https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2020/10/02/dikie-zhivotnye-wild-animals-4-klass-prezentatsiya)
+
+Презентация к уроку "Wild animals", 4 класс...
+
+###### [Презентация к уроку английского языка в 3 классе УМК «Английский язык. Brilliant» Ларионова И.В., Комарова Ю.И.](https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2020/10/27/prezentatsiya-k-uroku-angliyskogo-yazyka-v-3-klasse)
+
+Презентация к уроку английского языка в 3 классе УМК «Английский язык. Brilliant» Ларионова И.В., Комарова Ю.И.Тема урока: Знакомство....
+
+![](https://nsportal.ru/sites/default/files/pictures/2014/06/18/picture-457567-1403081603.jpg)
+
+###### [Презентация к уроку английского языка для 3 класса "Закрепление лексики по темам " Школа", "Школьные принадлежности", " Семья", "Животные", " Профессии" ("Своя игра") УМК Starlight-3 ("Звёздный английский")](https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2021/08/20/prezentatsiya-k-uroku-angliyskogo-yazyka-dlya-3)
+
+В процессе увлекательной игры учащиеся повторят лексику по указанным темам, а также числительные 100-500....
+
+![](https://nsportal.ru/sites/default/files/pictures/2017/10/15/picture-641151-1508093881.jpg)
+
+###### [Презентация к уроку английского языка по отработке и совершенствованию грамматических навыков использования Past Simple в 4 классе по учебнику "Английский в фокусе".](https://nsportal.ru/nachalnaya-shkola/inostrannyi-yazyk/2022/07/11/prezentatsiya-k-uroku-angliyskogo-yazyka-po-otrabotke)
+
+Презентация к уроку английского языка по отработке и совершенствованию грамматических навыков использования Past Simple в 4 классе по учебнику "Английский в фокусе"....
+output.chunkIndex:
+0
+output.hasMore:
+false
+output.totalChunks:
+1
+
+Fetched https://www.myshared.ru/slide/819986
+[tool: fetch_page]
+metadata.toolCallId:
+tc_dtqrMN0WJQas7vStmk12pd
+metadata.state:
+output-available
+input.url:
+https://www.myshared.ru/slide/819986
+input.chunkIndex:
+0
+output.status:
+error
+output.error:
+Failed to fetch page
+[notice: this tool call reported an error; see its recorded status/error fields]
+
+metadata.state:
+done
+
+used Bash
+command $ python - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_jAVrxiDquIw1CQb8IDXo3Y
+metadata.state:
+output-available
+input.command:
+python - <<'PY'
+import requests
+url='https://nsportal.ru/sites/default/files/2021/01/10/colours.pptx'
+r=requests.get(url,timeout=30)
+print(r.status_code, r.headers.get('content-type'),len(r.content),r.url)
+print(r.content[:12])
+if r.ok and r.content[:2]==b'PK':
+ open('/home/user/Colours_2class_from_nsportal.pptx','wb').write(r.content)
+PY
+input.cwd:
+/home/user
+input.timeout:
+60
+output.stdout:
+200 application/vnd.openxmlformats-officedocument.presentationml.presentation 1692632 https://nsportal.ru/sites/default/files/2021/01/10/colours.pptx
+b'PK\x03\x04\x14\x00\x06\x00\x08\x00\x00\x00'
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+7716
+
+metadata.state:
+done
+
+Searched for "презентация «числа и цвета» английский язык 2 класс pptx скачать Numbers Colours"
+[tool: web_search]
+metadata.toolCallId:
+tc_3B62guOpjJFa517XSXJhBe
+metadata.state:
+output-available
+input.query:
+презентация «числа и цвета» английский язык 2 класс pptx скачать Numbers Colours
+input.depth:
+2
+output.status:
+success
+output.results:
+[
+  {
+    "id": 1,
+    "title": "Презентация powerpoint \"Цвета\", 2 класс, Иностранные языки. Смотреть онлайн",
+    "url": "https://pptcloud.ru/in-yaz/tsveta-419559",
+    "description": "- Цвета - Скачать презентацию (2.09 Мб)\n- 9 загрузок Презентация: Цвета Скачать презентацию (2.09 Мб). Тема: \"Цвета\". Предмет: иностранные языки. 19 слайдов. Для учеников 2 класса. Добавлена в 2021 году.\n- Формат pptx (powerpoint)\n- Количество слайдов 19\n- Аудитория 2 класс\n- Слова иностранные языки\n- Конспект Отсутствует\n- Презентация: Цвета Слайд 1 Colours Выполнила: Поцеловская К. А.. Учитель английского языка МБОУ № 39 г. Троицк\n- Слайд 2 orange yellow green blue purple brown white grey black pink red\n- Слайд 3 white\\[waιt\\] - белый black \\[blæk\\] - черный\n- Слайд 4 red\\[red\\] - красный\n- Слайд 5 Yellow \\[‘jelәu\\] – желтый\n- Слайд 6 green\\[grι:n\\] – зеленый\n- Слайд 7 blue \\[blu:\\] – синий\n- Слайд 8 orange \\[‘Ɔrιnʤ\\] – оранжевый\n- Слайд 9 pink\\[pιŋk\\] - розовый\n- Слайд 10 brown\\[braun\\] - коричневый\n- Слайд 11 Rainbow\\[΄reinbƆu\\] - радуга Назови цвета радуги\n- Слайд 12 Colours Red, white, blue, How do you do? Yellow, grey, green, Where have you been? Purple, orange, black, To London down and back.\n- Слайд 13 Вставь пропущенные буквы Wh..te, b..ack, r..d, .ellow, gre..n, bl..e, or..nge, pu..ple, gr..y, pin.., bro..n\n- Слайд 14 Проверь себя white, black, red, yellow, green, blue, orange, purple, grey, pink, brown\n- Слайд 15 Соедини: Red Green Pink Blue\n- Слайд 16 Red Purple Yellow Orange Blue Соедини: Light blue Pink\n- Слайд 17 Раскрась\n- Слайд 18\n- Слайд 19 Good Bye!"
+  },
+  {
+    "id": 2,
+    "title": "Презентация по английскому языку на тему Colours 2 класс доклад, проект",
+    "url": "https://shareslide.ru/angliyskiy-yazyk/prezentatsiya-po-angliyskomu-yazyku-na-temu-6454",
+    "description": "Презентация по английскому языку на тему Colours 2 класс - Английский язык, презентация на тему Презентация по английскому языку на тему Colours 2 класс, предмет презентации: Английский язык. Этот материал в формате pptx (PowerPoint) содержит 22 слайдов, для просмотра воспользуйтесь проигрывателем. Презентацию на заданную тему можно скачать внизу страницы, поделившись ссылкой в социальных сетях!\nПрезентации взяты из открытого доступа или загружены их авторами, администрация сайта не отвечает за достоверность информации в них, все права принадлежат авторам презентаций и могут быть удалены по их требованию. Слайд 2\norangeyellowgreenbluepurplebrownwhitegreyblackpinkred white [waιt] - белыйblack [blæk] - черный red [red] - красный yellow [‘jelәu] – желтый green [grι:n] – зеленый blue [blu:] – синий light blue [lait blu:] – голубой orange [‘Ɔrιnʤ] – оранжевый purple [‘pә:pl] – фиолетовый grey [grei] – серый pink [pιŋk] - розовый brown [braun] - коричневый Слайд 14\nRainbow [΄reinbƆu] - радугаНазови цвета радуги Слайд 15\nРеши «цветной» кроссворд.По горизонтали:1 – фиолетовый3 – синий4 – белыйПо вертикали:2 – желтый5 - красныйPURPLEYLLOWBUEHITERD Слайд 16\nВставь пропущенные буквыWh..te, b..ack, r..d, .ellow, gre..n, bl..e, or..nge, pu..ple, gr..y, pin.., bro..n Слайд 17\nwhite, black, red, yellow, green, blue, orange, purple, grey, pink, brownПроверь себя Соедини: RedGreenPinkBlue Слайд 19\nRedPurpleYellowOrangeBlueСоедини: Light bluePink Слайд 20\nНайди словаbrowngreypurpleblueblackyellow brown, grey, purple, blue, black, yellow Слайд 21\nЦветик - Семицветик123456This is a red leaf.This is an orange leaf.This is a yellow leaf.This is a green leaf.This is a blue leaf.This is a purple leaf.This is a light blue leaf.7 Скачать презентацию"
+  },
+  {
+    "id": 3,
+    "title": "Colours (2 класс, английский язык). Область знаний: английский язык. Тип материала: презентации учебные. Формат ppt. Опубликовано 28.09.2018 в 10:09:49. Автор Хайретдинова Алина Анваровна",
+    "url": "https://znanio.ru/media/colours_2_klass_anglijskij_yazyk-278765",
+    "description": "Скачать материал в формате ppt: Colours (2 класс, английский язык). Тип материала: презентации учебные. Автор Хайретдинова Алина Анваровна Бесплатное участие. Свидетельство автора сразу. Мгновенные 10 документов в портфолио. Данная презентация предназначена для младшего школьного возраста (2 класс) и старшего дошкольного возраста (подготовительная группа в детском саду). Данная презентация поможет изучить тему по английскому языку \"Colours\" ( Цвета). В презентацию включены: все цвета с озвучиванием, транскрипцией, переводом и примером, задания по цветам.\nИконка файла материала Colours цвета.ppt\nyellow green orange red pink blue purple brown black grey white\nwhitewhite [wa[waιιt] t] белый белый black black [blæk] черный черный [blæk]\nredred [red] [red] красный красный\nyellow yellow [‘jelәәu] – u] – [‘jel желтый желтый\ngreen green [gr[grιι:n] – :n] – зеленый зеленый\nblue blue [blu:] – [blu:] – синий синий\nlight blue light blue [lait blu:] – голубой голубой [lait blu:] –\norange orange [‘[‘ƆƆrrιιn ]ʤn ]ʤ – – оранжевый оранжевый\npurple purple [‘p[‘pәә:pl] – :pl] – фиолетовый фиолетовый\ngreygrey [grei] – [grei] – серый серый\npinkpink [p[pιιŋk] ŋk] розовый розовый\nbrown brown [braun] [braun] коричневый коричневый\nНазови цвета радуги RRaaiinnbbooww [[΄΄reinb reinbƆƆu] u] радуга радуга\nColours Colours Red, white, blue, How do you do? Yellow, grey, green, Where have you been? Purple, orange, black, To London down and back.\nРеши «цветной» кроссворд. Реши «цветной» кроссворд. 2 Y E L L O W 4 T U H E I T 5 R E D 1 V I O L По горизонтали: По горизонтали: 1 – фиолетовый 3 B 3 – синий 4 – белый По вертикали: По вертикали: 2 – желтый 5 красный\nВставь пропущенные буквы Wh..te, b..ack, r..d, .ellow, gre..n, bl..e, or..nge, pu..ple, gr..y, pin.., bro..n\nПроверь себя Проверь себя white, black, red, yellow, green, blue, orange, purple, grey, pink, brown\nСоедини: Соедини: RedRed GreenGreen PinkPink BlueBlue\nСоедини: Соедини: RedRed Purple Purple Yellow Yellow Orange Orange BlueBlue Light blue Light blue PinkPink\nНайди слова Найди слова brown, grey, purple, blue, black, yellow yellow\nЦветик Семицветик Цветик Семицветик 11 22 77 66 33 44 55 This is a redred leaf. orange leaf. This is an orange yellow leaf. This is a yellow green leaf. This is a green light blue leaf. This is a light blue blue leaf. This is a blue purple leaf.\nThis is a purple Материалы на данной страницы взяты из открытых источников либо размещены пользователем в соответствии с договором-офертой сайта. Скачивание материала доступно только для авторизованных пользователей.",
+    "pageAge": "Friday, September 28, 2018"
+  },
+  {
+    "id": 4,
+    "title": "Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»",
+    "url": "https://infourok.ru/material.html?mid=17015",
+    "description": "Инфоурок › Иностранные языки ›Презентации›Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо» - Презентация по английскому языку на тему \"Цвета\" (2 класс)\nПрезентация по английскому языку на тему \"Цвета\" (2 класс)\n- pptx\nСкачать Подробнее - pptx\nСкачать Подробнее Скачать Подробнее - pdf - pdf - pdf - pdf - pdf - pdf - pdf\n- docx - docx - Кроссворд по английскому языку на тему \"Цвета\" (2 класс) Кроссворд по английскому языку на тему \"Цвета\" (2 класс) - Карточки по английскому языку на тему \"Цвета\" (2 класс)\nКарточки по английскому языку на тему \"Цвета\" (2 класс)\n- pdf\n- pptx Карточки по английскому языку на тему \"Цвета\" (2 класс) - Кроссворд по английскому языку по теме \"Цвет\" для 2-3 класса Кроссворд по английскому языку по теме \"Цвет\" для 2-3 класса - Рабочий лист по английскому языку для 2 класса на тему:\"Цвета\". Рабочий лист по английскому языку для 2 класса на тему:\"Цвета\". Материал разработан автором:\nБрянцева Светлана Анатольевна\nУчитель английского языка Скачать материал\n2 кл. 16 ур..ppsx\n**Выбранный для просмотра документ** 2 кл. 16 ур..ppsx\nЦвета. Счет 1-10. Буква Oo.Подготовил: учитель английского языка МАОУ Масаль... Скачать материал \"Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»\" - Рабочий лист для 2 класса на английский язык по цветам\nРабочий лист для 2 класса на английский язык по цветам\n- pdf\n- pptx Кроссворд по английскому языку на тему \"Числа 1-10\" (2 класс)\n- pdf Карточки по английскому языку на тему \"Числа 1-10\" (2 класс)\n- pdf\n- pptx - Рабочий лист «Цвета»/«Colours» по англйскому языку для 2 класса\nРабочий лист «Цвета»/«Colours» по английскому языку для 2 класса\n- pdf\n- docx\nСкачать Подробнее - Рабочий лист по английскому языку для 2 класса. Тема: «Мой любимый цвет» Карточки по английскому языку \"Счет от 1 до 20\". Числа на английском.\n- pdf\n- pptx **Данная презентация является сопровождением к 16 уроку во 2 классе по УМК Биболетовой М.З. «Enjoy English».**\nИграя в игру **«Согласись или не согласись**», учащиеся повторяют лексику по темам «Животные» и «Цвета», а также речевой образец «I have got ...».\nРебята попадают в волшебную страну, из которой злая ведьма украла цвета. Учащиеся выполняют задания на лепестках цветов и помогают вернуть цвета в волшебную страну.\nЗнакомятся с произношением и написанием новой буквы английского алфавита Оо и повторяют изученные буквы. С веселой обезьянкой вспоминают английские звуки и повторяют счет до 10. Презентация снабжена красочными иллюстрациями."
+  },
+  {
+    "id": 5,
+    "title": "Презентация по английскому языку на тему \"Цвета\" (2 класс)",
+    "url": "https://infourok.ru/prezentaciya-po-anglijskomu-yazyku-na-temu-cveta-2-klass-7074915.html",
+    "description": "Инфоурок › Английский язык ›Презентации›Презентация по английскому языку на тему \"Цвета\" (2 класс) Английский язык 2 класс - Рабочий лист по английскому языку на тему \"Цвета\" (2 класс)\nРабочий лист по английскому языку на тему \"Цвета\" (2 класс)\n- pdf\nСкачать Подробнее - pdf - pdf - pdf\nСкачать Подробнее Скачать Подробнее Скачать Подробнее Скачать Подробнее Рабочий лист по английскому языку для 2 класса на тему:\"Цвета\". - Рабочий лист по английскому языку 2 класс Colours! Цвета!\nРабочий лист по английскому языку 2 класс Colours! Цвета!\n- pdf\n- docx - Рабочий лист «Цвета»/«Colours» по английскому языку для 2 класса\nРабочий лист «Цвета»/«Colours» по английскому языку для 2 класса\n- pdf\n- docx - Рабочий лист «Цвета»/«Colours» по английскому языку для 2 класса\nРабочий лист «Цвета»/«Colours» по английскому языку для 2 класса\n- pdf\n- docx\nСкачать Подробнее Скачать материал \"Презентация по английскому языку на тему \"Цвета\" (2 класс)\"\nНастоящий материал опубликован пользователем Чернышова Олеся Анатольевна. - Скачать материал\n- 14.03.2024 378\n- RAR 32 мбайт\n- 33 скачивания Файл будет скачан в формате:\n- pptx - pptx Носков Денис Геннадьевич Презентация по английскому языку 2 класс.Содержит 10 слайдов. Презентация по теме: ColoursСодержит лексику по теме \"Цвета\" за 2 класс. Украшена иллюстрациями, озвученная лексика.Может подойти для презентации на уроке, тематической недели по английскому языку, домашней работы. Карточки по английскому языку на тему \"Цвета\" (2 класс) - Рабочий лист для 2 класса на английский язык по цветам\nРабочий лист для 2 класса на английский язык по цветам\n- pdf\n- pptx Рабочий лист по английскому языку \"Colours (Цвета)\", 1-2 классы - Английский язык. Colours - Цвета\nАнглийский язык. Colours - Цвета\n- pdf",
+    "pageAge": "Thursday, March 14, 2024"
+  }
+]
+
+metadata.state:
+done
+
+Fetched https://infourok.ru/material.html?mid=17015
+[tool: fetch_page]
+metadata.toolCallId:
+tc_ssGwOPrLnVclomDrdMC5lW
+metadata.state:
+output-available
+input.url:
+https://infourok.ru/material.html?mid=17015
+input.chunkIndex:
+0
+output.status:
+success
+output.url:
+https://infourok.ru/material.html?mid=17015
+output.title:
+Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»: методические материалы на Инфоурок
+output.content:
+x
+
+![Примеры сертификатов](https://cdn.infourok.ru/assets/course/images/modals/attestation-course-modal/bg-4yT2hbs.webp)
+
+## Курсы «Инфоурок»    снова подходят для аттестации педагогов!
+
+Выберите программу повышения квалификации или профессиональной переподготовки
+и получите документ, соответствующий новым требованиям закона от 1 сентября
+2025 года
+
+
+[Выбрать курс](https://infourok.ru/kursy/search?CourseSearchForm%5BisEduDocAvailable%5D=1&utm_source=infourok&utm_medium=modalka&utm_campaign=kursy-attestaciya-v-modalke)Больше не показывать
+
+Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»
+
+
+Предпросмотр материала:
+
+
+![](https://cdn.infourok.ru/imgproxy/bw2l-MdI5JU9r9CYfYmCMtq6WqqS_qzeQFC-0y9AOK0/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDEuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/8n-BPd6_LYeGew-yHpf8u9snQEITT9_6D6FqGSV6GnY/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDIuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/LgVdLfO2nA0jTI0RNBGmzJIe5OQWD24saDa0ydv6QQk/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDMuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/Sd7BwZPL5Cvbe-QR3GDNuRXdr9RnLxAXd06XfxfxdSc/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDQuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/t_IsOUhFpL2ieeMt3AYnOHuyE4OhBEDYPvu0wn6FQl4/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDUuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/aW_lqwmjFUtrIAnvzuEeWXom-vC0Y9otXlVWev-OTL0/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDYuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/dtJb32nCfbK4Y8s5N90webg4RqyWqZ6B06C2DUxIceg/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDcuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/4NjYRrhgjtsdteNFLxHwhXgolv8yTIdL9Y8-ARGN5IA/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDguanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/bDcYyRfsj4Py5xtsIPwJdzCYDEtuIz3RUc4ATAS0kN0/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDkuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/W1EWF_rheDKDR9hPpD7RUo7LJ7RiQkxYHmYv8dQx9tA/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTAuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/7cdlq8uCmQF7QuCi6l5YUn3vbf4WTppVM3mYhKU-AMA/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTEuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/FMWeyqTdQEBTMUQpQocWJzjr3boaqJ7EypIJO7OXGC0/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTIuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/l55Odu_6iLgnVnZt-bFpxetzERoDTucKD0eXP0iMtc8/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTMuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/tUhsfiDHEkBZ85J9g9CTpxYXfILzsBDO7jWm4NbSLTQ/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTQuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/nTZ54jAg0YadYRX48wmi4YXo3WCWboQaB9-AyJLxOfk/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTUuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/-q5BVHqfC2tgUPlg_mAyz8Q8a03P0oSrWeI95fOOCI0/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTYuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/11vlbeD4OtM3f8nVkvYRaVuzEgL9OzbFY8tg5eQUzpg/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTcuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/1kQRiAco4NVCMiHUPfVSlx0Q2Q4B2KsfOVW5Zrw9TVY/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTguanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/FKOZcX1_IQ6BdodkcwmgiOSP0EiVEwitOCReZHMid7o/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTkuanBn.webp)
+
+![](https://cdn.infourok.ru/imgproxy/hDjcXJYd-ehsbv1SQ6ljEai_MKIe-x5FiCwSAx4x07Q/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMjAuanBn.webp)
+
+1/20
+
+Скачать материал
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/bw2l-MdI5JU9r9CYfYmCMtq6WqqS_qzeQFC-0y9AOK0/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDEuanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/8n-BPd6_LYeGew-yHpf8u9snQEITT9_6D6FqGSV6GnY/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDIuanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/LgVdLfO2nA0jTI0RNBGmzJIe5OQWD24saDa0ydv6QQk/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDMuanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/Sd7BwZPL5Cvbe-QR3GDNuRXdr9RnLxAXd06XfxfxdSc/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDQuanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/t_IsOUhFpL2ieeMt3AYnOHuyE4OhBEDYPvu0wn6FQl4/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDUuanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/aW_lqwmjFUtrIAnvzuEeWXom-vC0Y9otXlVWev-OTL0/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDYuanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/dtJb32nCfbK4Y8s5N90webg4RqyWqZ6B06C2DUxIceg/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDcuanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/4NjYRrhgjtsdteNFLxHwhXgolv8yTIdL9Y8-ARGN5IA/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDguanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/bDcYyRfsj4Py5xtsIPwJdzCYDEtuIz3RUc4ATAS0kN0/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMDkuanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/W1EWF_rheDKDR9hPpD7RUo7LJ7RiQkxYHmYv8dQx9tA/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTAuanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/7cdlq8uCmQF7QuCi6l5YUn3vbf4WTppVM3mYhKU-AMA/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTEuanBn.webp)
+
+![Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»](https://cdn.infourok.ru/imgproxy/FMWeyqTdQEBTMUQpQocWJzjr3boaqJ7EypIJO7OXGC0/aHR0cHM6Ly9kb2N1bWVudHMuaW5mb3Vyb2sucnUvZTZjYmZjY2ItMWQ3Yy00ZjNiLTkyMmItYzIxMDJiYTFmMjVkLzAvc2xpZGVfMTIuanBn.webp)
+
+![Презентация по английскому язы
+output.chunkIndex:
+0
+output.hasMore:
+true
+output.totalChunks:
+4
+output.image:
+https://cdn.infourok.ru/static/assets/img/openGraphs/pages/main/OpenGraph.jpg
+[notice: fetch_page response has more content (chunk 1 of 4); this exporter does not retrieve missing chunks]
+
+metadata.state:
+done
+
+used Bash
+command $ python - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_jq6g37bcO-1223X-nFLFbJ
+metadata.state:
+output-available
+input.command:
+python - <<'PY'
+import requests,re
+u='https://infourok.ru/material.html?mid=17015'
+r=requests.get(u,timeout=30)
+print(r.status_code,len(r.content),r.url)
+for x in re.findall(r'https?://[^\"\']+|href=[\"\']([^\"\']+)',r.text):
+ s=x if isinstance(x,str) else ''
+ if any(ext in s.lower() for ext in ['.ppt','.pps','.zip']): print(s[:500])
+for m in re.finditer(r'.{0,100}(?:download|скачать|ppsx|pptx).{0,160}',r.text,re.I): print(m.group(0)[:350].replace('\\u002F','/'))
+PY
+input.cwd:
+/home/user
+input.timeout:
+60
+output.stdout:
+200 734709 https://infourok.ru/material.html?mid=17015
+нтация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»: прочитать онлайн или скачать на сайте Инфоурок">
+нтация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»: прочитать онлайн или скачать на сайте Инфоурок">
+.big-worksheet__data-icon--downloads {
+: url("https://cdn.infourok.ru/assets/worksheet/images/components/big-worksheet-view/paid-materials-download-_y5M1iG.svg");
+.big-worksheet__download-button {
+.big-worksheet__download-button--mb {
+.big-worksheet__big-download-button .iu-button-text {
+.big-worksheet__big-download-button--mobile {
+.material-download-button {
+.material-download-button .iu-button-text {
+.material-download-button--compact .iu-button-text {
+  .material-download-button--compact .iu-button-text {
+  .material-download-button--instant-payment {
+  .material-download-button--instant-payment .iu-button-text {
+.document-content__footer .material-download-button {
+.presentation-content__download-buttons {
+.presentation-content__download-modal-buttons {
+  .fullscreen-modal-template .presentation-content--pdf .presentation-content__download-modal-buttons {
+.fullscreen-modal-template .material__big-download-button {
+.fullscreen-modal-template .document-content .material-download-button {
+  .fullscreen-modal-template .presentation-content .material-download-button {
+  .fullscreen-modal-template .presentation-content--pdf .material-download-button {
+.fullscreen-modal-template .presentation-content__download-buttons {
+  .fullscreen-modal-template .presentation-content__download-modal-buttons {
+.material-aside__created-at, .material-aside__views, .material-aside__downloads {
+.material-aside__created-at svg, .material-aside__views svg, .material-aside__downloads svg {
+.material-aside__download-button {
+  .material-aside__download-button--pc {
+.material-aside__download-button--mobile {
+  .material-aside__download-button--mobile {
+  .material__big-download-button {
+.material__big-download-button .iu-button-text {
+  .document--like-mp .material__big-download-button {
+.material__download-button-mobile {
+  .material__download-button-mobile {
+  .document--like-mp .material__download-button-mobile {
+        "https://cdn.infourok.ru/assets/helpers/courseCatalogDownload.js": "https://cdn.infourok.ru/assets/helpers/courseCatalogDownload-0bjJEOI.js",
+        "https://cdn.infourok.ru/assets/ai/controllers/pages/assistant/lesson-kit-download_controller.js": "https://cdn.infourok.ru/assets/ai/controllers/pages/assistant/lesson-kit-download_controller-dK43cYT.js",
+        "https://cdn.infourok.ru/assets/course/controllers/components/academy-plan-download/academy-plan-download_controller.js": "https://cdn.infourok.ru/assets/course/controllers/components/academy-plan-download/academy-plan-download_controller-Q_rY
+        "https://cdn.infourok.ru/assets/document/controllers/components/document-download-countdown/document-download-countdown_controller.js": "https://cdn.infourok.ru/assets/document/controllers/components/document-download-countdown/document-down
+        "https://cdn.infourok.ru/assets/document/controllers/components/download-tg-modal/download-tg-modal_controller.js": "https://cdn.infourok.ru/assets/document/controllers/components/download-tg-modal/download-tg-modal_controller-knEzjgg.js",
+        "https://cdn.infourok.ru/assets/document/controllers/components/repost-before-downloading-school-authors/repost-before-downloading-school-authors_controller.js": "https://cdn.infourok.ru/assets/document/controllers/components/repost-before-downlo
+ading-school-authors/repost-before-downloading-school-authors_controller-DHES3PC.js",
+        "https://cdn.infourok.ru/assets/document/controllers/components/material-course-catalog-download/material-course-catalog-download_controller.js": "https://cdn.infourok.ru/assets/document/controllers/components/material-course-catalog-download/material-cour
+se-catalog-download_controller-w_eh_td.js",
+        "https://cdn.infourok.ru/assets/pinterest/controllers/pinterest-table-download/pinterest-table-download_controller.js": "https://cdn.infourok.ru/assets/pinterest/controllers/pinterest-table-download/pinterest-table-download_controller-aB9
+k rel="modulepreload" fetchpriority="low" href="https://cdn.infourok.ru/assets/helpers/courseCatalogDownload-0bjJEOI.js">
+    <div id="download-countdown-slot" data-turbo-permanent></div>
+нтация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»: прочитать онлайн или скачать на сайте Инфоурок","datePublished":"2013-10-26T01:00:00+04:00","dateModified":"2013-10-26T01:00:00+04:00","about":[{"@type":"Thing","name":"Иностранные языки"}
+    var loadingButton = document.querySelector('.js-download-document');
+        downloadMaterial(withForce);
+    function downloadMaterialById(id, forceDownload, token, type, slow, source, element, isSearchExperiment, isInstantPayment) {
+        return downloadMaterial(forceDownload, token, type, slow, source, element, isSearchExperiment, isInstantPayment, id);
+    function download(forceDownload, token, type, slow, source, element, isSearchExperiment, isInstantPayment, documentId) {
+        document.querySelectorAll('.js-download-document').forEach(function (button) {
+            : document.getElementsByClassName('js-download-document');
+            x: forceDownload,
+        iu.ajax({target: targetEl}, '/site/documentDownload', payload, function (data) {
+    function downloadMaterial(forceDownload, token, type, slow, source, element, isSearchExperiment, isInstantPayment, documentId) {
+        withForce = forceDownload;
+            document.querySelectorAll('.js-download-document').forEach(function (button) {
+        download(forceDownload, token, type, slow, source, element, isSearchExperiment, isInstantPayment, documentId);
+        iu.ajax(event, "/worksheet/api/download", params, function (data) {
+-user-triggers-subscription-is-worksheet-value="false" data-user-triggers-subscription-is-worksheet-download-available-value="false" data-user-triggers-subscription-material-id-value="7549" data-user-triggers-subscription-is-search-experiment-value="false" data-user-t
+            <div class="presentation-content__download-buttons">
+        class="iu-button iu-button--primary iu-button--md   iu-button--fill-width   material-download-button"
+     data-id="7549" data-cy="material-download" onclick="downloadMaterial(undefined, undefined, undefined, undefined, &#039;MEGA_PAGE&#039;, this, false)"
+    <span class="iu-button-text">Скачать материал</span>
+    <div class="presentation-content__download-modal-buttons">
+        class="iu-button iu-button--primary iu-button--md   iu-button--fill-width   material-download-button"
+     data-id="7549" data-cy="material-download" onclick="downloadMaterial(undefined, undefined, undefined, undefined, &#039;MEGA_PAGE&#039;, this, false)"
+    <span class="iu-button-text">Скачать материал</span>
+                            <div class="material__big-download-button">
+        class="iu-button iu-button--primary iu-button--lg   iu-button--fill-width   material-download-button"
+     data-id="7549" data-cy="material-download" onclick="downloadMaterial(undefined, undefined, undefined, undefined, &#039;MEGA_PAGE&#039;, this, false)"
+    <span class="iu-button-text">Скачать материал «Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»»</span>
+        class="iu-button iu-button--primary iu-button--lg      material-download-button pulse-candidate"
+     data-id="7549" data-cy="material-download" onclick="downloadMaterial(undefined, undefined, undefined, undefined, &#039;MEGA_PAGE&#039;, this, false)"
+    <span class="iu-button-text">СКАЧАТЬ МАТЕРИАЛ</span>
+        class="iu-button iu-button--primary iu-button--lg   iu-button--fill-width   material-download-button"
+     data-id="7549" data-cy="material-download" onclick="downloadMaterial(undefined, undefined, undefined, undefined, &#039;MEGA_PAGE&#039;, this, false)"
+    <span class="iu-button-text">Скачать материал «Презентация по английскому языку для 2 класса по теме «Цвета. Счет 1-10. Буква Оо»»</span>
+uot;vtt&quot;,&quot;xml&quot;,&quot;pot&quot;,&quot;ppa&quot;,&quot;pps&quot;,&quot;ppt&quot;,&quot;pptx&quot;,&quot;pwz&quot;,&quot;wiz&quot;,&quot;doc&quot;,&quot;docx&quot;,&quot;dot&quot;,&quot;odt&quot;,&quot;rtf&quot;,&quot;csv&quot;,&quot;tsv&quot;,&quot;ii
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+2713
+
+metadata.state:
+done
+
+[tool: present_file]
+metadata.toolCallId:
+tc_syV3YQUc4-vGUbMesh7R7X
+metadata.state:
+output-available
+input.path:
+/home/user/Colours_2class_from_nsportal.pptx
+output.status:
+success
+output.path:
+/home/user/Colours_2class_from_nsportal.pptx
+
+metadata.state:
+done
+
+used Bash
+command $ python - <<'PY'
+[tool: bash]
+metadata.toolCallId:
+tc_dU68-9C7KpJfyNUjVj7_PQ
+metadata.state:
+output-available
+input.command:
+python - <<'PY'
+from zipfile import ZipFile
+p='/home/user/Colours_2class_from_nsportal.pptx'
+with ZipFile(p) as z:
+ print(sum(1 for n in z.namelist() if n.startswith('ppt/slides/slide') and n.endswith('.xml')))
+PY
+input.cwd:
+/home/user
+input.timeout:
+30
+output.stdout:
+16
+
+output.stdout_truncated:
+false
+output.stderr:
+""
+output.stderr_truncated:
+false
+output.exit_code:
+0
+output.status:
+completed
+output.duration_ms:
+117
+
+Да, нашёл готовые варианты и **скачал одну презентацию** — она открыта у вас. Это редактируемый файл PowerPoint на 16 слайдов, но в нём тема **только цвета**.
+
+Для темы сразу **«Цвета. Счёт 1–10»** нашёл презентацию на 20 слайдов: на странице можно посмотреть её слайды; там же есть кнопка «Скачать материал» [на Инфоуроке](https://infourok.ru/material.html?mid=17015). Сайт также описывает её как материал для 2 класса [в результатах поиска](https://infourok.ru/material.html?mid=17015).
+
+Ещё есть презентация про цвета на 19 слайдов с просмотром и кнопкой скачивания на [PPTCloud](https://pptcloud.ru/in-yaz/tsveta-419559) — в ней числа не основная тема.
+
+Скачанный файл **про цвета** можно открыть здесь: [Colours_2class_from_nsportal.pptx](sandbox:/home/user/Colours_2class_from_nsportal.pptx).
+metadata.state:
+done

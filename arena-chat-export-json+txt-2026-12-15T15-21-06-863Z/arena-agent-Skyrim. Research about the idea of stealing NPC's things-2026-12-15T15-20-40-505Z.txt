@@ -1,0 +1,1150 @@
+============================================================
+arena.ai agent chat export
+============================================================
+Title    : Skyrim. Research about the idea of stealing NPC's things, enchanting, and putting back in their pock…
+TitleFull: Skyrim. Research about the idea of stealing NPC's things, enchanting, and putting back in their pockets. What about putting additional accessories that they didn't wear before
+Type     : agentic
+Started  : 2026-12-06 16:36:26 (UTC+03:00)
+Updated  : 2026-12-06 16:45:55 (UTC+03:00)
+Messages : 4
+URL      : https://arena.ai/agent/01a24b90-483e-7a76-bcee-b2b7e4c27db4
+Attachments and workspace files are not downloaded; links may expire or require an active Arena session.
+Tool outputs are preserved as recorded; omitted fetch_page chunks/read_file lines and unavailable image bytes are not retrieved again.
+[notice: 4 of 7 reasoning part(s) arrived empty from Arena (model/run does not disclose reasoning); no reasoning text is present in this export]
+
+------------------------------------------------------------
+Message  : 1
+Speaker  : user
+------------------------------------------------------------
+Skyrim. Research about the idea of stealing NPC's things, enchanting, and putting back in their pockets. What about putting additional accessories that they didn't wear before
+
+------------------------------------------------------------
+Message  : 2
+Speaker  : assistant
+Time     : 2026-12-06 16:37:27 (UTC+03:00)
+------------------------------------------------------------
+metadata.state:
+done
+
+Researching that Skyrim trick — reverse-pickpocketing enchanted gear and planting accessories NPCs never wore.
+metadata.state:
+done
+
+Searched for "Skyrim reverse pickpocketing enchanting put items back NPC inventory"
+[tool: web_search]
+metadata.toolCallId:
+tc_H177VlXvz4obecI7mSRFsU
+metadata.state:
+output-available
+input.query:
+Skyrim reverse pickpocketing enchanting put items back NPC inventory
+input.depth:
+2
+output.status:
+success
+output.results:
+[
+  {
+    "id": 1,
+    "title": "In Skyrim, what is the point of placing items into other people's inventories (reverse pick-pocketing)? - Arqade",
+    "url": "https://gaming.stackexchange.com/questions/267530/in-skyrim-what-is-the-point-of-placing-items-into-other-peoples-inventories-r",
+    "description": "Ask Question So in pick-pocketing, you have the option to steal from somebody's inventory, and/or place something into it. Outside of leveling exploits and quests, what function does placing actually have? - You can also place heavy items in their inventory to burden them if you plan on fighting them and want to ensure they cant run or move to chase you. - This was one of my favourite things in ES:Oblivion with the item creation - Make a hat that causes Fire damage to the wearer, reverse pickpocket it onto a sleeping NPC, Wake them, step back and be amused as they put their new hat on and slowly burn to death. Another lesser known use for reverse pickpocketing is to remove the stolen flag from items.\nIf you reverse pickpocket a stolen item onto someone and kill them it will no longer be considered stolen. - Money isn't marked as stolen though. Yes, you can poison people by placing poison into their inventory.\nReverse pickpocketing a poison using the Poisoned perk does not count as a crime, even if the magical effect of the poison (e.g. \"damage health\") would otherwise be considered a criminal act if applied any other way. This makes it entirely possible to kill or weaken innocent enemies, right in front of everyone, without incurring a bounty (unless you get caught, as noted @Kevin).\nAlso, reverse pickpocketing a paralysing poison into your target's inventory and then pickpocketing them as soon as the effect starts to wear off allows you to take any item without being caught, no matter the chance of success. Edit: Dragonrage talks about it in his answer with more detail : there is a special perk to allow poisoning people by giving them poisonous potions! It's not by default.. If you reverse pickpocket fancy arrows onto an archer (and take his lousy arrows) who regularly practices his archery, you can get an endless supply of that type of arrow from his archery target whenever he practices. - This also works if your follower is naturally an archer, you can pick up daedric arrows off of corpses. durron597 – durron597 2016-06-06 22:57:44 +00:00 Commented Jun 6, 2016 at 22:57\nIf you reverse-pickpocket equippable items, the NPC may equip them. This is useful if you have an unarmed follower who refuses to trade with you, like Maurice Jondrelle, who appears in the Blessings of Nature quest. If you reverse-pickpocket a sword and some armor to him, he has a better chance of surviving the quest.\nFor that particular NPC, the Elder Scrolls Wiki says that you have to reverse-pickpocket him before you talk to him for the first time, or it won’t work. You can use this to drop poison into their pockets and stealthy kill/damage them, but only if you have the poisoned perk in the pickpocket perk tree. I put a paralysis potion in the trainer's pocket and as soon as the stealing option became enabled, I stole my money back successfully. - Alchemy is IMO one of the easiest to level up once you've gotten decent fortify alchemy gear. Just wear four pieces of it, then use garralab.com/skyrim/alchemy.php to tell you what potions to make, then sell the potions to alchemists and buy all their ingredients (even the expensive ones), rinse/repeat. - You can do this pretty early on if you work on enchanting as well, right from the beginning of the game go to solitude you can probably find at least one piece of fortify alchemy gear in radiant raiment and then you can start the fortify enchanting potion with blue butterfly wings and snowberries. If you reverse pickpocket gold onto a merchant immediately after investing in them, you can increase the investment permanently. There seems to be a 16 bit limit in place where raising a merchant's gold much past 32,500 will cause it to freeze. You can sell items, but won't receive gold in return. Also, it may be wise to reverse pickpocket multiple smaller amounts so you are less likely to get caught.",
+    "pageAge": "Wednesday, June 01, 2016"
+  },
+  {
+    "id": 2,
+    "title": "r/skyrim on Reddit: A question about reverse pickpocketing weapons and armor",
+    "url": "https://www.reddit.com/r/skyrim/comments/hjtxvk/a_question_about_reverse_pickpocketing_weapons/",
+    "description": "So I know that if you reverse pickpocket a weapon into a character's inventory and they enter combat they'll equip it if it's better than what they already have, that's how you get the Glass Bow of the Stag Prince if you don't have the Misdirection perk after all.\nDoes this also work with armor(I assume so) and jewelry(I'm less sure)?\nMore importantly, is there any reason I couldn't reverse pickpocket OP Resto Loop gear onto random citizens I don't want dying in a Dragon/Vampire attack to keep them safe? Like an inventory refresh like the shops have or something?\nif you got perfect touch and take away something like their boots or clothes you can enchant it and put it back into their inventory it works like dead thralls the equipment wont reset because it's tagged as their equipment as in they own it i did this to ysolda because for some odd reason she believes she can take on a giant with her shitty dagger and i need her when once in a blue moon i go back to that house and cash in on 20,000 gold from her \"shop profits\"\nThis sounds like just the thing I need. Don't need to give them OP armor if their clothes give them an extra 1M health.\nYou could, but their inventory is going to reset and eventually they'll end up with their default stuff.\nOnly followers equip upgraded armour, and they only do it while they are actively following you.",
+    "pageAge": "Thursday, July 02, 2020"
+  },
+  {
+    "id": 3,
+    "title": "r/skyrim on Reddit: Has anyone ever tried \"upgrading\" town NPCs with pickpocketing?",
+    "url": "https://www.reddit.com/r/skyrim/comments/4a341d/has_anyone_ever_tried_upgrading_town_npcs_with/",
+    "description": "Honestly, in all my playthroughs of Skyrim this has got to be one of the most fun things I've done with the game.\nAfter I got my pickpocketing to 100, I realized I could \"upgrade\" the gear of any NPC by pickpocketing their clothes/armor, enchanting it, and reverse-pickpocketing them back into their inventory. The same can be done with weapons, except you can give them any weapon, not just the ones they start out with.\nSo, naturally the first thing I did was give every town NPC in existence a tempered Dragonbone Warhammer. Anytime a vampire decided to show their face in a town they would get headbutted to death by a mob of angry villagers. I turned every NPC in Whiterun into an MMA Champion. I removed every weapon from the NPCs and replaced them with a depleted destruction staff. This causes the NPC to attack with their fists and greatly reduces the chance of them running for a weapon, since they technically already have one.\nThe problem with this is that the NPCs are in greater risk of getting killed, since the vampires no longer die instantly. So I enchanted the clothing of every unarmored NPC to give them more health, stamina, and resistance to elements/magic. For armored NPCs I would enchant them with the same thing as well as the armor skill of whatever armor type they had, and tempered them so they hit the armor cap.\nNPCs like Jon Battleborn and Ulfberth War-Bear are the best because they have gauntlets you can enchant with Fortify Unarmed.\nThen I went to my greenhouse and mass produced around 8 billion potions that simultaneously restore health, fortify health, and give resistance to shock damage. I would place around 300 of these things into the unarmored NPCs so if their health ran out they would automatically restore to maximum plus twice the amount of health they originally had, along with some nice resistance to the vampires' lightning spells.\nFinally, I gave every NPC around 400 Scrolls of Flame Cloak. I'll admit I cheated for this and used console commands to get that many, but why the hell not. They increase the NPCs' unarmed damage and the fire does increased damage to vampires as well. Then I decided to bring Kung-Fu to the Blades as well. I specifically recruited Kharjo and Derkeethus because their beast race passives give a bonus to unarmed, and they are the only melee-based beast followers in the game. I also recruited Mjoll the Lioness, specifically because of that Imperial dude that stalks her. Using the same methods as above, I turned what was once the most hated and player-assassinated NPC in Skyrim into a fist-fighting, dragon-slaying badass.\nHe would always accompany our party on our dragonslaying missions, and there is nothing quite like watching 4 NPCs, two Thralls (Gian the Fist and a Lowlife that I also upgraded), and Cosnach the drunk from Markarth give the smackdown to a dragon. I know most people just download the mod that makes NPCs run indoors during vampire attacks but this is way more fun to watch. Never tried in in skyrim, but in Oblivion I would enchant a piece of armor or clothing with some sort of elemental damage (usually shock) on self and place it into an NPC's inventory. They would equip it and hilariously start shouting in pain while continuing with their normal routine until they died. ## bosmerrule That's incredible. I'm guessing a lot of quick-saving went into this, or did you have a huge pickpocketing-increase enchantment?\nI did wear stuff with fortify pickpocket, yeah. Even though it maxes out at 90% I think wearing additional enchantments helps with pickpocketing heavier things or more things at once. For example I would give NPCs the potions in groups of 50. If I didn't wear the armor I seemed to get caught more often. ### Deleted User\nSadly I don't but that may change in the future.\n## Boomerang503\nI've been meaning to max out my Pickpocketing, if only to return Aegisbane to one of the Shatter-Shields.",
+    "pageAge": "Saturday, March 12, 2016"
+  },
+  {
+    "id": 4,
+    "title": "the elder scrolls v skyrim - Can you store items in npc inventory? - Arqade",
+    "url": "https://gaming.stackexchange.com/questions/329878/can-you-store-items-in-npc-inventory",
+    "description": "Ask Question\nAsked 8 years, 6 months ago\nModified 6 years, 5 months ago\nViewed 2k times\nSo I was wondering if I could store items like weapons on npc's and leave them to their business, without lossing my stuff?\nItems given to NPCs via pickpocketing will not permanently stay there. Usually they will disappear after certain events, like leaving the area or simply letting some time pass.\nStolen items will replenish in an NPCs inventory in the same way.\nInventory is a tricky thing. It depends on the NPC, and what the NPC is doing.\n- Non-follower NPCs can be reverse-pickpocketed or pick up items you drop, or be sold items. These items will stay in inventory *temporarily*. If anything resets the NPC's inventory due to a scripted quest, time passing without you in the cell, or in some cases, interacting with other NPCs, items can leave inventory forever and be unretrievable. These NPCs are no more containers than the containers in their homes, which are subject to cell resets.\n- Follower NPCs will maintain the items in their inventory *most of the time.* If they are dismissed and allowed to sandbox, it's possible for them to lose inventory (although very rare and usually related to a quest tied to the companion). They will not lose equipped inventory. They aren't supposed to lose any inventory in this way, so if it happens, its likely a bug.\n- All NPCs will use potions from their inventories, and their use of enchanted weapons does discharge the weapon based on their skill with the associated magic type.\nIt is important to note that an NPC may not always be the same NPC. An example is a quest in the Interesting NPCs mod where a woman wants to become something powerful. If you help her, she changes into a monster. The monster is still the \"same character\" but the inventory changes because the actual NPC is what changed.\nTL;DR: only store items with your followers or containers you own that aren't subject to cell resets.\n- Another example: In vanilla, Cicero is three different NPCs depending on where you are in the Dark Brotherhood quest line. Kevin – Kevin 2018-03-26 15:10:33 +00:00 Commented Mar 26, 2018 at 15:10\nNPCs that don't respawn will keep items forever, anything you give/reverse pickpocket or they pick up. Respawning NPCs will lose items even if they're you followers, such as dark brotherhood initiates. Items traded to merchants will also reset as they're in special containers rather than merchant npcs' inventories.\n**Reminder:** Answers generated by AI tools are not allowed due to Arqade's artificial intelligence policy\nDraft saved\nDraft discarded\nSign up using Google\nSign up using Email and Password Email ### Post as a guest\nName Required, but never shown\nBy clicking “Post Your Answer”, you agree to our terms of service and acknowledge you have read our privacy policy.\nStart asking to get answers Explore related questions\nSee similar questions with these tags.",
+    "pageAge": "Monday, March 26, 2018"
+  },
+  {
+    "id": 5,
+    "title": "Pickpocket | Skyrim - Fextralife",
+    "url": "https://skyrim.wiki.fextralife.com/Pickpocket",
+    "description": "Pickpocket Skill in Skyrim. Full List of All Pickpocket Perks, Descriptions, and Pickpocket Guides for The Elder Scrolls V: Skyrim. FextraLife Logo Home > Character Information > Skills > Thief Skills > Pickpocket Thief Skills This page was last edited on 25 September 2026, at 16:29.\n**Pickpocket** skill perk increases player's efficiency when stealing items from a person. Pickpocket skill level and perks affect player's chance to succeed in pickpocketing, silently killing people with poisons, increase player's maximum carrying capacity and the ability to steal equipped items. The Pickpocket skill tree has a total of 8 perks and it requires a total of 12 perk points to complete. The stealthy art of picking an unsuspecting target's pockets. A skilled pickpocketer is less likely to be caught and is more likely to loot valuables.\nSkills Homepage Skills by Category - Magic Skills Skills by Category - Warrior Skills Skills by Category - Thief Skills Skill by Expertise - Lockpicking Skill by Expertise - Light Armor Skill by Expertise - Sneak Skill by Expertise - Pickpocket Skill by Expertise - Speech Skill by Expertise - Alchemy\nWhile sneaking and approaching a character, players will be given an option to open and view that character's inventory. Viewing the inventories is not considered a crime.\nPlayers may fail the pickpocket by being detected, even by other characters that are not the target. Failing a pickpocket will raise the player's bounty and likely cause the target to become hostile.\nRegular pickpocketing success rate is capped at 90% and cannot be increased past this point even with enchantments and potions effects. Paralyzed characters can be pickpocketed from with a 100% success rate.\nThe Misdirection and Perfect Touch perks are required when looking to obtain certain unique or special items that are equipped or held by special NPCs. There are some equipment that cannot be pickpocketed even with both perks due to some items being unobtainable or characters being marked as essential.\nThe pickpocketing skill contributes to the amount of weight that can be successfully pickpocketed while skill gain is instead based on the value of the items being stolen. Players can also look for trainers to level up from or by finding and using Skill Books.\nPlayers should look to find expensive but low-weight items to gain more skill quickly.\nReverse-pickpocketing gold and items back into a target and then stealing them again is a viable method for quick leveling when successful.\nTrainers are often a good target for leveling pickpocketing, after paying them for training a skill players can pickpocket that same gold back. They make good targets as players can guarantee that they have money to steal from by paying to train skills.\nThe success rate of pickpocketing is increased by skill level, potion bonuses and enchantment bonuses. Remaining hidden will also help the success rate. The following are some tips for succeeding at pickpocketing.\n- Pick the target and location well to not be easily detected while pickpocketing\n- The Night Thief perk makes pickpocketing sleeping targets easier\n- When failing the target may become hostile, be prepared for combat or with a Calm spell\n- A paralyzed character can be pickpocketed for 100%. Paralyze them through paralysis poisons and spells or using the Poisoned perk to stealthily cause paralysis\nSubcontent:Pickpocket 2 Pickpocket Perks Alchemy Light Armor Skill Lockpicking Pickpocket Sneak Speech Contributions to Fextralife Wikis are licensed under a **Custom License**. FextraLife is part of the Valnet Publishing Group\nCopyright © Valnet Inc.",
+    "pageAge": "Friday, September 25, 2026"
+  }
+]
+
+Searched for "Skyrim NPC will they wear items you put in inventory pickpocket armor slots"
+[tool: web_search]
+metadata.toolCallId:
+tc_hm8I_MNa1znW4cJIxrT-yv
+metadata.state:
+output-available
+input.query:
+Skyrim NPC will they wear items you put in inventory pickpocket armor slots
+input.depth:
+2
+output.status:
+success
+output.results:
+[
+  {
+    "id": 1,
+    "title": "Does reverse pick pocketing gear work on npcs? - The Elder Scrolls V: Skyrim",
+    "url": "https://gamefaqs.gamespot.com/boards/615803-the-elder-scrolls-v-skyrim/62050547",
+    "description": "For The Elder Scrolls V: Skyrim on the Xbox 360, a GameFAQs message board topic titled \"Does reverse pick pocketing gear work on npcs?\". 2. The Elder Scrolls V: Skyrim\n3. Does reverse pick pocketing gear work on npcs?\npapoose187 14 years ago#1 Like it did in fallout? They will take the higher damage armor and put there other armor/clothes in there inventory. So you can take that as well and not worry about them switching back to there original gear. I hear skyrim has some issues with this. Is it really a problem? I can't see an npc choosing some steel armor over daedric? I want to have a full town of daedric armor wearing civilians!\ndavelicious 14 years ago#2 Sorry, I don't have a concrete answer for you... but I do believe that they'll wear whatever you put on them if it has a higher armor rating than their default. Bethesda would have gained a lot of brownie points if they had created a system where you could access a dialog option for all NPC's to gift them something...\nand then request that they use it (and depending on if they like you, or if what you gave them is better than what they already had, they would go ahead and equip it.) PSN: Davelicious GT: DavePeesThePool NEW SETUP: http://i231.photobucket.com/albums/ee174/Davelicious406/DSC02294.jpg\nJGA1980 14 years ago#3 Most NPC's will equip and wield weapons you reverse pickpocket onto them, but not clothing or enchanted jewellery. In my experience, the only NPCs you can equip, either by request or reverse pickpocket, are ones that follow you. That doesn't just mean hirelings and companions, but one off quest followers like Maurice Jondrelle, who will wear any armour, jewellery and weapons you pickpocket onto him, but bizarrely still only use his fists in a fight.\nI equipped old Maurice with legendary, Orcish armour that boosted his health, heavy armour skill, magic resistance and unarmed skill... needless to say for a hippy he was a beast. He looked like a Klingon and acted like one too, chasing down and punching to death any and every hostile animal and human that made the mistake of crossing our path. If you want to increase the survivability of NPCs, you're best bet would be to reverse pickpocket weapons that absorb health, but without armour it still wont help much.\nI spent ages equipping everyone in Whiterun health absorbing weapons and health boosting enchanted rings and necklaces, then to test out their hardiness I cast a group Fury spell in the Bannered Mare, unfortunately Sam Guevenne was also present and he immediately summoned a Dremora Lord who slaughtered everyone else with ease.... it was brutal and left me in a profound state of shock... in less than 30 seconds there was a pile of 10 dead NPCs who I all knew and liked...\nplus Captain Obvious himself, Sinmir, sat on a bench, complaining about the security in Whiterun while surrounded by the corpses of everyone else.\nHatchetHound 14 years ago#4 Didn't they show a video with the conversation system and they had an option to give someone a gift? davelicious 14 years ago#5 From: HatchetHound | #004 Didn't they show a video with the conversation system and they had an option to give someone a gift? If they did.. it either was scrapped...\nor corresponds to an NPC I've yet to encounter (after 5 late-leveled characters) PSN: Davelicious GT: DavePeesThePool NEW SETUP: http://i231.photobucket.com/albums/ee174/Davelicious406/DSC02294.jpg",
+    "pageAge": "Friday, February 24, 2012"
+  },
+  {
+    "id": 2,
+    "title": "Skyrim talk:Pickpocket - UESP Wiki - The Unofficial Elder Scrolls Pages",
+    "url": "https://en.uesp.net/wiki/Skyrim_talk:Pickpocket",
+    "description": "With the Perfect touch perk it is possible to pickpocket a guards arrows while they practice target shooting. If you give the guard 1 arrow (works with any: glass, Ebony, Daedric, etc) they will begin shooting that type of arrow at the target. It doesn't decrease the odds, it's simply a note stating that your chance of successfully stealing an object decreases if it's heavier and worth more. The perk is a % increase of your chance to successfully pickpocket(or plant) an item from/into an NPC's inventory. The formula is roughly calculable from the table shown in the Skill Usage section. But there *is* a law of diminishing returns as your skill goes up - increasing amounts of stuff reach the maximum 90% chance to steal. With Perfect Touch, is it possible to pickpocket an NPC's clothes and give them something different to wear? As I understand it, NPCs will typically equip the highest quality/value items in their inventory. Theoretically, this would be a good way to give a specific set of clothes to your spouse, assuming he or she is not a follower. SonGoharotto (talk) 15:44, 3 October 2012 (GMT)\nNo. This is true for weapons: NPCs will always (in theory) use the best weapon in their inventory, but the same is not true for clothes/armor. NPCs have what they wear coded into them, so if you remove whatever armor they \"like\" they'll simply wear nothing rather than equip the armor you give them. -Phil *— Unsigned comment by 184.166.85.25 (talk) at 05:59 on 7 October 2012*\nThe exception is followers, who will wear the best armor they can (again in theory) while following you, so you can change their armor. However for them you don't need to use pickpocket to give them new duds. --Morrolan (talk) 14:11, 12 August 2013 (GMT)\nLike this : Skyrim - Change Follower Companion Armor Clothes Gear Youtube --Devilush (talk) 08:53, 22 August 2013 (GMT) This ? : Skyrim ~ Change Essential Followers Equipment--Devilush (talk) 04:19, 23 August 2013 (GMT)\nYou could try using a paralyze spell/potion,then reverse pickpocket them before they stand up(100% pickpocket chance)Give them better armor than what they are wearing,exit the area and re-enter(loading screen)to get them to wear the armor you gave them.Then paralyze them again to pickpocket their original armor/clothing.--Devilush (talk) 04:33, 23 August 2013 (GMT) With all pickpocket perks I was not able to pick some pieces from NPCs somehow involved with me (follower, personal steward, spouse ...). They Show a chance of 0%. This concerns especially \"body coverings\" as armour, robes, gowns. It seems Bethesda does not want those characters to run around in the nude :-). The clothes of Eilisif are not shown in the pickpocket menu at all.\nAnd since we are in Solitude: I picked the robe from Sibylle Stentor while she was sleeping and she never again left the bed. Happens on XBOX 360 with latest patch and Hearthfire. You can pickpocket outlaw NPCs if you are trying to avoid having a bounty; if you steal items from bandits and so on, you won't get a bounty if caught.\nHowever the items will still be marked as stolen and can only be sold to a fence. This adds the amount to the displayed odds, so for power leveling you want as much fortify Pickpocket apparel as possible. Have a few Fortify Pickpocket potions for good measure. The fastest way to power level Pickpocket is to wear 4 pieces of Fortify Pickpocket apparel(%54 * 4 in my current game, you can get more with the DB addon) and to place 1500/steal gold, saving every successful time.",
+    "pageAge": "Sunday, March 26, 2023"
+  },
+  {
+    "id": 3,
+    "title": "getting NPCs to don clothes? - Skyrim LE - Nexus Mods Forums",
+    "url": "https://forums.nexusmods.com/topic/812168-getting-npcs-to-don-clothes/",
+    "description": "- Skyrim LE Skyrim berninicaco3\n**By berninicaco3** October 21, 2012 in Skyrim LE berninicaco3 Rookie\nPosted October 21, 2012 Posted October 21, 2012 Some skills just level faster than others. Well, I just started playing the game 2 weeks ago, and early on, I leveled pickpocketing.\nFor some mischevious fun, early game once I had 100 pickpocket and the respective perk, I started stealing weapons and clothes: especially mages' robes, as they're worth something and armor.\nHey, don't judge, 40 gold is a lot early game.\nWell, now I'm getting irritated by NPCs running around in their skivvies while I'm trying to discuss serious sales and purchases with half naked shopkeepers and quest lines with others. I tried reverse-pickpocketing clothes on to them, but they don't seem to put them on.\nCan't remember/ wouldn't trouble to hunt down exactly what they originally wore, I'd like to just give them all cheap robes or whatever armor I have in inventory. It's very undignified for the companions, and the serious mages of winterhold, and many others, and it's getting irritating.\nBy the way, for the curious, some things are NEVER pickpocketable. Certain weapons and armor on certain characters, despite 100 pickpocket and even potions and enhancing armor on top of it, and despite letting the target npc go to sleep (plus even more to pickpocket, like 25% i think), and the promise of that perk that says you can steal worn items, will always always always have 0% to pickpocket.\nAlso, after you pay for training, all the gold you paid will be visible but it can not be pickpocketed. For those wondering: it's not been a very worthwhile perk. By level 30 you find better stuff in dungeons than any character ever wears.\nDavid Brasher Grand Master Posted October 21, 2012 (edited)\nUnfortunately, Skyrim is not like Oblivion and Morrowind. NPCs do not wear whatever they have in inventory. They will normally only wear the items in their outfits. Followers are an exception. While following, they will equip what you give them. While not following, they just wear their assigned outfits.\nSo you will need to look in the CK and figure out what each NPC is supposed to wear and reverse pickpocket it back to them. Alternately, you might experiment with killing them by console code and resurrecting them (not resurrect 1.) You might disable them and PlaceAtMe new copies of them. You could build a mod to place additional copies of these actors and then disable the originals.\nUnfortunately, all of these options except the reverse pickpocketing will break quests.\nI guess you could just start a new character.\n**Edited October 21, 2012 by David Brasher**\nblitzen Proficient You can resurrect them with the console. That will cause them to be reconstructed from their game definition (.esm or .esp file), including whatever their default inventory is. You don't even need to kill them first. I don't know what effect this would have on quests. I didn't think quest state was maintained with the NPC's in any way, but David knows a lot more than I do about these things, so I would listen to him first.",
+    "pageAge": "Sunday, October 21, 2012"
+  },
+  {
+    "id": 4,
+    "title": "Forum:Skyrim:Equiping NPCs with Armor | Elder Scrolls | Fandom",
+    "url": "https://elderscrolls.fandom.com/wiki/Forum:Skyrim:Equiping_NPCs_with_Armor",
+    "description": "Elder Scrolls Elder Scrolls **Forums > Skyrim > Skyrim:Equiping NPCs with Armor**\nCan NPCs be permanently equiped with armor?\nI know in Fallout it is possible to reverse pickpocket items onto an NPC. However in Fallout a follower will keep items equiped after being dismissed, and that does not seem to be the case in Skyrim. Without console commands, is there a way to force NPCs to wear armor?\nXxSick DemonxX ^(talk) 01:05, September 12, 2012 (UTC)\n- We have found that one can only force a follower to equip armor after being dismissed if one is able to take away the item they had to begin with, (usually just their shield). They will still equip rings, chains and sometimes circlets as well. They will also equip improved weapons, especially swords. The other items given them will still be in their inventory and they will reequip it if taken back as a follower, (select \"trade\", remove one item and then return it usually gets everything reequipped). We hope that helps.\nDarthOrc ^(talk) 01:22, September 12, 2012 (UTC)\nAll NPCs have their starting eqiupment which can not be taken by normal means. They will always default to this when they load. To my knowledge, there is no way to stop them from re-equiping this starting gear as it will be re-added everytime the NPC is reloaded. You can temporarily force NPCs to wear equipment during the length they follow you however. You can remove their armor yourself via Perfect touch. Or if you marry a follower you can give them better armor, which will make them move their starting armor into their store.\nOnce it's in their store you can simply buy it from them, and remove the armor you gave them. With this they will have nothing in their inventory, thus ANY clothing or armor you place in it will be the best equipment they carry. However as stated above, once they leave your service they will have their default equipment readded and the process must be repeated.\nZelron ^(talk) 01:26, September 12, 2012 (UTC) XxSick DemonxX ^(talk) 01:40, September 12, 2012 (UTC)\nI have found that it largely depends on the level of equipment. I gave Lydia enchanted Dwarven Armour, which is better than her stock load out. She always wears it. However as she is also the Steward of my Hearthfire house, I want her to wear ordinary clothes in the house. So I give her the armour which she puts on immediately, then the clothes. I then take the armour away and she has the dress on (this doesn't work with all clothing?)\nYou do need to leave her with a weapon of some kind or she will default to her stock armour. She will remain in the dress unless she goes outside to defend the house then she seems to default to her armour again. If you have given her armour and it is better than hers she should remain in it. That's what I have found anyway.\nVinster1976 ^(talk) 14:20, September 13, 2012 (UTC)",
+    "pageAge": "Wednesday, September 12, 2012"
+  },
+  {
+    "id": 5,
+    "title": "r/skyrim on Reddit: Is there a way that NPCs equip armor? I wanted to give the City Guards new uniforms and weapons, but now they run around naked with elven bows.",
+    "url": "https://www.reddit.com/r/skyrim/comments/ibn4tf/is_there_a_way_that_npcs_equip_armor_i_wanted_to/",
+    "description": "NPCs seem to equip weapons, but not armor or clothing in their inventory. Is there a way to make NPCs equip armor? I wanted to give the City Guards new uniforms and weapons, but now they run around naked with elven bows.\nOnly followers equip custom armour, and only when they are actively following you. At other times, they only equip their default armour. All NPCs will equip new weapons.\nYou probably used Pickpocket 100 to steal the guards' default armour. If you stole every piece of default armour, they will respawn a new set of default armour, probably when you next go through a loadscreen. If you left at least one piece, they will never respawn anything and will continue to run around naked. Lol.\nAnd now I have a new goal! Everyone in boots only!\nThere's this bathhouse mod intended for adult stuff but if you have SkyUI, script extender and 1 other mod you can use the outfit rooms to make templates, then make any NPC wear that template. You can for example make a suit of dragonplate with enchantments and give a copy of that to any heavy armour follower you have.\nOtherwise try giving the NPC some stuff, clicking on them in console, type \"INV\" to see the codes for their stuff, then type \"equipitem <refid> 1\". For the 2nd and any following NPCs it'll spawn those items and equip them.\nI just don't know if they get replaced every few days. If so, you'll need a mod to make them wear the uniform or go through the whole process with every reset.\nI can't remember the AFT dialogue steps but I use UFO and in the dialogue is an option to unlock their default gear. This is only for followers though.",
+    "pageAge": "Monday, August 17, 2020"
+  }
+]
+
+Searched for "Skyrim reverse pickpocket exploit enchanting Fortify Sneak carry weight"
+[tool: web_search]
+metadata.toolCallId:
+tc_eTIkjpgfJfXdcElkwfGfEu
+metadata.state:
+output-available
+input.query:
+Skyrim reverse pickpocket exploit enchanting Fortify Sneak carry weight
+input.depth:
+2
+output.status:
+success
+output.results:
+[
+  {
+    "id": 1,
+    "title": "Skyrim:Enchanting Effects - UESP Wiki - The Unofficial Elder Scrolls Pages",
+    "url": "https://en.uesp.net/wiki/Skyrim:Enchanting_Effects",
+    "description": "< Skyrim: Skills: Enchanting / Magical Effects Enchantment effects can only be put on items that are equipped to certain locations. An enchantment's base magnitude is the number shown when you hover over that enchantment (in the enchanting menu) without selecting it. This number specifies the magnitude of the enchantment when a Grand soul is used by a player with level 0 enchanting skill and no enchanting perks. | Apparel Effect | Apparel Effect | Apparel Effect | Body Area / Head | Body Area / Neck | Body Area / Chest | Body Area / Hands | Body Area / Finger | Body Area / Feet | Body Area / Shield | Base Magnitude | Base Cost | Disenchant |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Fortify Skill | SR-icon-spell-Magic Hat.png | Pickpocket | | Yes ☑ | | Yes ☑ | Yes ☑ | Yes ☑ | | +13% multiplier to success chance | 184 | All varieties of Bracers/Gauntlets and Rings of Deft Hands Includes the enchantments of \\[Minor/Major/Eminent/Extreme/Peerless] Deft Hands | | Apparel Effect | Apparel Effect | Apparel Effect | Body Area / Head | Body Area / Neck | Body Area / Chest | Body Area / Hands | Body Area / Finger | Body Area / Feet | Body Area / Shield | Base Magnitude | Base Cost | Disenchant |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Fortify Skill | SR-icon-spell-Magic Hat.png | Sneak | | Yes ☑ | | Yes ☑ | Yes ☑ | Yes ☑ | | +13% | 672 | All varieties of Boots, Necklaces, and Rings of Sneaking Includes the enchantments of \\[Minor/Major/Eminent/Extreme/Peerless] Sneaking | | Apparel Effect | Apparel Effect | Apparel Effect | Body Area / Head | Body Area / Neck | Body Area / Chest | Body Area / Hands | Body Area / Finger | Body Area / Feet | Body Area / Shield | Base Magnitude | Base Cost | Disenchant |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Fortify Other | SR-icon-spell-Magic Hat.png | Carry Weight | | Yes ☑ | | Yes ☑ | Yes ☑ | Yes ☑ | | +15 | 393 | Charmed Necklace All varieties of Boots of Brawn All varieties of Boots of Hauling All varieties of Boots of Lifting All varieties of Boots of the Mammoth All varieties of Boots of the Ox All varieties of Boots of Strength | Base magnitude is the number shown when you hover over an enchantment without selecting it, if you have no perks. It is equivalent to the magnitude with a Grand soul, 0 skill, and no perks. - If you wish to mass enchant apparel, the most profitable enchantments at the petty soul level are usually Waterbreathing and Muffle, though Fortify Sneak can edge them out at high levels. If you use at least lesser souls, Fortify Sneak will surpass it. However, no wearable item enchantments are as profitable as the above-mentioned weapon ones per soul used. Charges Per Use = 3 * (base enchantment cost * magnitude / maximum magnitude)^1.1 * (1 - sqrt(skill/200)) At skill level 200, Charges Per Use is 0 and Net Uses is infinity, and beyond that, Charges Per Use ceases to be a real number, which is why Fortify Enchanting Potions fortify enchantments directly, rather than adding to skill - it is fundamental to how enchanting works that the skill number used in the above arithmetic never be above 200, and as just explained, even equaling 200 is problematic. - The number of uses and charges per use is not fixed at the time of the enchanting.\nIf you use a Fortify Enchanting by 99% potion with 100 enchanting skill to enchant a weapon with a powerful enchant, and then use it later (while not under effect of said potion), it will run out of charges very fast, because number of charges per use is calculated at the moment of the usage.",
+    "pageAge": "Thursday, July 23, 2026"
+  },
+  {
+    "id": 2,
+    "title": "Skyrim:Fortify Pickpocket - UESP Wiki - The Unofficial Elder Scrolls Pages",
+    "url": "https://en.uesp.net/wiki/Skyrim:Fortify_Pickpocket",
+    "description": "Alchemy description: Pickpocketing is &lt;mag&gt;% easier for &lt;dur&gt; seconds.Enchanting description: Pickpocket success is &lt;mag&gt;% better. Fortify Pickpocket increases the chance of successfully pickpocketing an item.\n< Skyrim: Magic: Magical Effects | SR-icon-spell-Magic Hat.png | Fortify Pickpocket |\n| --- | --- |\n| School | Restoration |\n| Type | Defensive |\n| Alchemy | |\n| ID | 0003eb20 |\n| Base Cost | 0.5 |\n| Base Mag | 4 |\n| Base Dur | 60 |\n| Enchanting | |\n| ID | 0007a100 |\n| Base Cost | 11 |\n| Items | Neck, Arms, Finger, Feet |\n| Availability (Click on any item for details) | |\n| Apparel Built-In Potions | |\n*Alchemy description:* **Pickpocketing is <mag>% easier for <dur> seconds.** *Enchanting description:* **Pickpocket success is <mag>% better.** **Fortify Pickpocket** increases the chance of successfully pickpocketing an item.\nThe following alchemy ingredients can be used to create a potion of Fortify Pickpocket:\n- Blue Dartwing\n- Kresh Fiber^CC (**1.25**× Magnitude ,**1.27**× Value )\n- Nordic Barnacle\n- Orange Dartwing\n- Slaughterfish Egg\n- Spadefish^CC\nThe following items use this effect. You can learn how to enchant custom items with Fortify Pickpocket if you find one of the following items and disenchant it:\n- All varieties of Bracers/Gauntlets and Rings *of Minor Deft Hands*, *of Major Deft Hands*, *of Extreme Deft Hands*, *of Eminent Deft Hands*, and *of Peerless Deft Hands.*\nArtifacts and unique items that use the effect but cannot be disenchanted include:\n- Blackguard's Boots\n- Guild Master's Boots\n- Thieves Guild Boots\n- Fortify Pickpocket works differently on different items and their chance to be successfully pickpocketed. Chances of stealing gold goes up, while items with weight (such as a weapon or animal pelt) go way down. As an example, pickpocketing a Bandit Chief shows in his inventory 200 gold and an Orcish Mace. At 20 Pickpocketing skill (with one level of the Light Fingers perk), the chance of taking the gold is 80%, while the mace is 5%.\nDonning a piece of apparel with 25% Fortify Pickpocket and looking again at his inventory shows a raise in the chance to take the gold without getting caught (+5%, making it 85%) while the mace now has only a 1% chance of being successfully pickpocketed, a 4% decrease.\n- If Survival Mode is active, a Cold level of Warm (less than 50) will make pickpocketing 10% easier.\n- Equipping items or drinking potions with the Fortify Pickpocket effect may actually *lower* your chance for successfully pickpocketing items.\n- PC Only The Unofficial Skyrim Patch, version 2.0.0, fixes this bug.",
+    "pageAge": "Thursday, January 08, 2026"
+  },
+  {
+    "id": 3,
+    "title": "Console Commands (Skyrim)/Enchantments | Elder Scrolls | Fandom",
+    "url": "https://elderscrolls.fandom.com/wiki/Console_Commands_(Skyrim)/Enchantments",
+    "description": "The list in the table listing magic effect IDs and not the enchantment IDs. This is a complete list of every enchantment effect available within Skyrim, and its corresponding console identification code, to be used with the playerenchantobject command. Provided by aerionop.\nObviously this list needs to be properly organized, and not all of them are guaranteed to work, however the ones in the brackets that, for example, say EnchFortifySneakConstantSelf supposedly work 100% of the time, as they are used by the game's enchanting process itself.\nTo enchant an object via the console, a series of ID codes must be entered:\nplayerenchantobject <ObjectID> <Enchantment ID> <Enchantment ID>\nOnly one actual Enchantment ID needs to be used for the command to work. The enchantments will be applied based on the value of the player's enchanting skill. A skill of 85 would apply a sneaking skill of 85%, and so on. This also means that any fortify enchanting effects of potions or apparel will affect the strength of the enchantments. | Ench. ID | Enchantment | Variable | Tested (y/n) | Only Enchantment | Effect |\n| --- | --- | --- | --- | --- | --- |\n| 0007A0F4 | Fortify Carry Weight | AbFortifyCarryWeight | y | n | +(enchant level) Carry Weight | | Ench. ID | Enchantment | Variable | Tested (y/n) | Only Enchantment | Effect |\n| --- | --- | --- | --- | --- | --- |\n| 0007A103 | Fortify Sneak | EnchFortifySneakConstantSelf | y | n | (enchant level)% Better Sneaking | | Ench. ID | Enchantment | Variable | Tested (y/n) | O.E. (y/n) | Effect |\n| --- | --- | --- | --- | --- | --- |\n| 0010E8AF | Fortify Sneak | FortifySneakFFSelf | y | n | (Enchant Level)% Harder to detect |",
+    "pageAge": "Wednesday, July 29, 2026"
+  },
+  {
+    "id": 4,
+    "title": "Fortify Sneak | Elder Scrolls | Fandom",
+    "url": "https://elderscrolls.fandom.com/wiki/Fortify_Sneak",
+    "description": "The Blessing of Nocturnal provides 10% Fortify Sneak for 8 in-game hours (24 real-life minutes.) **Fortify Sneak** is both an Alchemical Effect (found on certain ingredients) and an enchantment effect in *The Elder Scrolls V: Skyrim*. Potions/Enchanted armor with this effect may be created at an Alchemy Labs/Enchanting Table or purchased from alchemist merchants/Blacksmiths. *Main article: Alchemy (Skyrim)* Potions with Fortify Sneak increase the target's Sneak skill by making the target harder to detect for a certain length of time. The strength of the effect is determined by the Alchemy skill of the alchemist that brewed the potion. Combining any 2 or more of the following ingredients at an Alchemy Lab produces a potion or poison with the Fortify Sneak effect. | Ingredient | Primary Effect | Secondary Effect | Tertiary Effect | Quaternary Effect |\n| --- | --- | --- | --- | --- |\n| Ashen Grass Pod ^DR | Resist Fire | Weakness to Shock | Fortify Lockpicking | Fortify Sneak |\n| Roobrush Creation Club | Weakness to Magic | Fortify Sneak | Lingering Damage Health | Cure Poison |\n| Kresh Fiber Creation Club | Weakness to Magic | Slow | Fortify Sneak | Fortify Pickpocket | ### Items\nDisenchantable:\n- Boots, Gauntlets, Necklaces, and Rings of (Minor/Major/Extreme/Eminent/Peerless) Sneaking\nNon-disenchantable:\n- Boots of the Old Gods\n- Cicero's Hat\n- Jester's Hat\n- Movarth's Boots\n- Nightweaver's Band\n- Shrouded Hood - If you have fortify sneak enchants under 'active effects' that accumulate to over an extra 100%, every percent over 100 will cause it to reverse making you less stealthy. e.g.: if you have a fortify sneak effects cumulated to 150%, your sneak effectiveness will be of 50% (confirmed on Xbox 360)\n- This may also occur with a few other select skills such as: lockpicking; pickpocket and speech (speech unconfirmed) (also unconfirmed if the issue is fixed with a patch)\n- As of Skyrim Official Patch 1.3 the enchantment version of Fortify Sneak has been fixed, decreasing the likelihood of being detected, rather than increasing it.\n- *The Elder Scrolls V: Skyrim*",
+    "pageAge": "Wednesday, July 29, 2026"
+  },
+  {
+    "id": 5,
+    "title": "Fortify Carry Weight | Elder Scrolls | Fandom",
+    "url": "https://elderscrolls.fandom.com/wiki/Fortify_Carry_Weight",
+    "description": "**Fortify Carry Weight** is an enchanting and alchemical magic effect in *The Elder Scrolls V: Skyrim* that increases the wearer's maximum carry weight. The following items bear this effect. These items can be disenchanted to learn the effect:\n- Charmed Necklace\n- All varieties of Boots of Brawn\n- All varieties of Boots of Hauling\n- All varieties of Boots of Lifting\n- All varieties of Boots of the Mammoth\n- All varieties of Boots of the Ox\n- All varieties of Boots of Strength\nUnique items that cannot be disenchanted:\n- Blackguard's Armor ^DR\n- Deathbrand Boots ^DR\n- Guild Master's Armor\n- Locket of Saint Jiub ^DG\n- Thieves Guild Armor\n- Volsung\nA learned Fortify Carry Weight enchantment can be applied to any unenchanted:\n- Amulets\n- Boots (armored/clothing)\n- Gloves/Gauntlets\n- Rings\nA definite location to learn the Fortify Carry Weight enchantment is in Sinderion's Field Laboratory in Blackreach, which contains leather boots of hauling which can be disenchanted.\nThe following alchemical ingredients bear the Fortify Carry Weight effect. | Ingredient | Primary Effect | Secondary Effect | Tertiary Effect | Quaternary Effect |\n| --- | --- | --- | --- | --- |\n| Poison Bloom ^DG | Damage Health | Slow | Fortify Carry Weight | Fear |\n| Trama Root ^DR | Weakness to Shock | Fortify Carry Weight | Damage Magicka | Slow |\n| Netch Jelly ^DR | Paralysis | Fortify Carry Weight | Restore Stamina | Fear |\n| Juvenile Mudcrab Creation Club | Regenerate Stamina | Fortify Carry Weight | Cure Disease | Fortify Two-Handed |\n| Lyretail Anthias Creation Club | Restore Magicka | Fortify Alteration | Fortify Conjuration | Fortify Carry Weight |\n| Worm's Head Cap Creation Club | Fortify Lockpicking | Night Eye | Fortify Carry Weight | Slow |\n| Coda Flower Creation Club | Damage Health | Lingering Damage Stamina | Ravage Magicka | Fortify Carry Weight |\n| Kagouti Hide Creation Club | Lingering Damage Stamina | Night Eye | Fortify Carry Weight | Resist Shock |\n| Marshmerrow Creation Club | Restore Health | Fortify Carry Weight | Weakness to Magic | Damage Stamina |\n| Steel-Blue Entoloma Creation Club | Restore Magicka | Fortify Destruction | Resist Frost | Fortify Carry Weight |\n| Giant's Toe | Damage Stamina | Fortify Health | Fortify Carry Weight | Damage Stamina Regen |\n| Scaly Pholiota | Weakness to Magic | Fortify Illusion | Regenerate Stamina | Fortify Carry Weight | - Braided Bread ^HF\nIn order to increase carry weight, there are perks that provide that effect:\n- Conditioning makes your worn heavy armor weightless. (Heavy Armor skill tree)\n- Enchanter can make new carry weight enchantments on armor 20/40/60/80/100% (20% per rank). Enchanter stacks with Insightful Enchanter, making carry weight 125% stronger. These effects are cumulative with Seeker of Sorcery, giving a total of 135% stronger enchantment to increase encumbrance.\nThe effect can be temporarily increased with a potion of fortify enchanting, specifically an enchanter's elixir which offers 25% stronger enchantments, and a 10 point boost to enchanting can be achieved by wearing four relics of Ahzidal's armor, making the enchantment even stronger.\n- Extra Pockets will increase your carry weight permanently with 100 points. (Pickpocket skill tree)\n- Unhindered makes your worn light armor weightless. (Light Armor skill tree)\nAlternatively, one can increase carry weight with The Steed Stone. This boosts the total carrying capacity with 100 extra points, for a maximum of 200 points when used in conjunction with the Extra Pockets perk. It does not cost any perks or gold, which makes it a good investment for increasing carry weight easily. In addition, the Steed Stone eliminates the weight of any equipped armor or weapons, making for a useful alternative to the Unhindered and Conditioning perks.",
+    "pageAge": "Wednesday, July 29, 2026"
+  }
+]
+
+Searched for "Skyrim NPC equipment slots what can NPCs wear helmet boots gloves ring amulet"
+[tool: web_search]
+metadata.toolCallId:
+tc_dPRnjEGB08nhzsGzzmTp1x
+metadata.state:
+output-available
+input.query:
+Skyrim NPC equipment slots what can NPCs wear helmet boots gloves ring amulet
+input.depth:
+2
+output.status:
+success
+output.results:
+[
+  {
+    "id": 1,
+    "title": "r/skyrimmods on Reddit: Mod For Equipment Slots",
+    "url": "https://www.reddit.com/r/skyrimmods/comments/7csy9z/mod_for_equipment_slots/",
+    "description": "So what I'm looking for is a mod that sets it so you can have a hood, circlet or mask, two rings, an amulet, chest piece, boots, gloves, etc.. basically so you can be equipped like a normal rpg. I have the one amulet and rings unlimited mod but that doesn't seem really compatible with some of the other kids I have. Prob gonna delete that. Plus one that adds there named rings that power specific spells. There's 60 something armor slots you can put stuff in, and it could care less what kind of armor that is. It's the armor itself that has the slot data with it. This means you could edit a single piece of armor to go in a different slot, and then you could wear it with something of the slot it previously occupied.\ncirclets and hoods take up the same slot but one could be moved to another (I dunno if there's a mod that separates headwear into different slots). Amulets have their own already. The problem is the way Skyrim handles equipment. You have to change meshes and armor settings in order to make items appear on a character in game, which can't really be changed on the fly.\nThere are already mods that allow you have hoods and circlets at the same time, and in Classic, there are a lot of ring mods that allow rings on left and right hand. Mods like Immersive Jewelry will let you swap jewelry like rings and bracelets from left to right (in Classic, in SSE they just have right and left versions). Immersive Armors and armor sets like Armor of Intrigue or Book of UUNP (almost all female armor, has CBBE and other variants) make use of more than the standard equipment slots. Here is a list of the different slots recognized by the game. However, a mod author is not limited to what they put where (i.e., they could put the main armor under the slot for ear if they chose.) You can use TES5edit to change the slot, but the equipment won't show up in the game though. It will be there and reflect in your AC, but it just won't show up - you need to change that in the CK to make it show up.\nEDIT: Mod authors can assign multiple slots to a piece of equipment. For example, most cloak mods use only slot 31, 41, or both. This allows wearing a circlet that is in slot 42. However, most helmets use 31/41 and 42, which prevents wearing a circlet with it. A lot of gauntlet/gloves will take up both slot 33 and 34, etc.\nWith multiple slot pieces of equipment, you CAN remove the extra slots in TES5edit and the piece of equipment will still show up on the player/NPC.\nArmor Slot\n* 30 - head\n31 - hair\n32 - body (full)\n33 - hands\n34 - forearms\n35 - amulet\n36 - ring\n37 - feet\n38 - calves\n39 - shield\n40 - tail\n41 - long hair\n42 - circlet\n43 - ears\n44 - face/mouth\n45 - neck (like a cape, scarf, or shawl, neck-tie etc)\n46 - chest primary or outergarment\n47 - back (like a backpack/wings etc)\n48 - misc/FX (use for anything that doesnt fit in the list)\n49 - pelvis primary or outergarment\n50 - decapitated head\n51 - decapitate\n52 - pelvis secondary or undergarment\n53 - leg primary or outergarment or right leg\n54 - leg secondary or undergarment or left leg\n55 - face alternate or jewelry\n56 - chest secondary or undergarment\n57 - shoulder\n58 - arm secondary or undergarment or left arm\n59 - arm primary or outergarment or right arm\n60 - misc/FX (use for anything that doesnt fit in the list)\n61 - FX01\nNot exactly what you're looking for I think, but helpful for what you want: SkyUI - show armor slots\nProblem is that's not compatible with Frostfall :(",
+    "pageAge": "Tuesday, November 14, 2017"
+  },
+  {
+    "id": 2,
+    "title": "Skyrim:Clothing - UESP Wiki - The Unofficial Elder Scrolls Pages",
+    "url": "https://en.uesp.net/wiki/Skyrim:Clothing",
+    "description": "This page describes the mundane (non-magical) **clothing items** in *Skyrim*. These cover your head, and cannot be worn together with any helmet. Includes all non-armor versions of boots. These go on your feet and cannot be worn with armored boots. | | Name (ID) | Weight | Value | Warmth | Notes |\n| --- | --- | --- | --- | --- | --- |\n| SR-icon-clothing-Boots1.png | Boots (0001BE1B) | 1 | 2 | 13 | Other footwear with same name of \"Boots\" include: One enchanted pair of boots found in the Arch-Mage's Quarters; these enchanted boots are documented on their own page. Armor boots worn by Dremora; these are documented with the other Dremora Equipment, and you cannot loot or equip them. | | | Name (ID) | Weight | Value | Warmth | Notes |\n| --- | --- | --- | --- | --- | --- |\n| SR-icon-clothing-Gloves.png | Gloves (000261C1) | 0.5 | 1 | 13 | Often worn by Hunters, including those slain by Spriggans in World Interactions, the dead Hunters in the bear lair near Halldir's Cairn, and the dead Hunters outside Pinepeak Cavern. Can be found on the dresser in the whelp area of Jorrvaskr Living Quarters. Can be purchased at Radiant Raiment. | All of the following amulets (except the Ancient Nord Amulet and East Empire Pendant) can be crafted at forges; the linked pages provide details on the materials necessary to craft the items.\nYou may wear only one amulet or necklace at a time. The necklace will be visible if you are wearing certain types of clothing or armor. | | Name (ID) | Weight | Value | Notes |\n| --- | --- | --- | --- | --- |\n| SR-icon-jewelry-Bone Hawk Amulet.png | Bone Hawk Amulet ^DG (xx 01AA0B) | 1 | 100 | Two can be found in Volkihar Keep: One in Harkon's quarters, up the stairs from the torture set along the left wall before the door to the coffin, locked in a display case. One in the coffin room along the far back wall, locked in a display case. Forging these requires materials dropped by Bone Hawks^DG as well as leather strips. |\n| SR-icon-jewelry-TheGauldurAmulet.png | Ancient Nord Amulet (000cc842) | 1 | 100 | Found in the Jarl's Longhouse (Falkreath), in a display case behind Jarl Siddgeir's bed. Can't be enchanted. PC Only The Unofficial Skyrim Patch, version 1.2.7, fixes this bug. | When worn, circlets (including all enchanted circlets) occupy a special \"circlet\" body part slot. Most helmets and other headgear occupy both the \"circlet\" and \"hair\" body part slots; meaning that, in general, circlets cannot be worn with any other headgear. Similarly, most hooded robes occupy both the \"circlet\" and \"hair\" body part slots in addition to the \"body\" part slot.\nHowever, there are a handful of items that occupy only the \"hair\" and not the \"circlet\" body part slot, allowing them to be worn simultaneously with any circlet:\n- Helmets:\n- Falmer Helmets\n- The Jagged Crown\n- Penitus Oculatus Helmets\n- The Ancient Shrouded Cowl and Worn Shrouded Cowl can be worn simultaneously with circlets by Khajiit and Argonians.^\\[*verification needed — see talk page*\\]",
+    "pageAge": "Friday, August 28, 2026"
+  },
+  {
+    "id": 3,
+    "title": "What armor slots does your follower wear? - The Elder Scrolls V: Skyrim",
+    "url": "https://gamefaqs.gamespot.com/boards/615803-the-elder-scrolls-v-skyrim/61123548",
+    "description": "For The Elder Scrolls V: Skyrim on the Xbox 360, a GameFAQs message board topic titled \"What armor slots does your follower wear?\". 2. The Elder Scrolls V: Skyrim\n3. What armor slots does your follower wear?\nxg3 15 years ago#1 So far she only equips: - Helm - Weapon - Necklace - Ring Is that correct? So far she only equips: - Helm - Weapon - Necklace - Ring Is that correct?\n\\_Emi\\_ 15 years ago#2 All.\nWusai 15 years ago#3 Lydia is wearing a full set of Dwarven Heavy Armor (Exquisite) and using an enchanted weapon I gave her. The key to a follower wearing what you give them is, is it better than their default? xboxlive gamertag: giovanni423\nLordTalyn 15 years ago#4 xg3 posted... So far she only equips: - Helm - Weapon - Necklace - Ring Is that correct? Add... Armor Gloves Boots Shield As long as they pass the armor rating/value they will equip them. All my Housecarls are currently wearing Full Ebony with shield minus the helm, I got a circlet on them, with 1 handed boost ring and a necklace for extra health.\nAnd I'm going to be giving them Ebony swords with soul trap and a few empty soul gems, to see if they can soul trap for me. Playing: Defiance, Borderlands2, Skyrim, ME 1-3, DAO-2, Minecraft360, Halo Reach , Fallout3/NV. xg3 (Topic Creator)15 years ago#5 That's strange.\nI have Uthgerd and she doesn't seem to equip any armor in her inventory (although appearance wise she's wearing it).\nxg3 (Topic Creator)15 years ago#6 Yea, she's only equipping the helm for some reason. Any ideas? Yea, she's only equipping the helm for some reason. Any ideas? That's pretty much what I give them so they can carry more stuff.\nBlack\\_Crusher 15 years ago#8 Lydia has: Legendary Orc Bow Epic Orc Mace Steel Plate Helm Steel Plate Armor Steel Plate Gauntlets Steel Plate Boots Ring with +30 Stamina (hey, maybe it helps NPCs who knows?) And a necklace I made with a WHOPPING 4% resist shock Equin 2: The Warren Peace- Out now! Black\\_Crusher 15 years ago#9 Question: Do NPCs drain magic charges from enchanted weapons or does it work anything like Diablo 2's hirelings where their armor and weapons don't degrade from use. menalaos1971 15 years ago#10 xg3 posted... They will equip any armor in the class that they wear that is better than their base. So, if you give Lydia really good Leather she won't wear it because she doesn't do Light Armor. Give her Dwarf armor and she slap that on in a flash.",
+    "pageAge": "Wednesday, November 23, 2011"
+  },
+  {
+    "id": 4,
+    "title": "r/skyrim on Reddit: Full list of armour slots?",
+    "url": "https://www.reddit.com/r/skyrim/comments/3yvfjx/full_list_of_armour_slots/",
+    "description": "I don't know if it's because of a mod, but I currently have 4 different things on my head, a hood, a circlet, a tribal mask and earrings. Basic set up is usually one each of head, foot, arms/hands, and body.\nSome masks allow for a circlet but IDK the list off hand.\nAlso earrings must come from a mid because I play vanilla and don't have them\ni think penitus oculatus helmets and falmer helmets only occupy the \"hair\" slot.\nSkyrim's equipment system works with item slots - I'm not sure exactly which numbers the game uses by default but there are four armor/clothing slots - one for feet, hands, helmet and armor. The helmet slot is also used for circlets and hoods. Then there are slots for rings and necklaces. That's all the stuff that comes to mind for vanilla skyrim.\nThen there are mods, which are a slightly different story. Most mods that add armor will assign the armor pieces to the vanilla slots so you can only have one helmet equipped at a time but if there are other pieces (example: headbands, earrings, left-hand rings, masks, broaches, belts, backpacks, etc) that don't exactly fit with a vanilla slot, most modders will assign them to one of the empty slots.\nThe trouble with that is that one mod might have earrings in slot 44, but another mod might have a belt in slot 44 and so you can either have the earrings or the belt equipped at any given time.\nBottom line, if you have mods you will need to experiment to find out everything you can wear. If not, I'm fairly sure vanilla only has six equipment slots - helm, hands, feet, armor, ring and necklace.",
+    "pageAge": "Thursday, December 31, 2015"
+  },
+  {
+    "id": 5,
+    "title": "All Armor: Helmets, Chest Armor, Gauntlets and Boots - Skyrim Wiki",
+    "url": "https://wiki.eso-ui.com/index.php/Category:Skyrim_-_Armor",
+    "description": "Skyrim Armor in Skyrim protects the wearer from physical damage. It comes in two kinds, light and heavy, and each kind has its own skill. Light Armor belongs to the Stealth skills, and Heavy Armor belongs to the Combat skills. Shields add to the armor rating as well, but blocking with them falls under the Block skill.\nA full set has four slots: helmet, chest armor, gauntlets and boots. Each piece is worn on its own, so a character can mix materials freely. Armor can also be enchanted for extra protection, higher Health, Magicka or Stamina, or stronger skills. Every piece has a base armor rating. Two more perks reward wearing only one type. Well Fitted and Custom Fit add a bonus when the head, chest, hands and feet are all heavy or all light. Matching Set adds a further bonus when all four pieces share the same material. Some armor exists only once. Many of these pieces are quest rewards or sit in fixed places. A few belong to sets that reward wearing every piece.\nAhzidal's relics from the Dragonborn DLC are a good example. Ahzidal's Armor of Retribution, Ahzidal's Helm of Vision and the rest are found in Kolbjorn Barrow during the quest Unearthed. Wearing four of them grants Ahzidal's Genius, which raises Enchanting by ten points.\nThe Dragon Priest masks are the most famous unique helmets. Each mask carries its own enchantment, and most are taken from the dragon priest who wore it. Improving a mask needs the Arcane Blacksmith perk. Two necklaces also count as armor. The Amulet of Articulation and the Locket of Saint Jiub each carry an armor rating. ## Pages in category \"Skyrim - Armor\" - Skyrim:Ahzidal's Boots of Waterwalking - Skyrim:Ahzidal's Helm of Vision\n- Skyrim:Ahzidal's Ring of Arcana\n- Skyrim:Ahzidal's Ring of Necromancy - Skyrim:Amber Helmet - Skyrim:Amren's Family Sword\n- Skyrim:Amulet of Akatosh\n- Skyrim:Amulet of Arkay\n- Skyrim:Amulet of Articulation\n- Skyrim:Amulet of Bats\n- Skyrim:Amulet of Dibella\n- Skyrim:Amulet of Julianos\n- Skyrim:Amulet of Kynareth\n- Skyrim:Amulet of Mara\n- Skyrim:Amulet of Stendarr\n- Skyrim:Amulet of Talos\n- Skyrim:Amulet of the Gargoyle\n- Skyrim:Amulet of Zenithar - Skyrim:Ancient Falmer Boots - Skyrim:Ancient Helmet of the Unburned\n- Skyrim:Ancient Nord Amulet - Skyrim:Ancient Shrouded Armor\n- Skyrim:Ancient Shrouded Boots\n- Skyrim:Ancient Shrouded Cowl\n- Skyrim:Ancient Shrouded Gloves\n- Skyrim:Andurs' Amulet of Arkay - Skyrim:Blackguard's Armor\n- Skyrim:Blackguard's Boots\n- Skyrim:Blackguard's Gloves - Skyrim:Blades Boots - Skyrim:Blades Helmet - Skyrim:Boiled Netch Leather Helmet\n- Skyrim:Bolar's Oathblade\n- Skyrim:Bone Hawk Amulet\n- Skyrim:Bone Hawk Ring",
+    "pageAge": "Monday, November 02, 2026"
+  }
+]
+
+metadata.state:
+done
+
+Found the core split: weapons yes, armor mostly no for regular NPCs. Now digging into jewelry/accessories and whether enchantments actually work on them.
+metadata.state:
+done
+
+Searched for "Skyrim UESP pickpocket reverse pickpocket NPC equip jewelry ring amulet circlet"
+[tool: web_search]
+metadata.toolCallId:
+tc_wHWzifcPj2BJ6bgZXE3w27
+metadata.state:
+output-available
+input.query:
+Skyrim UESP pickpocket reverse pickpocket NPC equip jewelry ring amulet circlet
+input.depth:
+2
+output.status:
+success
+output.results:
+[
+  {
+    "id": 1,
+    "title": "Skyrim:Pickpocket - UESP Wiki - The Unofficial Elder Scrolls Pages",
+    "url": "https://en.uesp.net/wiki/Skyrim:Pickpocket",
+    "description": "< Skyrim: Skills: Stealth\nSkill: Pickpocket The **Pickpocket** skill allows you to steal items from a person. As perks are gained in this skill, you gain abilities that allow you to make pickpocketing attempts more likely to succeed, silently kill people with poisons, increase your maximum carrying capacity, and the ability to steal equipped items. The Pickpocket skill tree has a total of 8 perks, requiring a total of 12 perk points to fill. | Perk | Rank | Description | ID | Skill Req. | Perk Req. |\n| --- | --- | --- | --- | --- | --- |\n| Misdirection | | Can pickpocket equipped weapons. | 00058201 | 70 Pickpocket | Cutpurse |\n| Perfect Touch | | Can pickpocket equipped items. | 00058205 | 100 Pickpocket | Misdirection | After investing in the *Poisoned* perk you can reverse-pickpocket poisons onto targets to damage them. Giving multiple poisons to a target will make them \"take\" the poisons until they are either all gone or the target dies. Remaining poisons will be left on the corpse and are retrievable.\nIf you fail, the target will detect you and you may receive a bounty, if you are detected by someone that reports crimes. Even if successful, there is also a chance that the target will hire thugs to kill you. - Pickpocket skill gains are based on the *value* of stolen items, while the difficulty is based on *weight*.\n- Training Pickpocket must be planned carefully, as it levels *extremely* quickly, potentially advancing your character level too far at low levels.\n- Easy ways of training your Pickpocket skill include:\n- Stealing jewelry and precious gems; high success rate (low weight), big skill gains (high value).\n- Reverse pickpocketing: Reverse-pickpocket gold onto someone and steal it back. The bound NPCs found during the quest With Friends Like These... will not report you for any crime for the duration of the quest and are thus excellent targets. This is a good method if your Pickpocket level is over 90. 1500 gold is a good amount to do this with if you have the Cutpurse perk. Store the rest of your gold somewhere before doing this. - During the quest Blood on the Ice, once the player sells the strange amulet to Calixto Corrium, the amulet can be subsequently pickpocketed and resold to Calixto indefinitely, both skyrocketing the Pickpocket skill and amounting in large sums of money for the player (500 gold for each time the amulet is sold).\n- PC Only The Unofficial Skyrim Patch fixes this bug. - There is a maximum percentage chance to steal displayed in game of 90%. There is no way to raise this number, either through Fortify Pickpocket potions or enchanted apparel; the chance to successfully take something is always 90% and the chance to fail is always 10%.\n- The *Misdirection* and *Perfect Touch* perks will only work if you are attempting to pickpocket while not detected by your target. It is sometimes possible to steal equipped items while still being \"detected\" by a different NPC.\n- After unsuccessfully attempting to pickpocket an NPC, the NPC cannot be pickpocketed again for 2 days. The NPC will not reset if the player waits two days in the same room. This can also be reset if your unsuccessful attempt causes you to be approached by a guard and you are able to make them go away quietly (Bribe, announcing your \"status\", or paying them as \"part of the Guild\".) - Reverse pickpocketing a poison using the *Poisoned* perk does not count as a crime, even if the magical effect of the poison (e.g. \"damage health\") would otherwise be considered a criminal act if applied any other way. This makes it entirely possible to kill or weaken innocent enemies, right in front of everyone, without incurring a bounty.\n- Perfect Touch does not work on NPCs who wear unobtainable clothing or who are marked as essential.\n- Using a Paralysis effect (spell or reverse pickpocketed paralysis poison) on your target and then pickpocketing them as soon as the effect starts to wear off allows you to take any item without being caught, no matter the chance of success.",
+    "pageAge": "Tuesday, June 23, 2026"
+  },
+  {
+    "id": 2,
+    "title": "Does reverse pick pocketing gear work on npcs? - The Elder Scrolls V: Skyrim",
+    "url": "https://gamefaqs.gamespot.com/boards/615803-the-elder-scrolls-v-skyrim/62050547",
+    "description": "For The Elder Scrolls V: Skyrim on the Xbox 360, a GameFAQs message board topic titled \"Does reverse pick pocketing gear work on npcs?\". 3. Does reverse pick pocketing gear work on npcs?\npapoose187 14 years ago#1 Like it did in fallout? They will take the higher damage armor and put there other armor/clothes in there inventory. So you can take that as well and not worry about them switching back to there original gear. davelicious 14 years ago#2 Sorry, I don't have a concrete answer for you... but I do believe that they'll wear whatever you put on them if it has a higher armor rating than their default. Bethesda would have gained a lot of brownie points if they had created a system where you could access a dialog option for all NPC's to gift them something...\nand then request that they use it (and depending on if they like you, or if what you gave them is better than what they already had, they would go ahead and equip it.) PSN: Davelicious GT: DavePeesThePool NEW SETUP: http://i231.photobucket.com/albums/ee174/Davelicious406/DSC02294.jpg\nJGA1980 14 years ago#3 Most NPC's will equip and wield weapons you reverse pickpocket onto them, but not clothing or enchanted jewellery. In my experience, the only NPCs you can equip, either by request or reverse pickpocket, are ones that follow you. That doesn't just mean hirelings and companions, but one off quest followers like Maurice Jondrelle, who will wear any armour, jewellery and weapons you pickpocket onto him, but bizarrely still only use his fists in a fight.\nI equipped old Maurice with legendary, Orcish armour that boosted his health, heavy armour skill, magic resistance and unarmed skill... needless to say for a hippy he was a beast. If you want to increase the survivability of NPCs, you're best bet would be to reverse pickpocket weapons that absorb health, but without armour it still wont help much.\nI spent ages equipping everyone in Whiterun health absorbing weapons and health boosting enchanted rings and necklaces, then to test out their hardiness I cast a group Fury spell in the Bannered Mare, unfortunately Sam Guevenne was also present and he immediately summoned a Dremora Lord who slaughtered everyone else with ease.... it was brutal and left me in a profound state of shock... in less than 30 seconds there was a pile of 10 dead NPCs who I all knew and liked...",
+    "pageAge": "Friday, February 24, 2012"
+  },
+  {
+    "id": 3,
+    "title": "Skyrim:The Fishing Job - UESP Wiki - The Unofficial Elder Scrolls Pages",
+    "url": "https://en.uesp.net/wiki/Skyrim:The_Fishing_Job",
+    "description": "- **Quest Giver:**: Delvin Mallory in the Ragged Flagon 1. Talk to Delvin Mallory in The Ragged Flagon about \"fishing jobs\".\n2. Pick the target's pocket to obtain the required items.\n3. Return to Delvin.\nAfter joining the Thieves Guild, Delvin Mallory will tell you that he handles all the fishing, numbers and bedlam jobs, with \"fishing\" being a euphemism for picking someone's pockets. Ask him for a \"fishing\" job and he will give you a target and tell you to steal a particular item from them.\nThe item that needs to be stolen is a randomly-selected gem or unenchanted piece of jewelry (circlet, necklace, or ring); see Leveled Lists for details. When the quest is started, the item is placed in the inventory of a randomly-selected NPC. Nearly anyone in any of the five main cities can be a target. Notable exceptions include guards, Thieves Guild members, and children. If Dragonborn is installed, NPCs in Raven Rock can also be targets.\nYou must not be caught and sent to jail while the quest is active, for any reason, otherwise you will fail the quest; you also cannot kill the target. Once you have retrieved the item, return to Delvin for a leveled gold reward. | Levels | Reward |\n| --- | --- |\n| 1-5 | 50 |\n| 6-10 | 100 | - If the target is a possible follower, then it is possible to complete this quest without committing a crime; simply recruit the follower and remove the item from their inventory.\n- Version 1.3.2 of the Unofficial Skyrim Patch limits the target cities to those found in the base game. - If you get arrested in a hold which is different from the target's hold, the quest still fails. Getting arrested on Solstheim can fail this quest when the target is located on Skyrim.\n- The cleanup script will take any similar item rather than the quest item. This cleanup script is run whether you are successful or canceling the job and will remove items from your inventory. Any items that are taken are permanently destroyed so it is recommended that you save and drop all items of the same type (if he wants a gold diamond necklace drop all gold diamond necklaces including custom enchanted ones). You can also work around this bug by giving all items of the same type to a follower.\n- After a quest has been completed by returning the pickpocketed item to the quest giver and receiving payment, the item may remain in your inventory, shown as stolen. - There is a chance that this quest may involve stealing items from a number of people where the chance of the steal will always be 0%, no matter what Pickpocket perks or skill you have. - On PC Open the console, and click the victim to select them. Type \"showinventory\" (to find the ID of the quest target). Type \"drop <ID number of the quest object> 1\". Steal the quest target after it falls to the ground.\n- If you have the *poisoned* perk, you can reverse pickpocket a paralysis poison into the target.\nAs the potion is coming close to wearing off, there will be a brief moment where you can pickpocket anything with 100% success, and won't get a bounty even if you're seen doing it (because the game *thinks* you're just corpse-looting, which always succeeds and is perfectly legal). However, you have to time your pickpocketing correctly for this to work, so you may want to save before attempting.\n- With Dragonborn installed: If you are asked to steal something from one of the crew of the Northern Maiden (the boat that runs between Windhelm and Solstheim), there is a possibility that the item will only be placed in that person's inventory at one end of the journey, and not the other. For example, thanks to there being significantly fewer people around at the Raven Rock end of the journey, it's much easier to pickpocket them there, but no use if the item's only in their pocket when you meet them at the much more highly populated Windhelm dock. - Dryston can be a quest target before he actually appears in the game. If so, the quest marker will point to an empty area of Weylin's room. ^**?**\n- Either request a new job or advance The Forsworn Conspiracy until Dryston appears.",
+    "pageAge": "Tuesday, July 22, 2025"
+  },
+  {
+    "id": 4,
+    "title": "Skyrim talk:Pickpocket - UESP Wiki - The Unofficial Elder Scrolls Pages",
+    "url": "https://en.uesp.net/wiki/Skyrim_talk:Pickpocket",
+    "description": "With the Perfect touch perk it is possible to pickpocket a guards arrows while they practice target shooting. If you give the guard 1 arrow (works with any: glass, Ebony, Daedric, etc) they will begin shooting that type of arrow at the target. In the Ragged Flagon Cistern you can reverse pickpocket one arrow onto certain members who practice Archery and use this in a similar fashion. It doesn't decrease the odds, it's simply a note stating that your chance of successfully stealing an object decreases if it's heavier and worth more. The perk doesn't do that. The perk is a % increase of your chance to successfully pickpocket(or plant) an item from/into an NPC's inventory. The formula is roughly calculable from the table shown in the Skill Usage section. One issue with changing the term to 'plant' is that reverse-pickpocketing has uses beyond planting. Notably, if you reverse-pickpocket a poison onto someone, that poisons them. Planting a poison on their person wouldn't have that effect. With Perfect Touch, is it possible to pickpocket an NPC's clothes and give them something different to wear? As I understand it, NPCs will typically equip the highest quality/value items in their inventory. No. This is true for weapons: NPCs will always (in theory) use the best weapon in their inventory, but the same is not true for clothes/armor. NPCs have what they wear coded into them, so if you remove whatever armor they \"like\" they'll simply wear nothing rather than equip the armor you give them. -Phil *— Unsigned comment by 184.166.85.25 (talk) at 05:59 on 7 October 2012*\nThe exception is followers, who will wear the best armor they can (again in theory) while following you, so you can change their armor. However for them you don't need to use pickpocket to give them new duds. You could try using a paralyze spell/potion,then reverse pickpocket them before they stand up(100% pickpocket chance)Give them better armor than what they are wearing,exit the area and re-enter(loading screen)to get them to wear the armor you gave them.Then paralyze them again to pickpocket their original armor/clothing.--Devilush (talk) 04:33, 23 August 2013 (GMT) now to get it back make sure you cant be seen (\"hidden\") and reverse pickpocket the paralyze poison as the poison wares off and he starts getting up make sure you cant be seen (\"hidden\") you can still take back the 5000 gold even is the pickpocket chance is 0% I recently noticed that it seems easier to reverse-pickpocket items with the stolen flag. For instance, I have two magic rings, both valued at over 2000 gp. One has 0% chance to place, and the other (more valuable) ring with the stolen flag has a 90% chance to place. My character has 96 in pickpocket, 4 ranks in light fingers, and is wearing magic items that boost the skill by 55%. From the Skill Usage section:\n\"If you have the Poisoned perk activated, you can reverse-pickpocket a paralysis potion into the target's inventory, which the target will subsequently drink. The character will become stiff and fall to the ground for the duration of the effect, during which time you will be unable to interact with them (save for attacking of course). As the effect wears off and the character starts to get up, immediately pickpocket them again.\nThough the % probability displayed will be the same, the game will treat it as a corpse looting instead of a pickpocket, which means the actual success rate will be 100% for all items and all gold amounts and you won't run any risk of incurring a bounty. NOTE: Because the game technically treats this exploit as a corpse-loot, you do not gain skill XP from using this exploit.\nIf you fail, the target will detect you and you will receive a bounty. Remaining poisons will be left on the corpse and are retrievable.\" *\"Fortify Pickpocket bonuses from apparel and potions only work to increase the chance of stealing gold successfully, while lowering the chance of taking anything with weight.\"*",
+    "pageAge": "Sunday, March 26, 2023"
+  },
+  {
+    "id": 5,
+    "title": "In Skyrim, what is the point of placing items into other people's inventories (reverse pick-pocketing)? - Arqade",
+    "url": "https://gaming.stackexchange.com/questions/267530/in-skyrim-what-is-the-point-of-placing-items-into-other-peoples-inventories-r",
+    "description": "If you reverse pickpocket a stolen item onto someone and kill them it will no longer be considered stolen. Reverse pickpocketing a poison using the Poisoned perk does not count as a crime, even if the magical effect of the poison (e.g. \"damage health\") would otherwise be considered a criminal act if applied any other way. Also, reverse pickpocketing a paralysing poison into your target's inventory and then pickpocketing them as soon as the effect starts to wear off allows you to take any item without being caught, no matter the chance of success. If you reverse-pickpocket equippable items, the NPC may equip them. This is useful if you have an unarmed follower who refuses to trade with you, like Maurice Jondrelle, who appears in the Blessings of Nature quest. If you reverse-pickpocket a sword and some armor to him, he has a better chance of surviving the quest.\nFor that particular NPC, the Elder Scrolls Wiki says that you have to reverse-pickpocket him before you talk to him for the first time, or it won’t work. Sometimes it is an optional way to complete some missions, like the Quest where you have to put the ring in the guys pocket\nIf you reverse pickpocket gold onto a merchant immediately after investing in them, you can increase the investment permanently.",
+    "pageAge": "Wednesday, June 01, 2016"
+  }
+]
+
+Searched for ""Skyrim" NPC enchanted clothing pickpocket back benefit fortify health"
+[tool: web_search]
+metadata.toolCallId:
+tc_zHrNV0l0b2FC6PllAkhZBe
+metadata.state:
+output-available
+input.query:
+"Skyrim" NPC enchanted clothing pickpocket back benefit fortify health
+input.depth:
+2
+output.status:
+success
+output.results:
+[
+  {
+    "id": 1,
+    "title": "Fortify Pickpocket | Elder Scrolls | Fandom",
+    "url": "https://elderscrolls.fandom.com/wiki/Fortify_Pickpocket",
+    "description": "in: Skyrim: Enchanting Effects, Skyrim: Alchemy Effects **Fortify Pickpocket** is an effect provided by enchanted apparel or consumed potions. The percentage bonus is neither a simple addition nor multiplier of pickpocket chance, but rather a bonus to skill check used in the interaction.\nRandom (disenchantable) items carrying the effect have the suffix \"of Deft Hands\" and are either footgear, gloves, necklaces, or rings. Magnitude ranges from \"Minor\" (15% bonus) to \"Peerless\" (40%).\nPlayer-made items can be of the same four classes, and the magnitude of enchantment benefits from the Insightful Enchanter perk.\n- Thieves Guild Boots – 15% (25% with upgraded version)\n- Guild Master's Boots – 35%\n- Blackguard's Boots ^DR – 40%\nRandom potions that have this effect are named with the suffix \"of Pickpocketing,\" and magnitude ranges from simple Potion (20% bonus) to Elixir (50%).\nTwo of the following ingredients are needed to craft a potion with the effect: | Ingredient | Primary Effect | Secondary Effect | Tertiary Effect | Quaternary Effect |\n| --- | --- | --- | --- | --- |\n| Spadefish Creation Club | Restore Health | Fortify Lockpicking | Fortify Pickpocket | Cure Disease |\n| Kresh Fiber Creation Club | Weakness to Magic | Slow | Fortify Sneak | Fortify Pickpocket |\n| Orange Dartwing | Restore Stamina | Ravage Magicka | Fortify Pickpocket | Lingering Damage Health |\n| Slaughterfish Egg | Resist Poison | Fortify Pickpocket | Lingering Damage Health | Fortify Stamina |\n| Blue Dartwing | Resist Shock | Fortify Pickpocket | Restore Health | Fear |\n| Nordic Barnacle | Damage Magicka | Waterbreathing | Regenerate Health | Fortify Pickpocket |\nEating any of these ingredients without the Experimenter perk will not reveal the effect, as none of the four have Fortify Pickpocket as its first effect. - PC 360 PS3 Fortify Pickpocket enchants and potions have the reverse effect and lower your chances of a successful pickpocket.\n- A disease such as ataxia that is supposed to decrease pickpocket by 25%, will actually increase pickpocket chance.\n- *The Elder Scrolls V: Skyrim*",
+    "pageAge": "Wednesday, July 29, 2026"
+  },
+  {
+    "id": 2,
+    "title": "r/skyrim on Reddit: Has anyone ever tried \"upgrading\" town NPCs with pickpocketing?",
+    "url": "https://www.reddit.com/r/skyrim/comments/4a341d/has_anyone_ever_tried_upgrading_town_npcs_with/",
+    "description": "Honestly, in all my playthroughs of Skyrim this has got to be one of the most fun things I've done with the game.\nAfter I got my pickpocketing to 100, I realized I could \"upgrade\" the gear of any NPC by pickpocketing their clothes/armor, enchanting it, and reverse-pickpocketing them back into their inventory. The same can be done with weapons, except you can give them any weapon, not just the ones they start out with.\nSo, naturally the first thing I did was give every town NPC in existence a tempered Dragonbone Warhammer. I turned every NPC in Whiterun into an MMA Champion. I removed every weapon from the NPCs and replaced them with a depleted destruction staff. This causes the NPC to attack with their fists and greatly reduces the chance of them running for a weapon, since they technically already have one.\nThe problem with this is that the NPCs are in greater risk of getting killed, since the vampires no longer die instantly. So I enchanted the clothing of every unarmored NPC to give them more health, stamina, and resistance to elements/magic. For armored NPCs I would enchant them with the same thing as well as the armor skill of whatever armor type they had, and tempered them so they hit the armor cap.\nNPCs like Jon Battleborn and Ulfberth War-Bear are the best because they have gauntlets you can enchant with Fortify Unarmed.\nThen I went to my greenhouse and mass produced around 8 billion potions that simultaneously restore health, fortify health, and give resistance to shock damage. I would place around 300 of these things into the unarmored NPCs so if their health ran out they would automatically restore to maximum plus twice the amount of health they originally had, along with some nice resistance to the vampires' lightning spells.\nFinally, I gave every NPC around 400 Scrolls of Flame Cloak. I'll admit I cheated for this and used console commands to get that many, but why the hell not. They increase the NPCs' unarmed damage and the fire does increased damage to vampires as well. I specifically recruited Kharjo and Derkeethus because their beast race passives give a bonus to unarmed, and they are the only melee-based beast followers in the game. Never tried in in skyrim, but in Oblivion I would enchant a piece of armor or clothing with some sort of elemental damage (usually shock) on self and place it into an NPC's inventory. They would equip it and hilariously start shouting in pain while continuing with their normal routine until they died. That's incredible. I'm guessing a lot of quick-saving went into this, or did you have a huge pickpocketing-increase enchantment?\nI did wear stuff with fortify pickpocket, yeah. Even though it maxes out at 90% I think wearing additional enchantments helps with pickpocketing heavier things or more things at once. For example I would give NPCs the potions in groups of 50. If I didn't wear the armor I seemed to get caught more often. I've been meaning to max out my Pickpocketing, if only to return Aegisbane to one of the Shatter-Shields.",
+    "pageAge": "Saturday, March 12, 2016"
+  },
+  {
+    "id": 3,
+    "title": "Skyrim:Enchanting Effects - UESP Wiki - The Unofficial Elder Scrolls Pages",
+    "url": "https://en.uesp.net/wiki/Skyrim:Enchanting_Effects",
+    "description": "< Skyrim: Skills: Enchanting / Magical Effects\nThis page documents the **Magical Effects** that can be used for **Enchanting** items. Enchantment effects can only be put on items that are equipped to certain locations.\nApparel enchantments improve the player's attributes, or provide the player with useful new abilities or resistances. An enchantment's base magnitude is the number shown when you hover over that enchantment (in the enchanting menu) without selecting it. This number specifies the magnitude of the enchantment when a Grand soul is used by a player with level 0 enchanting skill and no enchanting perks. | Apparel Effect | Apparel Effect | Apparel Effect | Body Area / Head | Body Area / Neck | Body Area / Chest | Body Area / Hands | Body Area / Finger | Body Area / Feet | Body Area / Shield | Base Magnitude | Base Cost | Disenchant |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Fortify Skill | SR-icon-spell-Magic Hat.png | Destruction | Yes ☑ | Yes ☑ | Yes ☑ | | Yes ☑ | | | -8% casting cost | 256 | All varieties of Armor, Bracers, Circlets, Helmets, Necklaces, and Rings of Destruction Includes the enchantments of \\[Minor/Major/Eminent/Extreme/Peerless] Destruction Hooded Thalmor Robes Thalmor Robes | | Apparel Effect | Apparel Effect | Apparel Effect | Body Area / Head | Body Area / Neck | Body Area / Chest | Body Area / Hands | Body Area / Finger | Body Area / Feet | Body Area / Shield | Base Magnitude | Base Cost | Disenchant |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Fortify Skill | SR-icon-spell-Magic Hat.png | One-Handed | | Yes ☑ | | Yes ☑ | Yes ☑ | Yes ☑ | | +13% damage | 369 | All varieties of Bracers/Gauntlets, Necklaces, and Rings of Wielding Includes the enchantments of \\[Minor/Major/Eminent/Extreme/Peerless] Wielding |\n| Fortify Skill | SR-icon-spell-Magic Hat.png | Pickpocket | | Yes ☑ | | Yes ☑ | Yes ☑ | Yes ☑ | | +13% multiplier to success chance | 184 | All varieties of Bracers/Gauntlets and Rings of Deft Hands Includes the enchantments of \\[Minor/Major/Eminent/Extreme/Peerless] Deft Hands | | Apparel Effect | Apparel Effect | Apparel Effect | Body Area / Head | Body Area / Neck | Body Area / Chest | Body Area / Hands | Body Area / Finger | Body Area / Feet | Body Area / Shield | Base Magnitude | Base Cost | Disenchant |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Fortify Attribute | SR-icon-spell-Magic Hat.png | Health | | Yes ☑ | Yes ☑ | | Yes ☑ | | Yes ☑ | +20 | 202 | All varieties of Armor of Health Includes the enchantments of \\[Minor/Major/Eminent/Extreme/Peerless] Health Enchanted Ring | Base magnitude is the number shown when you hover over an enchantment without selecting it, if you have no perks. It is equivalent to the magnitude with a Grand soul, 0 skill, and no perks. Base uses is defined the same way but cannot be seen directly without the use of the console. | Weapon Effect | Weapon Effect | Weapon Effect | School | Base Magnitude | Base Cost | Disenchant |\n| --- | --- | --- | --- | --- | --- | --- |\n| Absorb | SR-icon-spell-Absorb.png | Health | Destruction | 8 | 31 | All weapons of Absorption All weapons of Consuming All weapons of Devouring All weapons of Leeching All weapons of the Vampire Blade of Woe Drainblood Battleaxe Gauldur Blackblade | - Elemental effects are affected by the appropriate Destruction perks. If you have an elemental effect and the corresponding Destruction perk(s), and a second effect, the perk(s) affect both effects.",
+    "pageAge": "Thursday, July 23, 2026"
+  },
+  {
+    "id": 4,
+    "title": "Skyrim:Followers - UESP Wiki - The Unofficial Elder Scrolls Pages",
+    "url": "https://en.uesp.net/wiki/Skyrim:Followers",
+    "description": "< Skyrim: NPCs You can trade items with some of your followers to equip them with better items or store excess loot. Sometimes, they will refuse to equip the items you give them. Pickpocketing the items you wish them to replace with the improved items can help fix this. It can also allow you to do this with NPCs who will not trade their equipped items with you. However, it requires the Misdirection (for weapons) and Perfect Touch (for armor) perks to achieve this.\nGiving a non-essential follower any of your custom enchanted weapons or shields, letting them die, and then looting directly from their corpse is the only way to remove those enchantments on the given items. This only works with weapons and shields that you have enchanted yourself- it will not remove the enchantment on artifacts or generic enchanted gear found or bought. - ***Note:** since all the different types of mage robes are classified as clothing with no armor value, giving a mage follower who starts with apprentice robes a new set of master robes has no effect because it's not seen as an improvement on the class of armor (exception: the Archmage's Robes^\\[*verification needed — see talk page*\\]).\nThey normally can, however, be given actual armor (such as leather, elven, glass, etc.) with improved enchantments on it, which many will equip due to the higher armor value.* The exception is mage followers who begin with hooded robes; if you give them an item which fills the head slot (a hood or a circlet), they will equip it in preference to the hooded robes, which then causes them to have an empty torso slot, and they will equip torso items (like robes) in preference to nothing at all.\nIf you give them (non-armor) torso slot items without giving them a head slot item, they will keep their hooded robes equipped.\nNormally, you cannot take a follower's default apparel through \"I need to trade some things with you...\" dialogue. If they are killed in battle, then you can search their body, removing anything they were carrying, including their default items.\nYou can also take their default equipment if you have the pickpocket perk *Perfect Touch* if they aren't currently following you, or even without that perk if you gave them better equipment to wear, dismissed them and started pickpocketing right away, without giving them time to go into another cell (since they would put on their default equipment when travelling between cells). There is one other exception to this rule: your spouse.\nAfter you get married, your follower spouse will open up a general goods store, in which your spouse will sell whatever items are not equipped in addition to what's in your spouse's merchant chest (if you're at home). If you get your spouse to wear something that isn't default apparel (normally you do this by giving your spouse an improved piece of armor) then the default apparel that isn't being worn will become available for sale. You can then purchase it, and then give your spouse anything to wear in that slot and your spouse will wear it while following you.\nThere are two caveats with this approach: one, if you purchase all of your spouse's default apparel (or steal all default apparel from any follower, or, actually, steal all default apparel from any NPC), your spouse (or newly-naked follower or NPC) will respawn new default apparel, so you must leave at least one piece of default apparel in your spouse's inventory, and two, if your spouse is not following you, your spouse will not wear any custom apparel, but will only wear whatever default apparel is left in your spouse's inventory.\nEnchantments on weapons work normally, but followers will only benefit from the following enchantment effects on their apparel and armor:\n- Fortify Health\n- Fortify Health Regeneration—only works during recovery phase/out of combat - Your follower's carry weight will check for enchantments boosting it when you open their inventory, but as soon as you place anything into their inventory (even weightless items) the boosts disappear. Because followers choose which items to equip, verify that your follower equips the enchanted item(s).\nAll other enchantments on apparel and armor do not actually have an effect for followers, even if they should. Notably, this means:\n- Fortify <Combat Skill> does not increase the amount of damage they do. - There are reports that this effect does work for some followers, but very few. - Weapon enchantments usage costs follow the equipment of the avatar, not that of the follower (perks so far not tested).",
+    "pageAge": "Thursday, November 19, 2026"
+  },
+  {
+    "id": 5,
+    "title": "Regenerate Health (Skyrim) | Elder Scrolls | Fandom",
+    "url": "https://elderscrolls.fandom.com/wiki/Regenerate_Health_(Skyrim)",
+    "description": "**Regenerate Health**, also known as **Fortify Health Regen**, is an alchemical and enchanting effect in *The Elder Scrolls V: Skyrim*.\n- Health regenerates <mag>% faster for <dur> seconds. – description of the alchemy effect and the \"Mist Form\" ^DG vampire power. Potions with a Regenerate Health effect can be brewed at an alchemy lab. When consumed, they temporarily increase the rate at which health regenerates. The strength of the effect is determined by the Alchemy skill of the potion's creator. | Name/ID | Effect | Gold | |\n| --- | --- | --- | --- |\n| Potion of Regeneration<br>0003eb09 | Health regenerates 50% faster for 300 seconds. | 311 | Potion of Regeneration | The following ingredients contain this effect: | Ingredient | Primary Effect | Secondary Effect | Tertiary Effect | Quaternary Effect |\n| --- | --- | --- | --- | --- |\n| Nordic Barnacle | Damage Magicka | Waterbreathing | Regenerate Health | Fortify Pickpocket | *Main article: Enchanting (Skyrim)*\nCertain apparel can be enchanted with Fortify Health Regen at an Arcane Enchanter. Apparel enchanted with this effect increases the rate at which health regenerates while equipped. | Modifier | Base Enchantment | Enchantment Level | Magnitude | ID |\n| --- | --- | --- | --- | --- |\n| - | Fortify Healing Rate | Base | 10% | 0010FB76 |\n| - | Fortify Healing Rate | 1 | 10% | 0010CF26 |\n| of Remedy | Fortify Healing Rate | 3 | 20% | 000AD460 |\n| of Mending | Fortify Healing Rate | 4 | 30% | 0007A10D |\n| of Regeneration | Fortify Healing Rate | 5 | 40% | 000AD45F |\n| of Revival | Fortify Healing Rate | 6 | 50% | 000AD493 |\n- Enchanting a follower's apparel and/or jewelry helps Followers recover from a prone position faster.\n- *The Elder Scrolls III: Morrowind* (Siege at Firemoth plug-in)\n- *The Elder Scrolls V: Skyrim*",
+    "pageAge": "Wednesday, July 29, 2026"
+  }
+]
+
+Searched for "Skyrim mod NPCs equip armor reverse pickpocket outfit"
+[tool: web_search]
+metadata.toolCallId:
+tc_i_GbpC4PIMXXToOVLkSqh4
+metadata.state:
+output-available
+input.query:
+Skyrim mod NPCs equip armor reverse pickpocket outfit
+input.depth:
+2
+output.status:
+success
+output.results:
+[
+  {
+    "id": 1,
+    "title": "r/skyrimmods - [Request] A mod to make NPCs equip reverse-pickpocketed armor?",
+    "url": "https://www.reddit.com/r/skyrimmods/comments/wg6g9/request_a_mod_to_make_npcs_equip/",
+    "description": "Could anybody write (or has anyone written) a mod that would make NPCs equip better armor that's been \"found\" in their inventory? I'm getting pretty late level and I have a MOUNTAIN of dragon bones I'll never use....I think I'd like to see some guards wearing dragonplate (after so many making the \"what I wouldn't give for a suit of that!\" comment) and just other general playing with people's armor.\nThere is a mod for followers and companions with this, so i doubt it would be hard to apply it to other NPC's. There may even be a console command for this\nOne of the mods like what thisrockismyboone mentioned is UFO. The console command would be to select the follower and type equipitem and then the code(s) for the armor you want them to equip.",
+    "pageAge": "Sunday, July 01, 2018"
+  },
+  {
+    "id": 2,
+    "title": "Does reverse pick pocketing gear work on npcs? - The Elder Scrolls V: Skyrim",
+    "url": "https://gamefaqs.gamespot.com/boards/615803-the-elder-scrolls-v-skyrim/62050547",
+    "description": "For The Elder Scrolls V: Skyrim on the Xbox 360, a GameFAQs message board topic titled \"Does reverse pick pocketing gear work on npcs?\". - Games\n- 3DS - PC\n- PlayStation 3 - Switch - Xbox 360\n- Xbox One\n- Xbox Series 1. Boards\n2. The Elder Scrolls V: Skyrim\n3. Does reverse pick pocketing gear work on npcs?\npapoose187 14 years ago#1 Like it did in fallout? They will take the higher damage armor and put there other armor/clothes in there inventory. So you can take that as well and not worry about them switching back to there original gear. I hear skyrim has some issues with this. Is it really a problem? I can't see an npc choosing some steel armor over daedric? I want to have a full town of daedric armor wearing civilians!\ndavelicious 14 years ago#2 Sorry, I don't have a concrete answer for you... but I do believe that they'll wear whatever you put on them if it has a higher armor rating than their default. On a somewhat related note... Bethesda would have gained a lot of brownie points if they had created a system where you could access a dialog option for all NPC's to gift them something...\nand then request that they use it (and depending on if they like you, or if what you gave them is better than what they already had, they would go ahead and equip it.) PSN: Davelicious GT: DavePeesThePool NEW SETUP: http://i231.photobucket.com/albums/ee174/Davelicious406/DSC02294.jpg\nJGA1980 14 years ago#3 Most NPC's will equip and wield weapons you reverse pickpocket onto them, but not clothing or enchanted jewellery. In my experience, the only NPCs you can equip, either by request or reverse pickpocket, are ones that follow you. That doesn't just mean hirelings and companions, but one off quest followers like Maurice Jondrelle, who will wear any armour, jewellery and weapons you pickpocket onto him, but bizarrely still only use his fists in a fight.\nI equipped old Maurice with legendary, Orcish armour that boosted his health, heavy armour skill, magic resistance and unarmed skill... needless to say for a hippy he was a beast. He looked like a Klingon and acted like one too, chasing down and punching to death any and every hostile animal and human that made the mistake of crossing our path. If you want to increase the survivability of NPCs, you're best bet would be to reverse pickpocket weapons that absorb health, but without armour it still wont help much.\nI spent ages equipping everyone in Whiterun health absorbing weapons and health boosting enchanted rings and necklaces, then to test out their hardiness I cast a group Fury spell in the Bannered Mare, unfortunately Sam Guevenne was also present and he immediately summoned a Dremora Lord who slaughtered everyone else with ease.... it was brutal and left me in a profound state of shock... in less than 30 seconds there was a pile of 10 dead NPCs who I all knew and liked...\nplus Captain Obvious himself, Sinmir, sat on a bench, complaining about the security in Whiterun while surrounded by the corpses of everyone else.\nHatchetHound 14 years ago#4 Didn't they show a video with the conversation system and they had an option to give someone a gift? Amen, Hallelujah, and peanut butter.\ndavelicious 14 years ago#5 From: HatchetHound | #004 Didn't they show a video with the conversation system and they had an option to give someone a gift? If they did.. it either was scrapped...\nor corresponds to an NPC I've yet to encounter (after 5 late-leveled characters) PSN: Davelicious GT: DavePeesThePool NEW SETUP: http://i231.photobucket.com/albums/ee174/Davelicious406/DSC02294.jpg",
+    "pageAge": "Friday, February 24, 2012"
+  },
+  {
+    "id": 3,
+    "title": "Toggle Default Outfit Spell at Skyrim Special Edition Nexus - Mods and Community",
+    "url": "https://www.nexusmods.com/skyrimspecialedition/mods/170053",
+    "description": "- Games\n- Skyrim Special Edition\n- Mods\n- Clothing and Accessories\n- Toggle Default Outfit Spell\n- Endorsements 27\n- Unique DLs --\n- Total DLs --\n- Total views --\n- Version 1.01\n- Download:\n0 of 0\n22 January 2026, 2:59AM\n### Original upload\n18 January 2026, 7:08AM\n### Created by\nGaddice\n### Uploaded by\ndice120\n### Virus scan\nSafe to use\nTag this mod\n- Description\n- Files 1\n- Images 5\n- Videos 0\n- Posts 10\n- Bugs 0\n- Logs\n- Stats\nCurrent section\n- **Viewing:**\nHate it when those pesky NPCs keep equipping their outfit out of thin air? Here's a solution.\n**Requirements**: Off-site requirements Mod name Notes SKSE SKSE. Notes **Permissions and credits**: Author's instructions Do what you gotta do. File credits This author has not credited anyone else in this file Donation Points system Please log in to find out whether this mod is receiving Donation Points\n**Changelogs**: - Version 1.01\n- No functional updates, but added some proper text to the magic effect description under the Player's Magic menu's active effects for the 'Pickpocket Added Armor' perk.\n**Collections containing this mod**\nIf you've used console commands before, you've surely tried to update the equipment of an NPC by using 'equipitem <item> 1' to permanently equip a custom gear piece and make em all snazzy - but then, for some arbitrary reason, the old clothes show up again on the NPC. What gives? In Skyrim, there's the concept of a 'default outfit' for each NPC - a set of clothing or armor that always finds its way back onto the character to make sure they don't end up fully naked.\nBecause this game was designed for good boys and girls, the game will try to equip a character's 'outfit' whenever they aren't your follower, or whenever they lose all pieces of their outfit through thievery (to which they'll gain a new set when they unload and reload their 3d again). Well *fooey*, I say, *fooey* on that - I want **Nazeem** to look like a **hobo**, so this mod introduces the 'Toggle Default Outfit' spell.\nThis spell will toggle off the default outfit for any NPCs hit, preventing the magically regenerating clothes, and allowing any equipment forced on them to persist in a save. Additionally, it allows the player to add any armor to affected NPCs and make them equip whatever was put in their inventory (through console-commands or reverse-pickpocketing). - This is just a few motes of Papyrus scripting, and shouldn't have a major impact on the game. - Affected NPCs will only equip gear that the player places in their inventory (So use console command 'openactorcontainer' if your pickpocket skill is low) - Since this toggles off the default outfit, affected NPCs will effectively not have anything on if you don't add armor to them. - Additionally, a byproduct of allowing the default outfit to be toggled off and back on meant that the sleep outfit will be overwritten and used as a\nplaceholder for the original default outfit.\n(If this sentence is incomprehensible to you, then don't worry about it - it's something that was unused in vanilla Skyrim to my understanding). - Finally, even if you toggle an NPCs default outfit back on, any added gear will stay equipped. You'll need to pickpocket any gear back if you want to remove them. - The mod adds the ability for the player to pickpocket equipped items from affected NPCs without the 'Perfect Touch' perk.",
+    "pageAge": "Wednesday, January 21, 2026"
+  },
+  {
+    "id": 4,
+    "title": "r/skyrim on Reddit: Is there a way that NPCs equip armor? I wanted to give the City Guards new uniforms and weapons, but now they run around naked with elven bows.",
+    "url": "https://www.reddit.com/r/skyrim/comments/ibn4tf/is_there_a_way_that_npcs_equip_armor_i_wanted_to/",
+    "description": "NPCs seem to equip weapons, but not armor or clothing in their inventory. Did I overlook something? Is there a way to make NPCs equip armor? I wanted to give the City Guards new uniforms and weapons, but now they run around naked with elven bows.\nOnly followers equip custom armour, and only when they are actively following you. At other times, they only equip their default armour. All NPCs will equip new weapons.\nYou probably used Pickpocket 100 to steal the guards' default armour. If you stole every piece of default armour, they will respawn a new set of default armour, probably when you next go through a loadscreen. If you left at least one piece, they will never respawn anything and will continue to run around naked. Lol.\nAnd now I have a new goal! Everyone in boots only!\nThere's this bathhouse mod intended for adult stuff but if you have SkyUI, script extender and 1 other mod you can use the outfit rooms to make templates, then make any NPC wear that template. You can for example make a suit of dragonplate with enchantments and give a copy of that to any heavy armour follower you have.\nOtherwise try giving the NPC some stuff, clicking on them in console, type \"INV\" to see the codes for their stuff, then type \"equipitem <refid> 1\". For the 2nd and any following NPCs it'll spawn those items and equip them.\nI just don't know if they get replaced every few days. If so, you'll need a mod to make them wear the uniform or go through the whole process with every reset.\nI can't remember the AFT dialogue steps but I use UFO and in the dialogue is an option to unlock their default gear. This is only for followers though.",
+    "pageAge": "Monday, August 17, 2020"
+  },
+  {
+    "id": 5,
+    "title": "Reverse pickpocket clothes skyrim cheats instruction – Wendy Campbell",
+    "url": "https://caroperroths88.wordpress.com/2020/11/27/reverse-pickpocket-clothes-skyrim-cheats/",
+    "description": "# Reverse pickpocket clothes skyrim cheats instruction\nPosted by caroperroths88 November 27, 2020 Posted in Uncategorized Posted by caroperroths88 November 27, 2020 Posted in Uncategorized\nThey won’t equip it even if you steal the clothes they’re wearing (gotta have the perk) and reverse pickpocket different armor. They’ll just walk around naked. It’s pretty lame because one of my favorite things to do in fallout 3 was to redress everyone. For those of you who don’t know (anyone?) reverse pickpocketing is where you place a superior set of armor on an npc who has clothing that is usually not attainable even by killing them, so that. Even then, the poisons become impossible to pickpocket.\nYour chance of doing it successfully is dependent on the value of the item, whether pickpocketing or reverse pickpocketing. Make it too strong, and you’ll have a 0% chance of poisoning them via pickpocketing.\nComments:\nGoltizuru 14 October 2020: watch breaking bad season 3 episode 7 english subtitles\nViews: 61439 Likes: 74366\n**Reverse pickpocket clothes skyrim cheats** Theoretically, although I have yet to try this, you could raise your pickpocket to and take the clothes she is wearing off of her while she is wearing them, and reverse pickpocket it . Ok I want to marry some chick but I hate her outfit. If I enchant some tavern clothes with some crazy effects to make them better than standard clothes, reverse pickpocket onto the single npc. Will she equip it?PSN: ZenMind, Gaming since I’ve been wondering the same thing for .\nSo my pickpocketing is level with all the perks and I notice I can pickpocket peoples clothes off as long as I’m not detected. So what I’m wondering is if there is a way for those people to put on clothes themselves after I’ve stolen it. I tried pickpocketing the clothes back into the npc’s inventory but they still stay naked. Will the clothes eventually come back like most things after\nArar 13 November 2020: south park der film stream german\nShaktiran 14 March 2020: season 10 episode 1 grey’s anatomy music\nKajitaur 7 July 2020: hogan’s heroes season 6 episode 2\nViews: 43203 Likes: 17793\nIf you reverse-pickpocket equippable items, the NPC may equip them. This is useful if you have an unarmed follower who refuses to trade with you, like Maurice Jondrelle, who appears in the Blessings of Naturequest. If you reverse-pickpocket a sword and some armor to him, he has a better chance of surviving the quest. Aug 21, · 1.\nopen the console command using the tilde (~) key, click on her to view her RefID. 2. type “inv” to view her inventory, or refer to the console command on this wiki for the RefIDs. 3. type “removeitem 1” to remove the miner’s clothes permanently (but leave the boots on or else she will reset) 3. type “equipitem DF 1” to equip a different item (I used the tavern clothes for, .\ncheats; FAQs/Guides; the skill tree maxed out and whatnot but with the fallout 3-like reverse pickpocket work? Xbox Games» The Elder Scrolls V: Skyrim» Reverse Pickpocketing. Jump.\nFaular 28 June 2020: cesar sepulveda actor\nDigor 4 May 2020: ethiopian comedy youtube 2014\nGrozragore 17 January 2020: lion king 2 movie online megavideo\nFenrishicage 20 May 2020: ame und yuki die wolfskinder deutsch ganzer film - Wendy Campbell - Copy shortlink",
+    "pageAge": "Friday, November 27, 2020"
+  }
+]
+
+Searched for "Skyrim follower equip ring amulet circlet empty slot reverse pickpocket"
+[tool: web_search]
+metadata.toolCallId:
+tc_kXzcPM8n2vkptaN0-3BBE9
+metadata.state:
+output-available
+input.query:
+Skyrim follower equip ring amulet circlet empty slot reverse pickpocket
+input.depth:
+2
+output.status:
+success
+output.results:
+[
+  {
+    "id": 1,
+    "title": "Skyrim:Followers - UESP Wiki - The Unofficial Elder Scrolls Pages",
+    "url": "https://en.uesp.net/wiki/Skyrim:Followers",
+    "description": "You can trade items with some of your followers to equip them with better items or store excess loot. Sometimes, they will refuse to equip the items you give them. Pickpocketing the items you wish them to replace with the improved items can help fix this. It can also allow you to do this with NPCs who will not trade their equipped items with you. However, it requires the Misdirection (for weapons) and Perfect Touch (for armor) perks to achieve this. Followers will make their own decision however about which equipment they use, given the choices that they have in their inventory. If they have multiple items of the same type (e.g. an Iron Sword and a Steel Sword), they will try to choose the \"best\" item from their choices (Steel Sword). This normally happens with different grades of the same item that have been improved through Smithing or Enchantment (e.g. a Steel Sword being used instead of a Flawless Steel Sword).\nYou cannot force a follower to use the \"right\" item other than by removing all the wrong ones that they prefer from their inventory. The item must also be \"better\" than the default item the follower started with. - ***Note:** since all the different types of mage robes are classified as clothing with no armor value, giving a mage follower who starts with apprentice robes a new set of master robes has no effect because it's not seen as an improvement on the class of armor (exception: the Archmage's Robes^\\[*verification needed — see talk page*\\]).\nThey normally can, however, be given actual armor (such as leather, elven, glass, etc.) with improved enchantments on it, which many will equip due to the higher armor value.* The exception is mage followers who begin with hooded robes; if you give them an item which fills the head slot (a hood or a circlet), they will equip it in preference to the hooded robes, which then causes them to have an empty torso slot, and they will equip torso items (like robes) in preference to nothing at all.\nIf you give them (non-armor) torso slot items without giving them a head slot item, they will keep their hooded robes equipped.\nNormally, you cannot take a follower's default apparel through \"I need to trade some things with you...\" dialogue. You can also take their default equipment if you have the pickpocket perk *Perfect Touch* if they aren't currently following you, or even without that perk if you gave them better equipment to wear, dismissed them and started pickpocketing right away, without giving them time to go into another cell (since they would put on their default equipment when travelling between cells). Because followers choose which items to equip, verify that your follower equips the enchanted item(s). | Name | Description | Prerequisite Quest | Primary Skills | Max Level | Moral | Marry | Blades | Steward^HF |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Kharjo | A male Khajiit Warrior traveling between cities in Ahkari's Khajiit caravan. | Amulet of the Moon | Heavy Armor, One-handed, Archery, Block | 30 | 3 | | Yes ☑ | | Be warned, however, that if you attempt to pickpocket them at the same time, they will likely become hostile if you fail.\n- You can pickpocket your follower's starting items with the Misdirection and Perfect Touch perks if they are not following you, although they may reappear afterwards. - Drop items to be picked up in stacks of 5 or less. If they are dropped in stacks of 6 or more they will only pick up one of the item, and the rest will be lost. They can pick up multiple stacks of 5 or less.\n- You may not be able to take back a piece of armor you have ordered your follower to pick up if it is identical to the follower's starting armor or the armor they are currently wearing. Trying to remove it from their inventory will give the message, *\"You cannot take your follower's starting items.\"* Killing your follower will allow you to get the items back, but they will be marked as stolen. Putting them on a mannequin in your home will result in the same bug as with the follower, leaving you unable to get your armor back. - Followers may fail to equip better weapons and armor you give them.",
+    "pageAge": "Thursday, November 19, 2026"
+  },
+  {
+    "id": 2,
+    "title": "r/skyrim on Reddit: Ring of Disrobing",
+    "url": "https://www.reddit.com/r/skyrim/comments/e1jhua/ring_of_disrobing/",
+    "description": "What the hell is the purpose of this item?? Just got it from the new CC content and have no idea what I am missing.\nReally ? all it does is unequip your chest piece? I don't need a ring for that!\nYes, it unequips anything in the body slot. That's all.\nWhat is it for? Give it to a follower. You'll see.\nI tried it on Serana. I was not disappointed. Aela is my wife and I need a ring to make her take off her clothes Reverse pickpocket...?\n### phantom-scribbler\nYes. Hasn't worked on everyone, but it's worked on a lot of people. There's a mod that does this thorough dialogue...not that I have it\nThere’s a mod in real life that does this too, but I haven’t been able to get it to work. I put it on a mannequin in my house and now it keeps duplicating itself.\nI take it out of the inventory & go about my life; Come back from adventuring and my mannequin is naked again with another ring in its inventory.\nSame thing with the madness helmet you get from Thoron; I put it on a shelf and now every time I come home it’s still there and there’s a new one on the floor. Which house and mannequin? I want to duplicate it on my Xbox save and make as many people naked in the game just for the hell of it and for a good laugh.\nLakeview manor. Armory. Far left I from the entrance/ towards rear of the house, I believe.\nI think it stopped doing it after about 3 or 4 but it could be that I kept taking everything out then leaving & re entering the cell to reset it.\nIt happens with any kind of equipment, I duplicated a lot of gear, the shitty part is that is random, sometimes breastplate, sometimes boots, sometimes helmet, gosh, I have already 3 raghot I just think the houses are very bugged\nI got the Daedric mail full set from that one bandit, put it on one of the mannequins in Hendraheim, and it cloned a full set. Trick is to equip it to your body straight from the mannequin, don’t hit the take button. Shadowfoot sanctum as well Super useful if you sneak up on an enemy and plant it on them and it’s equipped and unequips their armor.\nYeah, useless item. I was hoping it would allow me to remove the main clothing/armor and THEN give them another piece of clothing to wear. It's a call back to the Oblivion dlc, where it was almost as useless\nYou can either give it to some one to „disrobe“ them or give it to Thoron as a tribute. But it makes Lydia go commando It makes her do the opposite, actually. Commando is clothes with no unders. ## cemugras\nDefinitely useless equipment.\nAs I realized; it only makes your equipment unweared physiquely.\nIt can be usable for some followers to see their unequiped appearance.\nSell it first to merchant that you can reach.",
+    "pageAge": "Monday, November 25, 2019"
+  },
+  {
+    "id": 3,
+    "title": "r/skyrim on Reddit: umm.. what is this for?",
+    "url": "https://www.reddit.com/r/skyrim/comments/zccp8k/umm_what_is_this_for/",
+    "description": "Reverse pickpocket it on to NPC's. Reverse pickpocketing was better in Oblivion, and with the poison apple. Just had to be careful since there is no reversing it, even if you accidentally ate it yourself. Maybe if you use a nude mod. I doubt that the ring would take off bra and underwear.\nIt doesn't. Source: tried it on my female khajiit character I tried it on my IRL wife. Still doesn't. ### Darknessie\nShame it doesn't work on followers though Its a joke ring that takes your clothes off when u wear it lol\nNot a joke, reverse pickpocket onto someone ur gonna fight and they lose armor, probably wouldnt work on the ebony warrior but that would be fucking crazy, someone should do that and @ my user\nIll give it a try later i didnt even know people could equip jewelry bc my followers never do\n[deleted]\nI usually give circlets to my girl followers (like Lydia, Serana, Frea, Jenassa, etc.) and they usually put them on. Although, I gave a bunch to Cicero and he didn’t put a single one on. (Not that I want him to, but he does put on armor that I never intend for him to put on and it drives me nuts.)\nYou don't give them a choice. Make them equip it, cloths disappear.\nBut beware the glitch....\nYou will one day walk in your house and notice the bard naked and your house Carl just meandering naked and they don't even have the ring.... ### Llilbuddha422 › R97R\nI believe he’s borderline immune to pickpocketing. It *is* doable by stacking fortify pickpocket effects, though (he has a unique perk that gives him 110% resistance to pickpocketing). ### hurtstopurr › kurmt321\nIts the saints and seducers cc questline The big bad of Seducers and Saints is a mage named Thoron. He's wearing it when you encounter and defeat him. It's from the saints and seducers DLC, you find it on the corpse of the madman you fight inside solitude's sewers. Anniversary edition content?\nYes, it's one of the ones you get for free. It’s for modifying the wearers worn equipment I believe this is a callback to a quest in Oblivion’s Shivering Isles DLC. There’s an NPC looking for oddities for her museum and the Ring of Disrobing is one of the items you can find for it. I just want to point out that this ring was also in the Shivering Isles dlc in Oblivion. You can find it in a dungeon and donate it to the museum of oddities.\nIf you place this on an NPC (by pickpocketing them) all of their clothes (or armour) will be instantly unequipped.\nUseful if you wanna one-shot a powerful enemy but your sneak attacks don't deal enough damage yet All jokes aside. This sort of item is useful to unequip items they are wearing so you can test outfits easier.\nRemoveallitems don't work on the currently equipped item. Using this sort of thing helps just to get them naked then test the outfits. Lydia “I am sworn to carry your burdens”\n*Equip Ring All jokes aside idk I just gave it to Lydia for the laughs, but all I know is it's part of the saints and seducers which was given to everyone when the anniversary upgrade came out. Where did you find this ring?\nSaints and Seducers CC content added in SE and AE versions for free. The final boss of the addon has it.\nIt modifies the wearer's worn equipment. Saints and seducers creation club, the naked wizard boss has it. EDIT: for those asking where to find this. You have to complete Saints and Seducers DLC. The ring is on the boss in Solitude Sewers. (Forgot his name) You're supposed to reverse pickpocket it to Serena.",
+    "pageAge": "Sunday, December 04, 2022"
+  },
+  {
+    "id": 4,
+    "title": "Resilient Follower Jewelry at Skyrim Special Edition Nexus - Mods and Community",
+    "url": "https://www.nexusmods.com/skyrimspecialedition/mods/2997",
+    "description": "- Games\n- Skyrim Special Edition\n- Mods\n- Magic - Spells & Enchantments\n- Resilient Follower Jewelry - Version 1.0 06 November 2016, 9:18PM Converted to Skyrim SE with SSE CK v1.1.50.0. When a follower goes into \"bleedout\" (i.e., health below 10% and falls to their knees), they often get back up with almost no health and so if any enemy so much as breathes on them they immediately fall down again into another bleedout and the cycle repeats (especially with essential/protected followers). This mod provides jewelry in the form of Rings of Resilience and Necklaces of Resilience to give to your followers.\nWhen they wear one of these pieces of jewelry, they will heal after several seconds on their knees, so they get up from bleedout quicker and also have more health when they get back into the fight. The concept for the mod is based upon the Spriggan, which has a script which allows it to heal while in bleedout (albeit, on the spriggan they are only allowed to heal once). **Notes**\n- This jewelry has no effect if worn by the player.\n- The NPC wearer does not technically have to be a follower. If you can give it to them (trade, reverse pickpocket, etc.) so that they will equip it, that is all that is required.\n- This will not make non-essential/non-protected followers unkillable, but it will give them a fighting chance when they stand back up from bleedout since they will have more health.\n- If you give both a necklace AND a ring to an NPC, they will \"double-heal\" and so this might be overpowered.\n- Heal amount is currently 100 health.\n**Where Do I Find the Jewelry**\nIn the Temple of Kynareth in Whiterun. Look for the strongbox labeled \"Gifts of Kynareth\" on the floor directly under the Shrine of Kynareth. There are 20 rings and 20 necklaces, so all your followers can be equipped. **Requirements** Vanilla Skyrim. No DLCs required. **Versions** See \"Latest Version\" link above. **Installation**\n- Download with NMM.\n- Activate in NMM.\n**Removal**\n- Trade with your followers and remove any Rings of Resilience or Necklaces of Resilience from them.\n- Deactivate in NMM. **Compatibility** Uses only vanilla assets.Only possible conflict would be a mod which alters the Temple of Kynareth significantly. **My Mods**",
+    "pageAge": "Sunday, November 06, 2016"
+  },
+  {
+    "id": 5,
+    "title": "Steam Workshop::Skyrim Unlimited Rings And Amulets (ENG) v. 1.5",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1679892669",
+    "description": "This item has been removed from the community because it violates Steam Community & Content Guidelines. This item is incompatible with The Elder Scrolls V: Skyrim. Please see the instructions page for reasons why this item might not work within The Elder Scrolls V: Skyrim. Skyrim Unlimited Rings And Amulets (ENG) v. 1.5 Mar 11, 2019 @ 1:49am Moment of Truth .... As far we know we all have 2 mods out there unlimited rings and amulets i was checking it out them and was disappointed with it had too many bugs and mistakes encountered sow i decided to make my own mod and combine both in one also made it from scratch without game breaking side-effects like it was with those mods ... What is purpose of this mod ? Simple now you can equip all rings & amulets in same time . Why should download my mod and use it ?\nWell at first it is made from scratch and doesn't have game breaking bugs . Can be rings,amulets,necklaces equip when was enchanted or smithed ? Yes they can !!! How many are rings in game ? Total of 152. How many amulets are in game ? Total of 168. What Type file is based ? Esp. I can't equip all rings and amulets why ??\nplease remove Unlimited_Rings.esp and Unlimited_Amulets.esp ______________________________________________________________________________________________ I only provide this mod for a general audience, I am not the author of the mod. To support the author and resolve issues, go to the mod page: https://www.nexusmods.com/skyrim/mods/6703?tab=description You can also download files for other language versions of the game. IncendiaryWool\nMay 7, 2023 @ 10:25am\nDoes this mod allow followers to equip rings and necklaces? Currently using Unlimited Amulets and Rings 1.0 (Final) and followers do not equip enchanted jewelry, like they're supposed to, except HD Armored Circlets. Cyanmurder\nSep 13, 2021 @ 9:09pm\nIf the monsters won't kill you, the gold chains around your neck will. Limiting rings and amulets to one in vanilla game never made any sense. Now, I can wear every one I find at once.",
+    "pageAge": "Monday, March 11, 2019"
+  }
+]
+
+metadata.state:
+done
+
+I've got the main picture — now pulling the exact UESP details on follower enchantments and inventory resets to verify.
+metadata.state:
+done
+
+Fetched https://en.uesp.net/wiki/Skyrim:Followers
+[tool: fetch_page]
+metadata.toolCallId:
+tc_MX27_7vF__QhP39S7GP-g3
+metadata.state:
+output-available
+input.url:
+https://en.uesp.net/wiki/Skyrim:Followers
+input.chunkIndex:
+0
+output.status:
+success
+output.url:
+https://en.uesp.net/wiki/Skyrim:Followers
+output.title:
+Skyrim:Followers - UESP Wiki - The Unofficial Elder Scrolls Pages
+output.content:
+# Skyrim:Followers
+
+The UESPWiki – Your source for The Elder Scrolls, in memory of Julian LeFay
+
+< [Skyrim](https://en.uesp.net/wiki/Skyrim:Skyrim "Skyrim:Skyrim"): [NPCs](https://en.uesp.net/wiki/Skyrim:NPCs "Skyrim:NPCs")
+
+[⧼monobook-jumptonavigation⧽](https://en.uesp.net/wiki/Skyrim:Followers#column-one) [⧼monobook-jumptosearch⧽](https://en.uesp.net/wiki/Skyrim:Followers#searchInput)
+
+## Contents
+
+- [1Commands](https://en.uesp.net/wiki/Skyrim:Followers#Commands)
+- [2Morality](https://en.uesp.net/wiki/Skyrim:Followers#Morality)
+- [3Follower Stats](https://en.uesp.net/wiki/Skyrim:Followers#Follower_Stats)
+- [4Follower Death](https://en.uesp.net/wiki/Skyrim:Followers#Follower_Death)
+- [5Follower Equipment](https://en.uesp.net/wiki/Skyrim:Followers#Follower_Equipment)
+  - [5.1Enchanted Follower Equipment](https://en.uesp.net/wiki/Skyrim:Followers#Enchanted_Follower_Equipment)
+- [6Trainer Followers](https://en.uesp.net/wiki/Skyrim:Followers#Trainer_Followers)
+- [7Permanent Followers](https://en.uesp.net/wiki/Skyrim:Followers#Permanent_Followers)
+  - [7.1College of Winterhold Followers](https://en.uesp.net/wiki/Skyrim:Followers#College_of_Winterhold_Followers)
+  - [7.2Companions Followers](https://en.uesp.net/wiki/Skyrim:Followers#Companions_Followers)
+  - [7.3Dark Brotherhood Followers](https://en.uesp.net/wiki/Skyrim:Followers#Dark_Brotherhood_Followers)
+  - [7.4Dawnguard Followers](https://en.uesp.net/wiki/Skyrim:Followers#Dawnguard_Followers)
+  - [7.5Dragonborn Followers](https://en.uesp.net/wiki/Skyrim:Followers#Dragonborn_Followers)
+  - [7.6Dungeon Followers](https://en.uesp.net/wiki/Skyrim:Followers#Dungeon_Followers)
+  - [7.7Hirelings](https://en.uesp.net/wiki/Skyrim:Followers#Hirelings)
+  - [7.8Housecarls](https://en.uesp.net/wiki/Skyrim:Followers#Housecarls)
+  - [7.9Orc Stronghold Followers](https://en.uesp.net/wiki/Skyrim:Followers#Orc_Stronghold_Followers)
+  - [7.10Miscellaneous Followers](https://en.uesp.net/wiki/Skyrim:Followers#Miscellaneous_Followers)
+  - [7.11Creatures](https://en.uesp.net/wiki/Skyrim:Followers#Creatures)
+    - [7.11.1Dragonborn](https://en.uesp.net/wiki/Skyrim:Followers#Dragonborn)
+  - [7.12Creation Club](https://en.uesp.net/wiki/Skyrim:Followers#Creation_Club)
+    - [7.12.1People](https://en.uesp.net/wiki/Skyrim:Followers#People)
+    - [7.12.2Creatures](https://en.uesp.net/wiki/Skyrim:Followers#Creatures_2)
+- [8Quest Followers](https://en.uesp.net/wiki/Skyrim:Followers#Quest_Followers)
+  - [8.1Dragonborn](https://en.uesp.net/wiki/Skyrim:Followers#Dragonborn_2)
+- [9Notes](https://en.uesp.net/wiki/Skyrim:Followers#Notes)
+- [10Bugs](https://en.uesp.net/wiki/Skyrim:Followers#Bugs)
+- [11See Also](https://en.uesp.net/wiki/Skyrim:Followers#See_Also)
+
+[![](https://images.uesp.net/thumb/6/68/SR-npc-Lydia.jpg/200px-SR-npc-Lydia.jpg)](https://en.uesp.net/wiki/File:SR-npc-Lydia.jpg)
+
+[Enlarge](https://en.uesp.net/wiki/File:SR-npc-Lydia.jpg "Enlarge")
+
+[Lydia](https://en.uesp.net/wiki/Skyrim:Lydia "Skyrim:Lydia"), a typical follower
+
+Throughout the game there are many opportunities to become allies with various creatures and NPCs. These **followers** will fight by your side, carry your equipment and perform other tasks you ask of them. Followers can be sorted into those who follow you indefinitely (until they die or are dismissed), and those who follow you temporarily (for example, during certain quests).
+
+**Permanent followers** usually become available after you complete certain [quests](https://en.uesp.net/wiki/Skyrim:Quests "Skyrim:Quests"). You can also find mercenaries for hire in some cities and recruit certain [creatures](https://en.uesp.net/wiki/Skyrim:Followers#Creatures). At any time, you are able to have at most one permanent NPC follower, one combat-capable creature follower, and two non-combat creature followers.
+
+Some NPCs follow you **temporarily** for the duration of certain quests. If you avoid completing the quest, they may follow you around indefinitely. Because many of these NPC followers are unkillable, and there is no limit to the number of temporary followers that you can have at one time, you can use them to fight difficult enemies in different questlines.
+
+Most quest followers will follow you along with your permanent follower. There are, however a few exceptions: The followers in the [Companions](https://en.uesp.net/wiki/Skyrim:Companions "Skyrim:Companions") questline will automatically dismiss your current follower, and [Serana](https://en.uesp.net/wiki/Skyrim:Serana "Skyrim:Serana") will require you to dismiss them in order for her to join you on a quest (except for her first). In these cases, potential permanent followers will state that you already have a follower and are unable to join you, as the quest follower is occupying the follower slot. The slot can be opened again simply by completing the quest so that your temporary quest follower leaves your service.
+
+### Commands\[ [edit](https://en.uesp.net/w/index.php?title=Skyrim:Followers&action=edit&section=1 "Edit section: Commands")\]
+
+You can interact with permanent followers by talking with them (outside of combat). You will then be able to exchange items with them, or give a command, depending on their abilities. You can also start commanding your follower quickly, even from some distance away, by pointing at them and _holding_ the activate/use control.
+
+**Orders that can be given to followers:**
+
+- Attack another NPC or creature
+- Wait at a given location
+- Resume following
+- Activate an object, such as a lever or a chair
+- Activate a [Shrine](https://en.uesp.net/wiki/Skyrim:Shrines "Skyrim:Shrines") for its [blessing](https://en.uesp.net/wiki/Skyrim:Blessings "Skyrim:Blessings"), but not a [Standing Stone](https://en.uesp.net/wiki/Skyrim:Standing_Stone "Skyrim:Standing Stone")
+- [Open](https://en.uesp.net/wiki/Skyrim:Lockpicking "Skyrim:Lockpicking") a locked door or container
+- Pick up items
+- Search and loot containers
+- Sleep in a bed (useful for [Vampires](https://en.uesp.net/wiki/Skyrim:Vampirism "Skyrim:Vampirism"))
+- Use staves and scrolls
+- Fill [soul gems](https://en.uesp.net/wiki/Skyrim:Soul_Gems "Skyrim:Soul Gems") including [The Black Star](https://en.uesp.net/wiki/Skyrim:The_Black_Star "Skyrim:The Black Star") and [Azura's Star](https://en.uesp.net/wiki/Skyrim:Azura%27s_Star "Skyrim:Azura's Star") (if a [Soul Trap](https://en.uesp.net/wiki/Skyrim:Soul_Trap_(effect) "Skyrim:Soul Trap (effect)") or [Fiery Soul Trap](https://en.uesp.net/wiki/Skyrim:Fiery_Soul_Trap "Skyrim:Fiery Soul Trap") weapon is equipped)
+- Chop wood. This can be used to earn passive gold while performing other tasks (see: [Chop Wood](https://en.uesp.net/wiki/Skyrim:Chop_Wood "Skyrim:Chop Wood")). Followers do not require a woodcutter's axe to perform this.
+- Leave your service (the follower will return to their normal home and routine)
+
+Two of these commands have secondary benefits in certain situations:
+
+- Followers do not need lockpicks to open containers.
+- A follower can pick up a "placed" skill book, which you can then take from their inventory without having to read it first, allowing you to save it for later.
+
+Also, followers can use a [torch](https://en.uesp.net/wiki/Skyrim:Torch "Skyrim:Torch") (only one is needed, it will never deplete). In addition, some followers have a torch in their inventory by default.
+
+Temporary, quest-specific followers usually do not take orders; if they do, they will only take limited orders, like the "wait" command.
+
+If your follower is left to wait for 72 hours, a message will appear that the follower has grown tired of waiting and will start walking to their original location.
+
+You can trade items with some of your followers to equip them with better items or store excess loot. Sometimes, they will refuse to equip the items you give them. Pickpocketing the items you wish them to replace with the improved items can help fix this. It can also allow you to do this with NPCs who will not trade their equipped items with you.
+output.chunkIndex:
+0
+output.hasMore:
+true
+output.totalChunks:
+23
+output.image:
+https://images.uesp.net/6/68/SR-npc-Lydia.jpg
+[notice: fetch_page response has more content (chunk 1 of 23); this exporter does not retrieve missing chunks]
+
+Fetched https://en.uesp.net/wiki/Skyrim:Pickpocket
+[tool: fetch_page]
+metadata.toolCallId:
+tc_V94pFan6-KeuxLbw5LbFl8
+metadata.state:
+output-available
+input.url:
+https://en.uesp.net/wiki/Skyrim:Pickpocket
+input.chunkIndex:
+0
+output.status:
+success
+output.url:
+https://en.uesp.net/wiki/Skyrim:Pickpocket
+output.title:
+Skyrim:Pickpocket - UESP Wiki - The Unofficial Elder Scrolls Pages
+output.content:
+# Skyrim:Pickpocket
+
+The UESPWiki – Your source for The Elder Scrolls, in memory of Julian LeFay
+
+< [Skyrim](https://en.uesp.net/wiki/Skyrim:Skyrim "Skyrim:Skyrim"): [Skills](https://en.uesp.net/wiki/Skyrim:Skills "Skyrim:Skills"): [Stealth](https://en.uesp.net/wiki/Skyrim:Stealth "Skyrim:Stealth")
+
+[⧼monobook-jumptonavigation⧽](https://en.uesp.net/wiki/Skyrim:Pickpocket#column-one) [⧼monobook-jumptosearch⧽](https://en.uesp.net/wiki/Skyrim:Pickpocket#searchInput)
+
+| [Skill](https://en.uesp.net/wiki/Skyrim:Skills "Skyrim:Skills"): Pickpocket |
+| --- |
+| [![Pickpocket](https://images.uesp.net/0/09/SR-skill-Pickpocket.png)](https://en.uesp.net/wiki/File:SR-skill-Pickpocket.png "Pickpocket") |
+| Specialization:<br>[Stealth](https://en.uesp.net/wiki/Skyrim:Stealth "Skyrim:Stealth") |
+
+This article is about the skill. For the NPC added by Pets of Skyrim, see [Pickpocket (person)](https://en.uesp.net/wiki/Skyrim:Pickpocket_(person) "Skyrim:Pickpocket (person)").
+
+The **Pickpocket** skill allows you to steal items from a person. As perks are gained in this skill, you gain abilities that allow you to make pickpocketing attempts more likely to succeed, silently kill people with poisons, increase your maximum carrying capacity, and the ability to steal equipped items. The Pickpocket skill tree has a total of 8 perks, requiring a total of 12 perk points to fill.
+
+In-game Description: _The stealthy art of picking an unsuspecting target's pockets. A skilled pickpocketer is less likely to be caught and is more likely to loot valuables._
+
+## Contents
+
+- [1Skill Perks](https://en.uesp.net/wiki/Skyrim:Pickpocket#Skill_Perks)
+- [2Skill Usage](https://en.uesp.net/wiki/Skyrim:Pickpocket#Skill_Usage)
+- [3Skill Increases](https://en.uesp.net/wiki/Skyrim:Pickpocket#Skill_Increases)
+  - [3.1Character Creation](https://en.uesp.net/wiki/Skyrim:Pickpocket#Character_Creation)
+  - [3.2Trainers](https://en.uesp.net/wiki/Skyrim:Pickpocket#Trainers)
+  - [3.3Skill Books](https://en.uesp.net/wiki/Skyrim:Pickpocket#Skill_Books)
+  - [3.4Free Skill Boosts](https://en.uesp.net/wiki/Skyrim:Pickpocket#Free_Skill_Boosts)
+  - [3.5Gaining Skill XP](https://en.uesp.net/wiki/Skyrim:Pickpocket#Gaining_Skill_XP)
+- [4Achievements](https://en.uesp.net/wiki/Skyrim:Pickpocket#Achievements)
+- [5Notes](https://en.uesp.net/wiki/Skyrim:Pickpocket#Notes)
+- [6Bugs](https://en.uesp.net/wiki/Skyrim:Pickpocket#Bugs)
+
+## Skill Perks\[ [edit](https://en.uesp.net/w/index.php?title=Skyrim:Pickpocket&action=edit&section=1 "Edit section: Skill Perks")\]
+
+[![Pickpocket Perk Tree](https://images.uesp.net/6/68/SR-perktree-Pickpocket.jpg)](https://en.uesp.net/wiki/File:SR-perktree-Pickpocket.jpg "Pickpocket Perk Tree")
+
+[![Light Fingers](https://images.uesp.net/thumb/a/a1/Yellow_pog.png/12px-Yellow_pog.png)](https://en.uesp.net/wiki/File:Yellow_pog.png "Light Fingers")
+
+Light Fingers
+
+[![Night Thief](https://images.uesp.net/thumb/a/a1/Yellow_pog.png/12px-Yellow_pog.png)](https://en.uesp.net/wiki/File:Yellow_pog.png "Night Thief")
+
+Night Thief
+
+[![Cutpurse](https://images.uesp.net/thumb/a/a1/Yellow_pog.png/12px-Yellow_pog.png)](https://en.uesp.net/wiki/File:Yellow_pog.png "Cutpurse")
+
+Cutpurse
+
+[![Keymaster](https://images.uesp.net/thumb/a/a1/Yellow_pog.png/12px-Yellow_pog.png)](https://en.uesp.net/wiki/File:Yellow_pog.png "Keymaster")
+
+Keymaster
+
+[![Misdirection](https://images.uesp.net/thumb/a/a1/Yellow_pog.png/12px-Yellow_pog.png)](https://en.uesp.net/wiki/File:Yellow_pog.png "Misdirection")
+
+Misdirection
+
+[![Perfect Touch](https://images.uesp.net/thumb/a/a1/Yellow_pog.png/12px-Yellow_pog.png)](https://en.uesp.net/wiki/File:Yellow_pog.png "Perfect Touch")
+
+Perfect Touch
+
+[![Extra Pockets](https://images.uesp.net/thumb/a/a1/Yellow_pog.png/12px-Yellow_pog.png)](https://en.uesp.net/wiki/File:Yellow_pog.png "Extra Pockets")
+
+Extra Pockets
+
+[![Poisoned](https://images.uesp.net/thumb/a/a1/Yellow_pog.png/12px-Yellow_pog.png)](https://en.uesp.net/wiki/File:Yellow_pog.png "Poisoned")
+
+Poisoned
+
+Pickpocket Perk Tree
+
+| Perk | Rank | Description | [ID](https://en.uesp.net/wiki/Skyrim:Form_ID "Skyrim:Form ID") | Skill Req. | Perk Req. |
+| --- | --- | --- | --- | --- | --- |
+| _Light Fingers_ | 1 | Pickpocketing bonus of 20%. Item weight and value reduce pickpocketing odds. | 000be124 |  |  |
+| 2 | Pickpocketing bonus of 40%. Item weight and value reduce pickpocketing odds. | 00018e6a | 20 Pickpocket |  |
+| 3 | Pickpocketing bonus of 60%. Item weight and value reduce pickpocketing odds. | 00018e6b | 40 Pickpocket |  |
+| 4 | Pickpocketing bonus of 80%. Item weight and value reduce pickpocketing odds. | 00018e6c | 60 Pickpocket |  |
+| 5 | Pickpocketing bonus of 100%. Item weight and value reduce pickpocketing odds. | 00018e6d | 80 Pickpocket |  |
+| _Night Thief_ |  | +25% chance to pickpocket if the target is asleep. | 00058202 | 30 Pickpocket | Light Fingers |
+| _Cutpurse_ |  | Pickpocketing gold is 50% easier. | 00058204 | 40 Pickpocket | Night Thief |
+| _Keymaster_ |  | Pickpocketing keys almost always works. | 000d79a0 | 60 Pickpocket | Cutpurse |
+| _Misdirection_ |  | Can pickpocket equipped weapons. | 00058201 | 70 Pickpocket | Cutpurse |
+| _Perfect Touch_ |  | Can pickpocket equipped items. | 00058205 | 100 Pickpocket | Misdirection |
+| _Extra Pockets_ |  | Carrying capacity is increased by 100. | 00096590 | 50 Pickpocket | Night Thief |
+| _Poisoned_ |  | Silently harm enemies by placing poisons in their pockets. | 00105f28 | 40 Pickpocket | Night Thief |
+
+## Skill Usage\[ [edit](https://en.uesp.net/w/index.php?title=Skyrim:Pickpocket&action=edit&section=2 "Edit section: Skill Usage")\]
+
+If you are [sneaking](https://en.uesp.net/wiki/Skyrim:Sneak "Skyrim:Sneak") when you approach a person, you will be given the option of viewing the person's inventory. Simply viewing an inventory is not considered to be a [crime](https://en.uesp.net/wiki/Skyrim:Crime "Skyrim:Crime").
+
+Game Settings affecting Pickpocket:
+
+| fPickPocket... | Value |
+| --- | --- |
+| ActorSkillBase | 20 |
+| ActorSkillMult | 1 |
+| TargetSkillBase | 20 |
+| TargetSkillMult | -0.25 |
+| AmountMult | -0.1 |
+| WeightMult | -4 |
+| MaxChance | 90 |
+| MinChance | 0 |
+| Detected | 25 |
+
+Base\_chance\_formula = ( ActorSkillBase + Player\_skill ) × ActorSkillMult + ( TargetSkillBase + NPC\_skill ) × TargetSkillMult - Detected
+
+- **Base\_chance** = 15 + Player\_skill - ( NPC\_skill / 4 )
+- **Detected** = 25 (this penalty applies when the pickpocketer has been detected by the pickpocketee).
+- **Light\_Fingers** = 20 to 100 \[20 × rank in the perk, with rank from 0-5\]
+- **Night\_Thief** = 25
+- **Cutpurse** = 50
+
+Without the [Official Skyrim Patch](https://en.uesp.net/wiki/Skyrim:Patch "Skyrim:Patch"):
+
+- **[Effects\_mult](https://en.uesp.net/wiki/Skyrim:Fortify_Pickpocket "Skyrim:Fortify Pickpocket")** = Potion\_mult × ( Boots\_mult + Gloves\_mult )
+- **Stealing Gold or Single Item**: ( Base\_chance - Gold\_amount / 10 - 4 × Item\_weight + Sneak\_bonus ) × Effects\_mult + Light\_Fingers + Night\_Thief + (Cutpurse if Gold)
+
+  - Note that Gold has weight 0.
+
+With the [Official Skyrim Patch](https://en.uesp.net/wiki/Skyrim:Patch "Skyrim:Patch"):
+
+- **[Effects\_bonus](https://en.uesp.net/wiki/Skyrim:Fortify_Pickpocket "Skyrim:Fortify Pickpocket")** = Potion\_\_bonus + Boots\_\_bonus + Gloves\_\_bonus
+- **Stealing Gold or Single Item**: Base\_chance - Gold\_amount / 10 - 4 × Item\_weight + Sneak\_bonus + Effects\_bonus + Light\_Fingers + Night\_Thief + (Cutpurse if Gold)
+
+  - Note that Gold has weight 0.
+
+Applying maximum skill values for the PC, with the patch:
+
+- **[Effects\_bonus](https://en.uesp.net/wiki/Skyrim:Fortify_Pickpocket "Skyrim:Fortify Pickpocket")** = Potion\_\_bonus + Boots\_\_bonus + Gloves\_\_bonus
+- **Base\_chance** = 115 - ( NPC\_skill / 4 ) = 90 to 111.25, depending on target.
+- **Stealing Gold or Single Item**: Base\_chance - Gold\_amount / 10 - 4 × Item\_weight + 25 + Effects\_bonus + 100 + 25 + (50 if Gold) = 240 to 261.25 + (50 if Gold) + Effects\_bonus - 
+output.chunkIndex:
+0
+output.hasMore:
+true
+output.totalChunks:
+4
+output.image:
+https://images.uesp.net/0/09/SR-skill-Pickpocket.png
+[notice: fetch_page response has more content (chunk 1 of 4); this exporter does not retrieve missing chunks]
+
+metadata.state:
+done
+
+Fetched https://en.uesp.net/wiki/Skyrim:Followers
+[tool: fetch_page]
+metadata.toolCallId:
+tc_0ZPgdxQpFQvFcPhuq8b2BU
+metadata.state:
+output-available
+input.url:
+https://en.uesp.net/wiki/Skyrim:Followers
+input.chunkIndex:
+1
+output.status:
+success
+output.url:
+https://en.uesp.net/wiki/Skyrim:Followers
+output.title:
+Skyrim:Followers - UESP Wiki - The Unofficial Elder Scrolls Pages
+output.content:
+ However, it requires the Misdirection (for weapons) and Perfect Touch (for armor) perks to achieve this.
+
+Giving a non-essential follower any of your custom enchanted weapons or shields, letting them die, and then looting directly from their corpse is the only way to remove those enchantments on the given items. This only works with weapons and shields that you have enchanted yourself- it will not remove the enchantment on artifacts or generic enchanted gear found or bought.
+
+### Morality\[ [edit](https://en.uesp.net/w/index.php?title=Skyrim:Followers&action=edit&section=2 "Edit section: Morality")\]
+
+Morality determines whether or not an NPC will commit various crimes, and controls whether or not a follower will agree to do certain requested actions. There are four possible values for morality:
+
+- **0**: Any Crime. NPC is willing to commit any requested crime.
+- **1**: Violence Against Enemies. NPC is willing to commit violence against enemies, as well as property crimes. NPC is not willing to attack innocent people.
+- **2**: Property Crime Only. The only crimes the NPC will commit are property crimes (e.g., theft).
+- **3**: No Crime. NPC is not willing to commit any crimes. Followers with this morality will still not report crimes that they witness you committing (with the exception of crimes against them, such as stealing items they own).
+
+However, nearly all followers have a morality of either 0 or 3, the only exception being [Sven](https://en.uesp.net/wiki/Skyrim:Sven "Skyrim:Sven"), who has a morality of 2.
+
+If you ask a follower with sufficient morality to perform an illegal activity, you may be held responsible for the [crime](https://en.uesp.net/wiki/Skyrim:Crime "Skyrim:Crime"), and your bounty will increase accordingly. If you are [hidden](https://en.uesp.net/wiki/Skyrim:Sneak "Skyrim:Sneak"), most crimes you command your follower to commit will go unnoticed.
+
+If you ask a follower with a morality value of 3 to perform an illegal activity, they will refuse to do so, and may instead simply say things like _"Forget it. I don't do that kind of work."_
+
+Most followers will not interact in any way with you while you are trespassing (regardless of their morality); your follower will simply say, _"You're not supposed to be in here."_
+
+Almost all followers will not ride horses or sleep in owned beds (regardless of their morality); your follower will simply stay put and wait for your next order.
+
+## Follower Stats\[ [edit](https://en.uesp.net/w/index.php?title=Skyrim:Followers&action=edit&section=3 "Edit section: Follower Stats")\]
+
+A follower levels up according to your level, up to the follower's maximum level (which varies for each). Each follower, except [J'zargo](https://en.uesp.net/wiki/Skyrim:J%27zargo "Skyrim:J'zargo"), [Celann](https://en.uesp.net/wiki/Skyrim:Celann "Skyrim:Celann") [DG](https://en.uesp.net/wiki/Skyrim:Dawnguard "Skyrim:Dawnguard"), [Durak](https://en.uesp.net/wiki/Skyrim:Durak "Skyrim:Durak") [DG](https://en.uesp.net/wiki/Skyrim:Dawnguard "Skyrim:Dawnguard"), [Ingjard](https://en.uesp.net/wiki/Skyrim:Ingjard "Skyrim:Ingjard") [DG](https://en.uesp.net/wiki/Skyrim:Dawnguard "Skyrim:Dawnguard") and [Frea](https://en.uesp.net/wiki/Skyrim:Frea "Skyrim:Frea") [DB](https://en.uesp.net/wiki/Skyrim:Dragonborn "Skyrim:Dragonborn"), has a maximum level and a specific set of primary skills, which are dictated by their [class](https://en.uesp.net/wiki/Skyrim:Classes "Skyrim:Classes"). This leveling occurs regardless if they are actively following you.
+
+Prior to patch 1.6, a follower's skills, health, and other stats were set when they were first spawned (which is typically when you enter their starting cell, become a Thane, and so on) and would not increase as their level increased. Prior to the fixing of this failure of stats to update with patch 1.6, players could update a non-essential follower's stats so they would increase based on their current level by using the [Wabbajack](https://en.uesp.net/wiki/Skyrim:Wabbajack "Skyrim:Wabbajack") to polymorph them into another creature, after which their stats would update upon recovering their original form. Players of the PC version could also use certain console commands to fix any follower's inability to update their stats with each level the player gains.
+
+## Follower Death\[ [edit](https://en.uesp.net/w/index.php?title=Skyrim:Followers&action=edit&section=4 "Edit section: Follower Death")\]
+
+All permanent followers become [protected NPCs](https://en.uesp.net/wiki/Skyrim:Protected_NPCs "Skyrim:Protected NPCs") while they are actively following you. When your follower would die due to an enemy attack or a trap, they will be incapacitated for some time and begin to recover their [health](https://en.uesp.net/wiki/Skyrim:Health "Skyrim:Health"), just like essential NPCs; enemies will stop attacking or targeting them during this time. However, if they lose all their health again during this period, they will die for good. Thus, you should try to move the fight away from them, so that they are not hit by a stray arrow or area-effect spell. They can die from a damage-over-time effect that is stronger than their health recovery; most commonly those are caused by poisons.
+
+If you strike your follower dead, on the other hand, there is no recovery. Attack carefully when your follower is low on health. If your follower's death is caused by you, even accidentally, it will count as a murder on your [crimes list](https://en.uesp.net/wiki/Skyrim:Statistics#Crime "Skyrim:Statistics"). However, it is possible to mitigate damage to your follower with the [Companions Insight](https://en.uesp.net/wiki/Skyrim:Companion%27s_Insight "Skyrim:Companion's Insight") [DB](https://en.uesp.net/wiki/Skyrim:Dragonborn "Skyrim:Dragonborn") ability if you have read the Black Book _[The Winds of Change](https://en.uesp.net/wiki/Skyrim:Black_Book:_The_Winds_of_Change_(book) "Skyrim:Black Book: The Winds of Change (book)")_. Casting [Ash Shell](https://en.uesp.net/wiki/Skyrim:Ash_Shell "Skyrim:Ash Shell") [DB](https://en.uesp.net/wiki/Skyrim:Dragonborn "Skyrim:Dragonborn") on them works as well.
+
+Many temporary followers are "essential", so they cannot be killed, only incapacitated for a while. Non-essential ones will die immediately when struck down, just as ordinary NPCs. Seven permanent followers are essential as well: [Derkeethus](https://en.uesp.net/wiki/Skyrim:Derkeethus "Skyrim:Derkeethus") (due to a [bug](https://en.uesp.net/wiki/Skyrim:Derkeethus#Bugs "Skyrim:Derkeethus")), [Mjoll](https://en.uesp.net/wiki/Skyrim:Mjoll_the_Lioness "Skyrim:Mjoll the Lioness"), two [Dark Brotherhood Initiates](https://en.uesp.net/wiki/Skyrim:Dark_Brotherhood_Initiate "Skyrim:Dark Brotherhood Initiate"), [Cicero](https://en.uesp.net/wiki/Skyrim:Cicero "Skyrim:Cicero"), [Serana](https://en.uesp.net/wiki/Skyrim:Serana "Skyrim:Serana") [DG](https://en.uesp.net/wiki/Skyrim:Dawnguard "Skyrim:Dawnguard") and [Frea](https://en.uesp.net/wiki/Skyrim:Frea "Skyrim:Frea") [DB](https://en.uesp.net/wiki/Skyrim:Dragonborn "Skyrim:Dragonborn") are essential.
+
+It is also possible to heal damage and quickly return the follower into the fight by having traded to them some [standard healing potions](https://en.uesp.net/wiki/Skyrim:Potions "Skyrim:Potions") (e.g. Potion of Extreme Healing) but not potions you made by alchemy. They will consume the standard potion, heal, and quickly rejoin the battle. Otherwise you may have to wait until all enemies in the area are removed before they recover. You may also use a restoration spell like [Healing Hands](https://en.uesp.net/wiki/Skyrim:Spells#Healing_Hands "Skyrim:Spells"), [Heal Other](https://en.uesp.net/wiki/Skyrim:Spells#Heal_Other "Skyrim:Spells") or [Grand Healing](https://en.uesp.net/wiki/Skyrim:Spells#Grand_Healing "Skyrim:Spells") on your follower, which is beneficial to you as well since you will gain experience in Restoration. However, followers will not always drink healing potions if they hav
+output.chunkIndex:
+1
+output.hasMore:
+true
+output.totalChunks:
+23
+output.image:
+https://images.uesp.net/6/68/SR-npc-Lydia.jpg
+[notice: fetch_page response has more content (chunk 2 of 23); this exporter does not retrieve missing chunks]
+
+[reasoning]
+Let me continue. I have gathered substantial research. I need to find the specific UESP section on "Enchanted Follower Equipment" to verify which enchantments work on followers/NPCs, and the inventory reset mechanics. Let me fetch the relevant chunk. The Followers page has 23 chunks; the enchanted equipment section is in chunk 5.1. Let me grab a chunk further in. Actually, I already have good info from search results. But to be thorough on the "enchantments on NPCs/followers" question, let me get that specific section.
+
+Let me fetch a later chunk of the Followers page to get the Enchanted Follower Equipment section.
+metadata.state:
+done
+
+Let me pull the specific UESP section on enchanted follower equipment to nail down which enchantments actually take effect.
+metadata.state:
+done
+
+Fetched https://en.uesp.net/wiki/Skyrim:Followers
+[tool: fetch_page]
+metadata.toolCallId:
+tc_u2RtJyTE5HY5vzzmqaP8az
+metadata.state:
+output-available
+input.url:
+https://en.uesp.net/wiki/Skyrim:Followers
+input.chunkIndex:
+4
+output.status:
+success
+output.url:
+https://en.uesp.net/wiki/Skyrim:Followers
+output.title:
+Skyrim:Followers - UESP Wiki - The Unofficial Elder Scrolls Pages
+output.content:
+net/wiki/Skyrim:Followers#intnote_J.27zargo) | 0 |  | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) |  |
+| [Onmund](https://en.uesp.net/wiki/Skyrim:Onmund "Skyrim:Onmund") | A male Nord [Sorcerer](https://en.uesp.net/wiki/Skyrim:CombatSorcerer "Skyrim:CombatSorcerer"). | [Onmund's Request](https://en.uesp.net/wiki/Skyrim:Onmund%27s_Request "Skyrim:Onmund's Request") | **[Destruction](https://en.uesp.net/wiki/Skyrim:Destruction "Skyrim:Destruction")**, **[Illusion](https://en.uesp.net/wiki/Skyrim:Illusion "Skyrim:Illusion")**, [Heavy Armor](https://en.uesp.net/wiki/Skyrim:Heavy_Armor "Skyrim:Heavy Armor"), [One-handed](https://en.uesp.net/wiki/Skyrim:One-handed "Skyrim:One-handed") | 30 | 0 | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) |
+
+[†](https://en.uesp.net/wiki/Skyrim:Followers#note_J.27zargo)
+
+Version 1.0 of the [Unofficial Skyrim Patch](https://en.uesp.net/wiki/Skyrim:USKP "Skyrim:USKP") caps J'zargo's level at 30.
+
+### Companions Followers\[ [edit](https://en.uesp.net/w/index.php?title=Skyrim:Followers&action=edit&section=10 "Edit section: Companions Followers")\]
+
+All of these followers can be located at [Jorrvaskr](https://en.uesp.net/wiki/Skyrim:Jorrvaskr "Skyrim:Jorrvaskr"), the [Companions](https://en.uesp.net/wiki/Skyrim:Companions "Skyrim:Companions") faction headquarters in Whiterun. You must join the Companions and complete the quest line before they can be recruited as followers.
+
+| Name | Description | Primary Skills | Max Level | [Moral](https://en.uesp.net/wiki/Skyrim:Morality "Skyrim:Morality") | [Marry](https://en.uesp.net/wiki/Skyrim:Marriage "Skyrim:Marriage") | [Blades](https://en.uesp.net/wiki/Skyrim:Rebuilding_the_Blades "Skyrim:Rebuilding the Blades") | [Steward](https://en.uesp.net/wiki/Skyrim:Personal_Steward "Skyrim:Personal Steward")[HF](https://en.uesp.net/wiki/Skyrim:Hearthfire "Skyrim:Hearthfire") |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Aela the Huntress](https://en.uesp.net/wiki/Skyrim:Aela_the_Huntress "Skyrim:Aela the Huntress") | A female Nord [Thief](https://en.uesp.net/wiki/Skyrim:TrainerMarksmanExpert "Skyrim:TrainerMarksmanExpert") and expert [Archery](https://en.uesp.net/wiki/Skyrim:Archery "Skyrim:Archery") trainer. | **[Archery](https://en.uesp.net/wiki/Skyrim:Archery "Skyrim:Archery")**, **[Light Armor](https://en.uesp.net/wiki/Skyrim:Light_Armor "Skyrim:Light Armor")**, **[Sneak](https://en.uesp.net/wiki/Skyrim:Sneak "Skyrim:Sneak")**, [One-handed](https://en.uesp.net/wiki/Skyrim:One-handed "Skyrim:One-handed"), [Speech](https://en.uesp.net/wiki/Skyrim:Speech "Skyrim:Speech") | 50 | 3 | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) |
+| [Athis](https://en.uesp.net/wiki/Skyrim:Athis "Skyrim:Athis") | A male Dunmer [Warrior](https://en.uesp.net/wiki/Skyrim:TrainerOneHandedExpert "Skyrim:TrainerOneHandedExpert") (1H) and expert [One-handed](https://en.uesp.net/wiki/Skyrim:One-handed "Skyrim:One-handed") trainer. | **[Heavy Armor](https://en.uesp.net/wiki/Skyrim:Heavy_Armor "Skyrim:Heavy Armor")**, **[One-handed](https://en.uesp.net/wiki/Skyrim:One-handed "Skyrim:One-handed")**, [Archery](https://en.uesp.net/wiki/Skyrim:Archery "Skyrim:Archery"), [Block](https://en.uesp.net/wiki/Skyrim:Block "Skyrim:Block") | 25 | 3 | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) |  |
+| [Farkas](https://en.uesp.net/wiki/Skyrim:Farkas "Skyrim:Farkas") | A male Nord of the [Blacksmith](https://en.uesp.net/wiki/Skyrim:TrainerHeavyArmorMaster "Skyrim:TrainerHeavyArmorMaster") class, and master [Heavy Armor](https://en.uesp.net/wiki/Skyrim:Heavy_Armor "Skyrim:Heavy Armor") trainer. | **[Smithing](https://en.uesp.net/wiki/Skyrim:Smithing "Skyrim:Smithing")**, **[Speech](https://en.uesp.net/wiki/Skyrim:Speech "Skyrim:Speech")**, [One-handed](https://en.uesp.net/wiki/Skyrim:One-handed "Skyrim:One-handed"), [Pickpocket](https://en.uesp.net/wiki/Skyrim:Pickpocket "Skyrim:Pickpocket") | 50 | 3 | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) |  |
+| [Njada Stonearm](https://en.uesp.net/wiki/Skyrim:Njada_Stonearm "Skyrim:Njada Stonearm") | A female Nord [Warrior](https://en.uesp.net/wiki/Skyrim:TrainerBlockExpert "Skyrim:TrainerBlockExpert") (1H) and expert [Block](https://en.uesp.net/wiki/Skyrim:Block "Skyrim:Block") trainer. | **[Block](https://en.uesp.net/wiki/Skyrim:Block "Skyrim:Block")**, **[One-handed](https://en.uesp.net/wiki/Skyrim:One-handed "Skyrim:One-handed")**, **[Speech](https://en.uesp.net/wiki/Skyrim:Speech "Skyrim:Speech")**, [Pickpocket](https://en.uesp.net/wiki/Skyrim:Pickpocket "Skyrim:Pickpocket") | 25 | 3 | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) |
+| [Ria](https://en.uesp.net/wiki/Skyrim:Ria "Skyrim:Ria") | A female Imperial [Warrior](https://en.uesp.net/wiki/Skyrim:CombatWarrior1H "Skyrim:CombatWarrior1H") (1H). | **[Heavy Armor](https://en.uesp.net/wiki/Skyrim:Heavy_Armor "Skyrim:Heavy Armor")**, **[One-handed](https://en.uesp.net/wiki/Skyrim:One-handed "Skyrim:One-handed")**, [Archery](https://en.uesp.net/wiki/Skyrim:Archery "Skyrim:Archery"), [Block](https://en.uesp.net/wiki/Skyrim:Block "Skyrim:Block") | 25 | 3 | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) |
+| [Torvar](https://en.uesp.net/wiki/Skyrim:Torvar "Skyrim:Torvar") | A male Nord [Warrior](https://en.uesp.net/wiki/Skyrim:CombatWarrior1H "Skyrim:CombatWarrior1H") (1H). | **[Heavy Armor](https://en.uesp.net/wiki/Skyrim:Heavy_Armor "Skyrim:Heavy Armor")**, **[One-handed](https://en.uesp.net/wiki/Skyrim:One-handed "Skyrim:One-handed")**, [Archery](https://en.uesp.net/wiki/Skyrim:Archery "Skyrim:Archery"), [Block](https://en.uesp.net/wiki/Skyrim:Block "Skyrim:Block") | 25 | 3 | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) |  |
+| [Vilkas](https://en.uesp.net/wiki/Skyrim:Vilkas "Skyrim:Vilkas") | A male Nord [Warrior](https://en.uesp.net/wiki/Skyrim:TrainerTwoHandedMaster "Skyrim:TrainerTwoHandedMaster") (2H) and master [Two-handed](https://en.uesp.net/wiki/Skyrim:Two-handed "Skyrim:Two-handed") trainer. | **[Heavy Armor](https://en.uesp.net/wiki/Skyrim:Heavy_Armor "Skyrim:Heavy Armor")**, **[Two-handed](https://en.uesp.net/wiki/Skyrim:Two-handed "Skyrim:Two-handed")**, [Archery](https://en.uesp.net/wiki/Skyrim:Archery "Skyrim:Archery"), [Block](https://en.uesp.net/wiki/Skyrim:Block "Skyrim:Block") | 50 | 3 | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) | Yes![☑](https://images.uesp.net/4/4d/Green_Tick.svg) |
+
+### Dark Brotherhood Followers\[ [edit](https://en.uesp.net/w/index.php?title=Skyrim:Followers&action=edit&section=11 "Edit section: Dark Brotherhood Followers")\]
+
+Complete all the quests for the [Dark Brotherhood](https://en.uesp.net/wiki/Skyrim:Dark_Brotherhood "Skyrim:Dark Brotherhood") to allow these followers to join you. Cicero must be spared in [The Cure for Madness](https://en.uesp.net/wiki/Skyrim:The_Cure_for_Madness "Skyrim:The Cure for Madness") if you want him as a companion. All of these followers can be located at [Dawnstar Sanctuary](https://en.uesp.net/wiki/Skyrim:Dawnstar_Sanctuary "Skyrim:Dawnstar Sanctuary"), the new Dark Brotherhood faction headquarters north of Dawnstar.
+
+- None of these followers will be available if you finish [Destroy the Dark Brotherhood!](https://en.uesp.net/wiki/Skyrim:Destroy_the_Dark_Brotherhood! "Skyrim:Destroy the Dark Brotherhood!") instead, as the organization will 
+output.chunkIndex:
+4
+output.hasMore:
+true
+output.totalChunks:
+23
+output.image:
+https://images.uesp.net/6/68/SR-npc-Lydia.jpg
+[notice: fetch_page response has more content (chunk 5 of 23); this exporter does not retrieve missing chunks]
+
+[reasoning]
+I already have the key UESP quote from search result id=4 (the Followers Enchanted Follower Equipment section), which is authoritative enough. I have enough material. Let me now synthesize the research into a clear, well-structured answer addressing the user's three questions:
+
+1. The idea of stealing NPC's things, enchanting, and putting back in their pockets.
+2. What about putting additional accessories they didn't wear before.
+
+Key findings to present:
+
+**Part 1: Steal → Enchant → Reverse-pickpocket back (the "upgrade" trick)**
+
+- This is a well-known strategy. Per UESP and Reddit, NPCs have a "default outfit" coded into them. 
+- For regular NPCs (non-followers): If you steal their clothes, enchant them, and reverse-pickpocket them back, there's a key behavior: the equipment won't reset because it's tagged as their equipment / they own it. (Reddit user quote: "if you got perfect touch and take away something like their boots or clothes you can enchant it and put it back into their inventory it works like dead thralls the equipment wont reset because it's tagged as their equipment as in they own it.")
+- BUT there's a caveat: NPCs don't automatically equip items just because they're in their inventory. They wear what's coded. However, the Reddit MMA champion example shows: you can steal their weapon and replace with a dragonbone warhammer, and when vampires attack, NPCs use the weapons in their inventory. Weapons are equippable automatically.
+- Actually the nuance: NPCs equip weapons from inventory (the best weapon). For armor/clothing, NPCs only wear their default outfit — they won't auto-equip armor you give them unless follower.
+- The "enchanting their stuff and putting back" works best for weapons (they'll use the best weapon) and for followers. For regular NPCs' clothing, the clothing they already wear — if you re-enchant and re-plant it onto them, since they already wear that slot, the enchantment on the (now owned) item can take effect. Per the Reddit MMA post: "enchanted the clothing of every unarmored NPC to give them more health, stamina, and resistance." So that did work — because the clothing is already equipped by them; re-enchanting their own clothes and giving it back makes them wear it (they own it) with the new enchant.
+- Important subtlety from UESP Followers page about which enchantments work: for followers, only certain enchantments actually apply: Fortify Health, Fortify Health Regen (only out of combat), and carry weight checks when you open inventory. Fortify <combat skill> does NOT increase their damage. This is the followers case. For regular NPCs it's even more restricted.
+
+**Part 2: Putting additional accessories they didn't wear before**
+
+- This is the "plant accessories" idea. Accessory slots in vanilla Skyrim: 
+  - Ring (1 slot, can only wear 1 ring in vanilla)
+  - Amulet/necklace (1 slot)
+  - Circlet (head slot, shares with helmets/hoods — circlets occupy "circlet" slot separate from "hair" so you can wear a circlet + a hood that only occupies hair slot; but most helmets occupy both)
+  - That's it in vanilla. Armor slots: head, chest, hands, feet. So total gear slots vanilla = helmet, chest, gauntlets, boots, 1 ring, 1 amulet/circlet.
+- Will NPCs equip planted accessories? 
+  - For REGULAR NPCs: No — they only wear their default outfit. They will NOT equip a ring/amulet/circlet you give them. (UESP Pickpocket talk: "NPCs have what they wear coded into them, so if you remove whatever armor they 'like' they'll simply wear nothing rather than equip the armor you give them.") Jewelry is part of the default outfit; adding extra jewelry they don't "like" won't be worn.
+  - For FOLLOWERS: They DO equip accessories — rings, necklaces, circlets, when following. Followers will equip jewelry in empty slots. So if a follower has no ring, a planted ring will be worn. But vanilla only allows 1 ring and 1 amulet.
+  - The Reddit "Resilient Follower Jewelry" mod notes: "The NPC wearer does not technically have to be a follower. If you can give it to them (trade, reverse pickpocket, etc.) so that they will equip it, that is all that is required." — confirms equip is the gate, not follower status necessarily.
+  - Do the enchantments on planted jewelry actually do anything for NPCs? For followers, only Fortify Health and Health Regen reliably help. For non-follower NPCs, even less — basically the game doesn't process most apparel enchantments for them, and since they won't equip the jewelry anyway, it's moot.
+- So the answer to "additional accessories they didn't wear before": 
+  - For ordinary townsfolk, planted accessories just sit in their inventory and are never worn (unless you mod or use console equipitem). 
+  - For followers, they'll wear newly-planted rings/amulets/circlets in empty slots, and a select few enchantments (Health, Health Regen) actually function.
+  - On console/vanilla there's no "second ring" slot — only one ring, one amulet. Mods like Unlimited Rings & Amulets, Immersive Jewelry, Toggle Default Outfit Spell enable multi-accessory and forcing equip.
+
+**Mechanics / prerequisites:**
+- Reverse pickpocketing = while sneaking, view inventory, drag item from your inventory into theirs. Viewing is not a crime; planting is not a crime (unless caught failing? Actually planting isn't a crime, but failing a pickpocket raises bounty).
+- To steal equipped items you need Misdirection (weapons, 70) and Perfect Touch (any equipped, 100).
+- Pickpocket success capped at 90%. Fortify Pickpocket enchantments/potions only raise gold steal odds and actually LOWER item steal odds (bug on some versions). Sleeping (+Night Thief) and paralyze (100%) help.
+- Reverse-pickpocketing stolen items onto someone and killing them removes stolen flag.
+
+**Inventory persistence:**
+- Non-respawning NPCs keep given items forever; respawning NPCs (and shop merchants' special containers) lose them.
+- Items can be lost on cell reset / quest scripts.
+
+**Crafting the enchant stronger:**
+- Use Fortify Enchanting potions + Ahzidal's relics / Seeker of Sorcery to boost magnitude.
+- Fortify Health on armor/ring/necklace. The "MMA" player enchanted clothing with Health/Stamina/Resist, tempered armor to cap.
+
+Let me also address the fun exploit angle the user implied: the "poison in pocket" (Poisoned perk) kills without bounty; the "fire damage on self" hat makes NPCs burn; the "depleted destruction staff" makes them fist-fight.
+
+Now I'll write a comprehensive but readable answer. I should cite sources where I used them. I'll present it as a clean research write-up. No need for a file unless asked; but it might be nice to save a research note. Actually, the user asked to "research about the idea." A well-structured answer is the deliverable. I could also write it to a file. Let me give the answer directly in chat, well-organized, and optionally save a markdown file. Given it's a research request, I'll provide the answer and offer to save it. I'll just provide a thorough response.
+
+Let me make sure about the "enchant and put back — equipment won't reset because tagged as their equipment" — that's the central mechanism that makes the trick work for regular NPCs (their own clothes re-planted keep enchantments). Good.
+
+Let me also be precise: For regular NPCs, do re-enchanted clothes that you give back actually show/worn and apply? The MMA Reddit post is the primary evidence that it works for survivability buffs. But does Skyrim apply apparel enchantments to non-follower NPCs? Honestly the engine does apply enchantments to any actor wearing enchanted gear, but NPCs won't wear it unless it's their default. The trick (re-plant their own clothes) keeps it as their default-equipped item, so it stays worn and the enchant applies. That's the clever bit.
+
+Now, the additional accessories (rings/amulets) for regular NPCs: they have a default outfit that may or may not include a ring/amulet. If you plant an EXTRA ring when they already wear one, or a ring when they wear none but it's not in their default — they won't auto-equip it. So the "new accessory they didn't wear before" generally won't be worn by regular NPCs.
+
+For followers: they evaluate best item per slot. If the slot is empty in their default, a planted ring/amulet/circlet fills it. So yes for followers.
+
+I'll structure the response:
+
+1. Summary of the core mechanic
+2. Steal → enchant → return (the upgrade trick): how it works, what's needed, what works
+3. Planting extra accessories they never wore: vanilla slots, regular NPC vs follower, which enchantments apply
+4. Gotchas / bugs / persistence
+5. Fun variations / exploits
+6. Mods to make it actually work on everyone
+
+Citations: I'll cite UESP Pickpocket, UESP Followers, the Reddit threads, GameFAQs, Nexus mod. Use the [n](url) format? The instructions say cite with result id and url. I have result ids from searches. But these are search results, not all fetched. I'll cite the key ones. Let me cite:
+- UESP Pickpocket: https://en.uesp.net/wiki/Skyrim:Pickpocket
+- UESP Followers: https://en.uesp.net/wiki/Skyrim:Followers
+- Reddit upgrade NPCs: https://www.reddit.com/r/skyrim/comments/4a341d/...
+- GameFAQs reverse pickpocket gear
+- UESP Pickpocket talk (outfit coded)
+- Nexus Toggle Default Outfit Spell
+- Steam Unlimited Rings
+
+I'll include a short citation list at the end. Good.
+
+Let me write it
+metadata.state:
+done
+
+Here's the research consolidated. The short version: **the "steal → enchant → re-plant" trick is real and is a beloved pastime**, but the "plant brand-new accessories they never wore" part runs straight into Skyrim's outfit system, which only works the way you want for *followers* (or with mods/console).
+
+---
+
+## 1. The core trick: steal, enchant, put back
+
+**It works, and here's the key mechanism.** When you use Perfect Touch (100 Pickpocket) to lift an NPC's own clothes/boots, enchant them at an Arcane Enchanter, and reverse-pickpocket them back, the item is now **tagged as their equipment / something they "own."** Because it's their own equipped gear rather than a foreign drop, it doesn't get wiped when the cell resets — it stays on them with the new enchantment. One player documented doing exactly this town-wide:
+
+> "if you got perfect touch and take away something like their boots or clothes you can enchant it and put it back into their inventory it works like dead thralls the equipment wont reset because it's tagged as their equipment as in they own it" [Reddit](https://www.reddit.com/r/skyrim/comments/hjtxvk/a_question_about_reverse_pickpocketing_weapons/)
+
+And the full "MMA champion Whiterun" build is a famous example — re-enchanting every unarmored NPC's clothing with Health/Stamina/Resist and giving armored NPCs tempered, enchanted armor so they survive vampire attacks [Reddit](https://www.reddit.com/r/skyrim/comments/4a341d/has_anyone_ever_tried_upgrading_town_npcs_with/).
+
+**What actually gets used:**
+- **Weapons:** NPCs always auto-equip the *best weapon* in their inventory. So stealing their dagger and planting a tempered Dragonbone Warhammer (or a depleted Destruction staff to force fist-fighting) reliably changes their behavior [Reddit](https://www.reddit.com/r/skyrim/comments/4a341d/has_anyone_ever_tried_upgrading_town_npcs_with/).
+- **Their own clothes/armor (re-enchanted):** Because they already "wear" that slot, the new enchant applies and persists. This is the sweet spot for buffing regular townsfolk.
+- **Armor you *give* them that they didn't own:** Regular NPCs **won't** auto-equip it. They have a *default outfit* hard-coded; remove a piece and they'll go naked rather than put on your gift [UESP Pickpocket talk](https://en.uesp.net/wiki/Skyrim_talk:Pickpocket).
+
+**Enchantment strength:** Boost magnitude with Fortify Enchanting potions plus Ahzidal's Relics / Seeker of Sorcery (Dragonborn). Fortify Health, Resistances, and Stamina on clothing/rings are the go-to buffs.
+
+**Prereqs & limits (per UESP):**
+- Stealing equipped gear needs **Misdirection** (weapons, 70) and **Perfect Touch** (anything, 100) [UESP Pickpocket](https://en.uesp.net/wiki/Skyrim:Pickpocket).
+- Pickpocket success is **capped at 90%**; Fortify Pickpocket gear/potions *raise* gold-steal odds but *lower* item-steal odds on unpatched versions — sleeping (Night Thief) and **paralysis** (100% pickpocket) are the reliable methods [UESP Pickpocket](https://en.uesp.net/wiki/Skyrim:Pickpocket).
+- Reverse-pickpocketing a *stolen* item onto someone and killing them **clears the stolen flag** [Arqade](https://gaming.stackexchange.com/questions/267530/in-skyrim-what-is-the-point-of-placing-items-into-other-peoples-inventories-r).
+
+---
+
+## 2. Planting *additional* accessories they never wore
+
+This is where vanilla Skyrim pushes back.
+
+**Vanilla accessory slots are limited:**
+| Slot | Vanilla limit |
+|---|---|
+| Head (helmet/hood) | 1 |
+| Chest | 1 |
+| Hands (gauntlets) | 1 |
+| Feet (boots) | 1 |
+| Ring | **1 only** |
+| Amulet/Necklace | **1 only** |
+| Circlet | shares the "circlet" slot with helmets; can stack with a hood that only occupies the "hair" slot |
+
+So in pure vanilla there is **no second-ring or second-amulet slot** — only one of each [Reddit slots](https://www.reddit.com/r/skyrim/comments/3yvfjx/full_list_of_armour_slots/).
+
+**Will a regular NPC wear a planted ring/amulet/circlet?** Usually **no.** NPCs only render and "own" the items in their default outfit. A ring you slip into their pocket just sits in inventory and is never equipped — same rule as armor [UESP Pickpocket talk](https://en.uesp.net/wiki/Skyrim_talk:Pickpocket). *Exception:* one-off quest followers like Maurice Jondrelle will wear anything you reverse-pickpocket, including jewelry [GameFAQs](https://gamefaqs.gamespot.com/boards/615803-the-elder-scrolls-v-skyrim/62050547).
+
+**Will a follower wear planted accessories?** **Yes** — but only in *empty* slots, and only while following. Followers evaluate the best item per slot, so a planted ring fills an empty ring slot, and they'll put on a circlet/amulet they didn't start with [UESP Followers](https://en.uesp.net/wiki/Skyrim:Followers). One jewelry mod explicitly notes the wearer "does not technically have to be a follower… if you can give it to them so that they will equip it, that is all that is required" [Nexus — Resilient Follower Jewelry](https://www.nexusmods.com/skyrimspecialedition/mods/2997).
+
+**Do the enchantments on planted accessories even do anything?** For followers, the engine only reliably honors a *few* apparel enchantments:
+- **Fortify Health** ✅
+- **Fortify Health Regeneration** ✅ (only out of combat / recovery)
+- **Carry Weight** — only checked when you open their inventory (then the boost vanishes once you add anything)
+- **Fortify <combat skill>** ❌ does *not* raise their damage; most other skill enchantments are ignored [UESP Followers](https://en.uesp.net/wiki/Skyrim:Followers).
+
+For ordinary NPCs it's moot, since they won't equip the jewelry in the first place.
+
+---
+
+## 3. Persistence & gotchas
+- **Non-respawning** NPCs keep planted/given items (and re-enchanted own gear) **forever**; **respawning** NPCs and merchant "containers" eventually strip them [Arqade](https://gaming.stackexchange.com/questions/329878/can-you-store-items-in-npc-inventory).
+- A failed pickpocket locks you out of that NPC for **2 days** and can trigger a bounty/thugs.
+- Essential NPCs and those with unobtainable clothing show **0%** on certain equipped items regardless of perks [UESP Pickpocket talk](https://en.uesp.net/wiki/Skyrim_talk:Pickpocket).
+
+---
+
+## 4. Fun variations people actually do
+- **Poison-in-pocket kill** (needs *Poisoned* perk): planting a paralysis/damage poison is **not a crime** even in plain sight — silent assassinations with no bounty [Arqade](https://gaming.stackexchange.com/questions/267530/in-skyrim-what-is-the-point-of-placing-items-into-other-peoples-inventories-r).
+- **Self-damage hat / ring:** enchant clothing with Fire/Shock "on self," plant it, and watch them burn while going about their day (Oblivion-style).
+- **Depleted Destruction staff** planted on everyone → they fight with fists and never flee for a weapon.
+- **Ring of Disrobing** (Saints & Seducers CC): reverse-pickpocket it onto a target to instantly unequip all their armor — handy before re-dressing them [Reddit](https://www.reddit.com/r/skyrim/comments/zccp8k/umm_what_is_this_for/).
+
+---
+
+## 5. Making "accessorize everyone" actually work
+- **Toggle Default Outfit Spell** (Nexus): disables the regenerating default outfit so any gear you force onto/plant on an NPC *persists and equips* — the cleanest vanilla-style fix for the "they won't wear it" problem [Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/170053).
+- **Unlimited Rings & Amulets** / **Immersive Jewelry**: add the extra ring/amulet slots that vanilla forbids [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1679892669).
+- **Console** (`equipitem <RefID> 1`): the brute-force way to permanently dress any NPC — but it reverts on cell reload unless the default outfit is also dealt with.
+
+---
+
+**Bottom line for your idea:** Stealing their own gear, enchanting it, and re-planting it is the *reliable* buff route for any NPC. Planting **new** accessories they never wore only sticks on **followers** (in empty slots, with Health/Regen enchantments actually mattering) or via a mod/console. Want me to turn this into a step-by-step "build a tank town" guide, or save it as a markdown file?
+metadata.state:
+done
+
+------------------------------------------------------------
+Message  : 3
+Speaker  : user
+------------------------------------------------------------
+Yes, make guide (but not as text file. Just here, as your next answer)
+
+------------------------------------------------------------
+Message  : 4
+Speaker  : assistant
+Time     : 2026-12-06 16:45:55 (UTC+03:00)
+------------------------------------------------------------
+[reasoning]
+The user wants a step-by-step "build a tank town" guide as my next answer (in chat, not a file). Let me compile the research I've gathered into a practical guide.
+
+I should present it clearly in the chat. Let me write a comprehensive but readable guide based on the research.
+
+Key points to include:
+- Prerequisites (perks, skills)
+- The core technique (steal own gear → enchant → replant)
+- The "tank" build (enchantments to use)
+- Optional: followers and planted accessories
+- Mods/console for full access
+- Gotchas
+
+Let me write it as a clean, structured guide. I don't need more tool calls—I have enough info. Let me just answer.
+metadata.state:
+done
+
+# Guide: "Tank Town" — Buffing NPCs by Stealing, Enchanting & Re-Planting Their Gear
+
+A practical, in-game walkthrough built from how the trick actually behaves. Do this on a **saved game** first — some steps are irreversible-ish (killing for stolen-flag clears, failed pickpockets lock you out 2 days).
+
+---
+
+## Phase 0 — What you need before you start
+
+**Skill & perks (Pickpocket tree):**
+- **Perfect Touch** (100 Pickpocket) — lets you lift *equipped* items (their clothes/boots). This is the linchpin.
+- **Misdirection** (70) — lift their equipped *weapon* too (optional for the weapon-swap variant).
+- **Light Fingers** ranks, **Night Thief**, **Cutpurse** — raise success odds.
+- **Poisoned** (optional) — plant paralysis/damage poisons for silent, non-criminal kills.
+
+**Enchanting side:**
+- An **Arcane Enchanter**.
+- **Enchanter** / **Insightful Enchanter** / **Corpus Enchanter** perks for stronger magnitudes.
+- **Fortify Enchanting** potions + **Ahzidal's Relics** (Dragonborn) + **Seeker of Sorcery** for max-power enchantments.
+- A stock of **Grand Soul Gems** (filled).
+
+**Success-rate tips:**
+- Pickpocket odds cap at **90%**; wearing Fortify Pickpocket gear *lowers* item-plant odds on unpatched versions, so for planting heavy items rely on **sleeping targets (Night Thief)** or **paralysis** (100% pickpocket while they're "corpse-looting").
+
+---
+
+## Phase 1 — The core "tag it as theirs" technique
+
+This is the reliable route for **any** NPC (townsfolk, merchants, guards):
+
+1. **Sneak** up and open their pocket. With Perfect Touch, take **one piece they're actually wearing** — e.g. their boots, or their tunic. (Don't take everything; leave at least one piece or some NPCs regenerate a fresh default set.)
+2. **Enchant it** at the Arcane Enchanter with your tank enchantments (see Phase 2).
+3. **Reverse-pickpocket it back** into their inventory while hidden.
+4. Because the item is now *their own equipped gear that they "own,"* it **persists through cell resets** — it won't vanish like a random dropped gift would.
+
+> Why this beats "giving them new armor": NPCs have a hard-coded **default outfit**. Remove it and they go naked rather than equip your gift. But re-planting *their own* slot with an upgraded version sidesteps that entirely.
+
+For **weapons**, you don't even need their item — NPCs auto-equip the best weapon in inventory. Steal their dagger, plant a tempered **Dragonbone Warhammer** (or a **depleted Destruction staff** to force fist-fighting so they never flee for a weapon).
+
+---
+
+## Phase 2 — The "tank" enchantment loadout
+
+Aim these on the gear you re-plant:
+
+| Enchant (on gear) | Why it tanks them up |
+|---|---|
+| **Fortify Health** | More HP to absorb dragon/vampire hits. Stack on armor + ring. |
+| **Resist Fire / Frost / Shock / Magic** | Vampires & dragons lean elemental — resistances keep civilians alive. |
+| **Fortify Stamina** | Less likely to get staggered / exhausted in a brawl. |
+| **Fortify Health Regen** | Slow self-healing between hits (works on the wearer). |
+| **Fortify Unarmed** (on gauntlets — e.g. Ulfberth War-Bear, Jon Battleborn) | Turns pacifist shopkeepers into brawlers. |
+
+**Weapon variant:** plant a weapon with **Absorb Health** so they heal while fighting.
+
+**Pro move:** also slip **300+ healing/Resist Shock potions** into their pocket — NPCs *use* potions from inventory, auto-topping their HP.
+
+**Optional OP loop:** if you've done the Restoration potion-fortify-enchanting loop, push magnitudes absurdly high (one player effectively gave NPCs "1M health" clothing).
+
+---
+
+## Phase 3 — Adding accessories they *never* wore
+
+Vanilla reality check:
+- A regular NPC **will not equip** a planted ring/amulet/circlet — it just sits in their pocket.
+- A **follower** *will* equip accessories you give them **in empty slots, while following you** — and **Fortify Health** / **Health Regen** enchantments on that jewelry actually take effect for them (most other skill enchants don't).
+- Vanilla allows only **1 ring + 1 amulet/necklace**; no second slot exists without mods.
+
+So for "new accessories on ordinary townsfolk," you need one of:
+- **Toggle Default Outfit Spell** (mod) — disables the regenerating outfit so forced/planted gear equips and persists.
+- **Unlimited Rings & Amulets** / **Immersive Jewelry** (mods) — add the extra slots.
+- **Console**: `equipitem <RefID> 1` to permanently dress any NPC (reverts on cell reload unless default outfit is also handled).
+
+---
+
+## Phase 4 — Make it stick (persistence rules)
+
+- **Non-respawning NPCs** (most named townsfolk) keep your upgrades **forever**.
+- **Respawning NPCs** (bandits, some guards, Dark Brotherhood initiates) eventually strip items — re-do periodically.
+- **Merchants'** "inventory" is a special container that resets; don't rely on them.
+- **Failed pickpocket** → 2-day lockout + possible bounty/thugs. Save first.
+- **Stolen-flag trick:** reverse-pickpocket a stolen item onto someone, kill them → it's no longer "stolen" when looted. Useful if you're laundering enchanted gear.
+
+---
+
+## Phase 5 — Fun extensions
+
+- **Self-damage hat:** enchant clothing with Fire/Shock "on self," plant it → they burn while shopping. Pure comedy.
+- **Ring of Disrobing** (Saints & Seducers CC): reverse-pickpocket onto a target to instantly strip their armor before re-dressing them.
+- **Poison pocket (needs Poisoned perk):** plant a paralysis or damage poison — counts as **non-criminal** even in public, enabling silent kills with no bounty.
+- **The "MMA Whiterun" endgame:** every NPC gets a tempered warhammer + enchanted clothing → vampires get mobbed by angry villagers on sight.
+
+---
+
+### TL;DR flow
+Max Pickpocket → **Perfect Touch** → lift their worn gear → enchant for Health/Resist/Stamina → replant hidden → it persists as "theirs." Weapons: just plant the best. New accessories on regular NPCs: only via mod/console; on followers it works in empty slots with Health/Regen actually mattering. Save often, paralyze for guaranteed picks, keep one default piece on them so they don't regenerate.
+
+Want me to tailor this to a specific build — e.g. *"make every Whiterun NPC survive a vampire raid"* with exact enchant levels and soul-gem math?
+metadata.state:
+done

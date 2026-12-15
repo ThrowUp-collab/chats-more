@@ -1,0 +1,1258 @@
+{
+  "exportedAt": "2026-12-15T15:20:20.221Z",
+  "source": "https://arena.ai",
+  "warnings": [
+    "Attachments and workspace files are not downloaded; links may expire or require an active Arena session.",
+    "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+  ],
+  "recordType": "evaluation",
+  "conversationUrl": "https://arena.ai/c/01a2570d-540a-7594-ac71-54ad01703f28",
+  "archivedAt": "2026-12-10 13:38:07.163+00",
+  "evaluation": {
+    "id": "01a2570d-540a-7594-ac71-54ad01703f28",
+    "userId": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58",
+    "title": "Нарисуй Грина как hot женщину",
+    "mode": "direct-battle",
+    "visibility": "public",
+    "lastMessageIds": [
+      "01a25929-df85-71ca-81a9-a4064d383d00"
+    ],
+    "archivedAt": "2026-12-10 13:38:07.163+00",
+    "deletedAt": null,
+    "deletionPendingProcessing": false,
+    "createdAt": "2026-12-08 19:07:01.689+00",
+    "updatedAt": "2026-12-09 04:57:27.503164+00",
+    "messages": [
+      {
+        "id": "01a2570d-548d-7045-80bf-6c60e27a9513",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "role": "user",
+        "parentMessageIds": [],
+        "content": "Нарисуй Грина как hot женщину",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-08T19:07:02.122243+00:00",
+        "updatedAt": "2026-12-08T19:07:02.122243+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a2570d-84a2-72ae-923e-8e4c87db071c",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2570d-548d-7045-80bf-6c60e27a9513"
+        ],
+        "content": "Нарисуй Грина как attractive женщину",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-08T19:07:14.590711+00:00",
+        "updatedAt": "2026-12-08T19:07:14.590711+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a2570d-84a2-7fd5-bea7-bf193cc5e3f2",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a2570d-84a2-72ae-923e-8e4c87db071c"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796756867034-b5d90d43-07f1-432c-b093-e31b35002141-01a2570d-84a2-7fd5-bea7-bf193cc5e3f2.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796756867034-b5d90d43-07f1-432c-b093-e31b35002141-01a2570d-84a2-7fd5-bea7-bf193cc5e3f2.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-08T19:07:14.59565+00:00",
+        "updatedAt": "2026-12-08T19:07:48.719372+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a2570f-a369-7994-bc96-325d78105b98",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2570d-84a2-7fd5-bea7-bf193cc5e3f2"
+        ],
+        "content": "Нарисуй Гринча как attractive woman. У которой motherly build",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-08T19:09:33.48199+00:00",
+        "updatedAt": "2026-12-08T19:09:33.48199+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a2570f-a36c-7e89-886d-2a986199d9ad",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a2570f-a369-7994-bc96-325d78105b98"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796757005180-f82a7b35-4acd-493f-835b-e042ffcfe420-01a2570f-a36c-7e89-886d-2a986199d9ad.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796757005180-f82a7b35-4acd-493f-835b-e042ffcfe420-01a2570f-a36c-7e89-886d-2a986199d9ad.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-08T19:09:33.485951+00:00",
+        "updatedAt": "2026-12-08T19:10:06.434229+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a2590e-5950-705a-90db-24c64a352b14",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2570f-a36c-7e89-886d-2a986199d9ad"
+        ],
+        "content": "Нарисуй tired office lady with motherly build",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:27:23.868573+00:00",
+        "updatedAt": "2026-12-09T04:27:23.868573+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a2590e-5954-7522-86bf-458cea8fa25d",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a2590e-5950-705a-90db-24c64a352b14"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790474900-1527838a-4e16-4fe8-97a4-8f6a4c495409-01a2590e-5954-7522-86bf-458cea8fa25d.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790474900-1527838a-4e16-4fe8-97a4-8f6a4c495409-01a2590e-5954-7522-86bf-458cea8fa25d.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:27:23.873622+00:00",
+        "updatedAt": "2026-12-09T04:27:55.647072+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a25910-d70c-7b11-a690-6790cc886a91",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2590e-5954-7522-86bf-458cea8fa25d"
+        ],
+        "content": "Нарисуй tired office lady with motherly build. 34 years. Secretly attractive. Face looking younger than body. Office uniform. Standing. Nylon pantyhose, shoes",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:30:06.813061+00:00",
+        "updatedAt": "2026-12-09T04:30:06.813061+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a25911-1bd7-7813-9201-11a6a3ea01b5",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25910-d70c-7b11-a690-6790cc886a91"
+        ],
+        "content": "Нарисуй tired office lady with motherly build. 34 years. Secretly attractive. Face looking younger than body. Office uniform. Standing. Nylon, shoes",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:30:25.01054+00:00",
+        "updatedAt": "2026-12-09T04:30:25.01054+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a25911-1bd8-7a67-9d2f-eee55e7178f6",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25911-1bd7-7813-9201-11a6a3ea01b5"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790650832-628aeecf-6a0b-49ed-b488-0c2574303c73-01a25911-1bd8-7a67-9d2f-eee55e7178f6.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790650832-628aeecf-6a0b-49ed-b488-0c2574303c73-01a25911-1bd8-7a67-9d2f-eee55e7178f6.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:30:25.017058+00:00",
+        "updatedAt": "2026-12-09T04:30:51.808257+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a25912-9c6e-7047-a2a6-c480d7cfe6dd",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25911-1bd8-7a67-9d2f-eee55e7178f6"
+        ],
+        "content": "Checking with her hands on her middle how much weigh she gained. Embarrassed face",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790717134-bb7fbc53-1c8a-443b-a2e0-cc1cb41cbfc5-image",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790717134-bb7fbc53-1c8a-443b-a2e0-cc1cb41cbfc5-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:32:03.47736+00:00",
+        "updatedAt": "2026-12-09T04:32:03.47736+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a25912-9c70-70b8-9926-a1379f3e4523",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25912-9c6e-7047-a2a6-c480d7cfe6dd"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790750443-175d5cfd-51fc-42e7-b0b1-6e857aeea215-01a25912-9c70-70b8-9926-a1379f3e4523.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790750443-175d5cfd-51fc-42e7-b0b1-6e857aeea215-01a25912-9c70-70b8-9926-a1379f3e4523.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:32:03.483164+00:00",
+        "updatedAt": "2026-12-09T04:32:31.594784+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a25913-b187-7e5f-b79e-7b494dd5960c",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25912-9c70-70b8-9926-a1379f3e4523"
+        ],
+        "content": "Looking at her backside in the mirror for the same reason",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790788144-c0e157fb-2057-413c-9028-663113af7aa6-image",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790788144-c0e157fb-2057-413c-9028-663113af7aa6-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:33:14.137333+00:00",
+        "updatedAt": "2026-12-09T04:33:14.137333+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a25913-b189-7dbc-b6b1-cc600a1c28f6",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25913-b187-7e5f-b79e-7b494dd5960c"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790821435-48b536b6-bd36-49e5-be7b-e6ff8abe21a0-01a25913-b189-7dbc-b6b1-cc600a1c28f6.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790821435-48b536b6-bd36-49e5-be7b-e6ff8abe21a0-01a25913-b189-7dbc-b6b1-cc600a1c28f6.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:33:14.142642+00:00",
+        "updatedAt": "2026-12-09T04:33:42.567808+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a25915-1f00-76b1-8df2-0c7d12f0cc52",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25913-b189-7dbc-b6b1-cc600a1c28f6"
+        ],
+        "content": "Looking behind the shoulder. Hands on other place where weight and fats might've settled",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790882301-c448e19f-bb53-498b-861f-95218d7103c1-image",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790882301-c448e19f-bb53-498b-861f-95218d7103c1-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:34:47.755265+00:00",
+        "updatedAt": "2026-12-09T04:34:47.755265+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a25915-1f04-7f75-b4d4-1425923bfb6e",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25915-1f00-76b1-8df2-0c7d12f0cc52"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790900597-7f6310e8-ff3b-4c36-adf9-c9e1777f1ffb-01a25915-1f04-7f75-b4d4-1425923bfb6e.webp",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790900597-7f6310e8-ff3b-4c36-adf9-c9e1777f1ffb-01a25915-1f04-7f75-b4d4-1425923bfb6e.webp"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:34:47.759208+00:00",
+        "updatedAt": "2026-12-09T04:35:01.676203+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "meta",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a25916-4b67-71df-b1be-08e5c8e495a2",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25915-1f04-7f75-b4d4-1425923bfb6e"
+        ],
+        "content": "Better position of hands and skirt to check on gained weight",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790960014-aa142008-decb-4087-a1f6-7a286f8f4f34-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796790960014-aa142008-decb-4087-a1f6-7a286f8f4f34-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:36:04.914253+00:00",
+        "updatedAt": "2026-12-09T04:36:04.914253+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a25916-4b6b-7cd5-a750-9c09b4aad8c2",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25916-4b67-71df-b1be-08e5c8e495a2"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791002266-d816d172-9ab2-4fe1-a815-2c347ff93238-01a25916-4b6b-7cd5-a750-9c09b4aad8c2.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791002266-d816d172-9ab2-4fe1-a815-2c347ff93238-01a25916-4b6b-7cd5-a750-9c09b4aad8c2.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:36:04.918742+00:00",
+        "updatedAt": "2026-12-09T04:36:43.456855+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a2591a-5b65-76ab-8603-9537cd491d16",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25916-4b6b-7cd5-a750-9c09b4aad8c2"
+        ],
+        "content": "Hands grabbing more firmly on the place where weight settled (not on the middle)",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791225294-6d9e47af-0d07-4943-8915-d435493ef339-image",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791225294-6d9e47af-0d07-4943-8915-d435493ef339-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:40:31.079451+00:00",
+        "updatedAt": "2026-12-09T04:40:31.079451+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a2591a-5b6a-747c-9e81-2d842919ef7a",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a2591a-5b65-76ab-8603-9537cd491d16"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791251893-70bf8da3-7daf-44e4-934e-a07a0b4c84db-01a2591a-5b6a-747c-9e81-2d842919ef7a.webp",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791251893-70bf8da3-7daf-44e4-934e-a07a0b4c84db-01a2591a-5b6a-747c-9e81-2d842919ef7a.webp"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:40:31.083354+00:00",
+        "updatedAt": "2026-12-09T04:40:52.559514+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "meta",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a2591c-ae13-7fe8-b4eb-d3454384056c",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2591a-5b6a-747c-9e81-2d842919ef7a"
+        ],
+        "content": "Hands splayed on the place where weight settled (not the middle)\nSkirt completely adjusted into the position to check and look at said place without obstacles",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791378879-134c3aab-842a-421a-ae6c-cb0ed82ef663-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791378879-134c3aab-842a-421a-ae6c-cb0ed82ef663-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:43:03.089084+00:00",
+        "updatedAt": "2026-12-09T04:43:03.089084+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a2591d-0722-79fb-9e2e-58b343bbbfb9",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2591c-ae13-7fe8-b4eb-d3454384056c"
+        ],
+        "content": "Hands splayed on the place where weight settled (not the middle)\nSkirt  adjusted into the position to check and look at said place without discomfort",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791378879-134c3aab-842a-421a-ae6c-cb0ed82ef663-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791378879-134c3aab-842a-421a-ae6c-cb0ed82ef663-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:43:26.049193+00:00",
+        "updatedAt": "2026-12-09T04:43:26.049193+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a2591d-585d-7c2a-8a03-87501ce828b1",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2591d-0722-79fb-9e2e-58b343bbbfb9"
+        ],
+        "content": "Hands splayed on the place where weight settled (not the middle)\nSkirt adjusted into the position to check at said place without discomfort",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791378879-134c3aab-842a-421a-ae6c-cb0ed82ef663-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791378879-134c3aab-842a-421a-ae6c-cb0ed82ef663-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:43:46.747229+00:00",
+        "updatedAt": "2026-12-09T04:43:46.747229+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a2591d-c02b-7acf-9d4a-e88609313baa",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2591d-585d-7c2a-8a03-87501ce828b1"
+        ],
+        "content": "Hands splayed on the place where weight settled (not the middle)\nSkirt adjusted into the best comfortable position for check",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791378879-134c3aab-842a-421a-ae6c-cb0ed82ef663-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791378879-134c3aab-842a-421a-ae6c-cb0ed82ef663-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:44:13.258184+00:00",
+        "updatedAt": "2026-12-09T04:44:13.258184+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a2591d-c030-7e3c-98cc-41af8894bf7f",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a2591d-c02b-7acf-9d4a-e88609313baa"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791464445-c2672406-aa63-41a9-a725-bd7564fb1fca-01a2591d-c030-7e3c-98cc-41af8894bf7f.webp",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791464445-c2672406-aa63-41a9-a725-bd7564fb1fca-01a2591d-c030-7e3c-98cc-41af8894bf7f.webp"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:44:13.264538+00:00",
+        "updatedAt": "2026-12-09T04:44:25.081039+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "meta",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a25924-4eae-75f4-ba1d-e8a12ffc7e18",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a2591d-c030-7e3c-98cc-41af8894bf7f"
+        ],
+        "content": "Skirt higher",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791877369-e7eba5ed-00c4-4fab-abfe-38fffc391514-01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791464445-c2672406-aa63-41a9-a725-bd7564fb1fca-01a2591d-c030-7e3c-98cc-41af8894bf7f.webp",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791877369-e7eba5ed-00c4-4fab-abfe-38fffc391514-01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791464445-c2672406-aa63-41a9-a725-bd7564fb1fca-01a2591d-c030-7e3c-98cc-41af8894bf7f.webp"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:51:23.673916+00:00",
+        "updatedAt": "2026-12-09T04:51:23.673916+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a25924-4eb5-709b-b3fa-a73f0b2144cd",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25924-4eae-75f4-ba1d-e8a12ffc7e18"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791909489-29e086a0-2090-483e-a0f0-fcc7099c2bcd-01a25924-4eb5-709b-b3fa-a73f0b2144cd.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791909489-29e086a0-2090-483e-a0f0-fcc7099c2bcd-01a25924-4eb5-709b-b3fa-a73f0b2144cd.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:51:23.677428+00:00",
+        "updatedAt": "2026-12-09T04:51:50.62102+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a25925-0685-7ed1-beb0-3297c999b683",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25924-4eb5-709b-b3fa-a73f0b2144cd"
+        ],
+        "content": "Skirt bunched up",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791924256-3b541f63-71c9-4a09-9dd7-6af68b1b9a06-image",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791924256-3b541f63-71c9-4a09-9dd7-6af68b1b9a06-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:52:09.972762+00:00",
+        "updatedAt": "2026-12-09T04:52:09.972762+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a25925-068c-7fde-aa27-a819dbb00112",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25912-a386-702e-86e4-06c0c688a061",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25925-0685-7ed1-beb0-3297c999b683"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791962363-a68d867d-e006-4f7b-baab-98482e44ebee-01a25925-068c-7fde-aa27-a819dbb00112.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791962363-a68d867d-e006-4f7b-baab-98482e44ebee-01a25925-068c-7fde-aa27-a819dbb00112.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:52:09.977387+00:00",
+        "updatedAt": "2026-12-09T04:52:43.223834+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": false
+        }
+      },
+      {
+        "id": "01a25926-0fc5-70c7-89bb-5cb54abac7d0",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-1583-79dc-b57b-35fa8e98e9f7",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25925-068c-7fde-aa27-a819dbb00112"
+        ],
+        "content": "Skirt bunched up, higher",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791990995-d0a3da25-9822-497e-9241-a497b4252095-image",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791990995-d0a3da25-9822-497e-9241-a497b4252095-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:53:17.837042+00:00",
+        "updatedAt": "2026-12-09T04:53:17.837042+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a25926-37bf-7e81-acd0-45d5387aa38e",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-3d11-73f2-afa6-cc16bdabc0b8",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25926-0fc5-70c7-89bb-5cb54abac7d0"
+        ],
+        "content": "Skirt bunched up, higher",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791990995-d0a3da25-9822-497e-9241-a497b4252095-image",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791990995-d0a3da25-9822-497e-9241-a497b4252095-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:53:27.966596+00:00",
+        "updatedAt": "2026-12-09T04:53:27.966596+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a25926-6187-7109-a5ae-af7b3ad58ff5",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-68ba-7e22-9cdb-fa7b8f19b605",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25926-37bf-7e81-acd0-45d5387aa38e"
+        ],
+        "content": "Skirt bunched higher",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791990995-d0a3da25-9822-497e-9241-a497b4252095-image",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796791990995-d0a3da25-9822-497e-9241-a497b4252095-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:53:39.135157+00:00",
+        "updatedAt": "2026-12-09T04:53:39.135157+00:00",
+        "participantPosition": "a",
+        "pairwiseFeedbackId": "01a25926-e6c0-77d2-a796-6251ceeaae30",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a25926-6194-7800-ac6d-4ab24aaf86c5",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-68ba-7e22-9cdb-fa7b8f19b605",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25926-6187-7109-a5ae-af7b3ad58ff5"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792041607-ac680271-b62b-4e21-ae21-e9493a81bc37-01a25926-6194-7800-ac6d-4ab24aaf86c5.webp",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792041607-ac680271-b62b-4e21-ae21-e9493a81bc37-01a25926-6194-7800-ac6d-4ab24aaf86c5.webp"
+          }
+        ],
+        "modelId": "01a1407b-22ea-7a91-a894-b63dc081a05a",
+        "createdAt": "2026-12-09T04:53:39.138115+00:00",
+        "updatedAt": "2026-12-09T04:54:11.42733+00:00",
+        "participantPosition": "a",
+        "pairwiseFeedbackId": "01a25926-e6c0-77d2-a796-6251ceeaae30",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "fromAutoRouter": false,
+          "excludeFromContext": true
+        }
+      },
+      {
+        "id": "01a25926-6194-7934-a4db-b92d36d325c2",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-68ba-7e22-9cdb-fa7b8f19b605",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25926-6187-7109-a5ae-af7b3ad58ff5"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792035846-74640954-7483-4aa3-b530-8b515ff15b9c-01a25926-6194-7934-a4db-b92d36d325c2.webp",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792035846-74640954-7483-4aa3-b530-8b515ff15b9c-01a25926-6194-7934-a4db-b92d36d325c2.webp"
+          }
+        ],
+        "modelId": "019db3ef-f2e3-7508-b3bc-c2ba377804ea",
+        "createdAt": "2026-12-09T04:53:39.138115+00:00",
+        "updatedAt": "2026-12-09T04:54:11.428028+00:00",
+        "participantPosition": "b",
+        "pairwiseFeedbackId": "01a25926-e6c0-77d2-a796-6251ceeaae30",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "fromAutoRouter": false,
+          "excludeFromContext": true
+        }
+      },
+      {
+        "id": "01a25926-e5d4-7335-8893-13a9b6bc7e98",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-e6cf-7239-9d6a-8669340eb447",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25926-6187-7109-a5ae-af7b3ad58ff5"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792061860-a20dfe51-9eb3-4ee4-8284-a66a4993d0ac-01a25926-e5d4-7335-8893-13a9b6bc7e98.webp",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792061860-a20dfe51-9eb3-4ee4-8284-a66a4993d0ac-01a25926-e5d4-7335-8893-13a9b6bc7e98.webp"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:54:11.426647+00:00",
+        "updatedAt": "2026-12-09T04:54:22.594711+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "meta",
+          "fromAutoRouter": true
+        }
+      },
+      {
+        "id": "01a25927-78f5-7761-91e9-ec4add616b24",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-e6cf-7239-9d6a-8669340eb447",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25926-e5d4-7335-8893-13a9b6bc7e98"
+        ],
+        "content": "Skirt higher, mini-mini",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792085771-e98de98a-4527-45fe-afb3-1c55ed3cf875-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792085771-e98de98a-4527-45fe-afb3-1c55ed3cf875-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:54:50.404509+00:00",
+        "updatedAt": "2026-12-09T04:54:50.404509+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a25927-a39a-76a9-aaf1-98f6910a6f1b",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-e6cf-7239-9d6a-8669340eb447",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25927-78f5-7761-91e9-ec4add616b24"
+        ],
+        "content": "Skirt higher",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792085771-e98de98a-4527-45fe-afb3-1c55ed3cf875-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792085771-e98de98a-4527-45fe-afb3-1c55ed3cf875-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:55:01.544445+00:00",
+        "updatedAt": "2026-12-09T04:55:01.544445+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a25927-a39e-77af-8bd6-b485e2f52256",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-e6cf-7239-9d6a-8669340eb447",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25927-a39a-76a9-aaf1-98f6910a6f1b"
+        ],
+        "content": "",
+        "experimental_attachments": [],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:55:01.548507+00:00",
+        "updatedAt": "2026-12-09T04:55:12.110188+00:00",
+        "participantPosition": "a",
+        "status": "failed",
+        "failureReason": "The generation failed",
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai"
+        }
+      },
+      {
+        "id": "01a25928-7a7d-7773-a9da-1e1ac15f9b9d",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-e6cf-7239-9d6a-8669340eb447",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25927-a39e-77af-8bd6-b485e2f52256"
+        ],
+        "content": "Skirt more bunched",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792152026-39fafe09-0e31-4224-a756-deac5f397f96-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792152026-39fafe09-0e31-4224-a756-deac5f397f96-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:55:56.538858+00:00",
+        "updatedAt": "2026-12-09T04:55:56.538858+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a25929-1f84-777e-8dae-fc7702779e0e",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-e6cf-7239-9d6a-8669340eb447",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25928-7a7d-7773-a9da-1e1ac15f9b9d"
+        ],
+        "content": "Skirt made of thinnest silk. Same length",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792152026-39fafe09-0e31-4224-a756-deac5f397f96-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792152026-39fafe09-0e31-4224-a756-deac5f397f96-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:56:38.662734+00:00",
+        "updatedAt": "2026-12-09T04:56:38.662734+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a25929-9959-7f58-8917-7a2254dd25f5",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-e6cf-7239-9d6a-8669340eb447",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25929-1f84-777e-8dae-fc7702779e0e"
+        ],
+        "content": "Feet more apart",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792152026-39fafe09-0e31-4224-a756-deac5f397f96-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792152026-39fafe09-0e31-4224-a756-deac5f397f96-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:57:09.989595+00:00",
+        "updatedAt": "2026-12-09T04:57:09.989595+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "flagReason": "moderation"
+        }
+      },
+      {
+        "id": "01a25929-df80-73cf-9320-477166843595",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-e6cf-7239-9d6a-8669340eb447",
+        "role": "user",
+        "parentMessageIds": [
+          "01a25929-9959-7f58-8917-7a2254dd25f5"
+        ],
+        "content": "Feet without shoes",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792152026-39fafe09-0e31-4224-a756-deac5f397f96-image",
+            "contentType": "image/webp",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792152026-39fafe09-0e31-4224-a756-deac5f397f96-image"
+          }
+        ],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:57:27.491441+00:00",
+        "updatedAt": "2026-12-09T04:57:27.491441+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a25929-df85-71ca-81a9-a4064d383d00",
+        "evaluationSessionId": "01a2570d-540a-7594-ac71-54ad01703f28",
+        "evaluationId": "01a25926-e6cf-7239-9d6a-8669340eb447",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a25929-df80-73cf-9320-477166843595"
+        ],
+        "content": "",
+        "experimental_attachments": [],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:57:27.497273+00:00",
+        "updatedAt": "2026-12-09T04:57:38.217556+00:00",
+        "participantPosition": "a",
+        "status": "flagged",
+        "failureReason": "The generation failed",
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "meta",
+          "fromAutoRouter": true
+        }
+      }
+    ],
+    "maskedEvaluations": [
+      {
+        "id": "01a25926-68ba-7e22-9cdb-fa7b8f19b605",
+        "modality": "image",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207",
+        "metadata": null
+      },
+      {
+        "id": "01a2570d-585b-7b61-91c5-fa34fa1b4898",
+        "modality": "image",
+        "arenaId": "2768d403-e212-404e-aa31-fd3b50eeed09",
+        "metadata": null
+      },
+      {
+        "id": "01a25912-a386-702e-86e4-06c0c688a061",
+        "modality": "image",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207",
+        "metadata": null
+      },
+      {
+        "id": "01a25926-3d11-73f2-afa6-cc16bdabc0b8",
+        "modality": "image",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207",
+        "metadata": null
+      },
+      {
+        "id": "01a25926-e6cf-7239-9d6a-8669340eb447",
+        "modality": "image",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207",
+        "metadata": null
+      },
+      {
+        "id": "01a25926-1583-79dc-b57b-35fa8e98e9f7",
+        "modality": "image",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207",
+        "metadata": null
+      }
+    ],
+    "pairwiseFeedbacks": [
+      {
+        "id": "01a25926-e6c0-77d2-a796-6251ceeaae30",
+        "messageAId": "01a25926-6194-7800-ac6d-4ab24aaf86c5",
+        "messageBId": "01a25926-6194-7934-a4db-b92d36d325c2",
+        "value": "skip",
+        "modelAId": "01a1407b-22ea-7a91-a894-b63dc081a05a",
+        "modelBId": "019db3ef-f2e3-7508-b3bc-c2ba377804ea",
+        "arenaId": "3389bde3-bb69-42bf-8263-4a3139c83207"
+      }
+    ],
+    "pointwiseFeedbacks": [],
+    "revealedModels": [
+      {
+        "id": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "organization": "boss-bandit",
+        "provider": "boss-bandit",
+        "publicName": "Max",
+        "displayName": "Max",
+        "capabilities": {
+          "inputCapabilities": {
+            "text": true,
+            "image": {
+              "requiresUpload": false,
+              "multipleImages": true
+            }
+          },
+          "outputCapabilities": {
+            "text": true,
+            "web": true,
+            "image": {
+              "aspectRatios": [
+                "1:1"
+              ]
+            },
+            "search": true
+          }
+        },
+        "userSelectable": true,
+        "premium": false
+      },
+      {
+        "id": "019db3ef-f2e3-7508-b3bc-c2ba377804ea",
+        "organization": "wan",
+        "provider": "alibaba",
+        "publicName": "wan2.7-image",
+        "displayName": "wan2.7-image",
+        "capabilities": {
+          "inputCapabilities": {
+            "text": true,
+            "image": {
+              "requiresUpload": false,
+              "multipleImages": true
+            }
+          },
+          "outputCapabilities": {
+            "image": {
+              "aspectRatios": [
+                "1:1"
+              ]
+            }
+          }
+        },
+        "userSelectable": true,
+        "premium": false
+      },
+      {
+        "id": "01a1407b-22ea-7a91-a894-b63dc081a05a",
+        "organization": "meta",
+        "provider": "metaImage",
+        "publicName": "muse-image",
+        "displayName": "muse-image",
+        "capabilities": {
+          "inputCapabilities": {
+            "text": true,
+            "image": {
+              "requiresUpload": false,
+              "multipleImages": true
+            }
+          },
+          "outputCapabilities": {
+            "image": {
+              "aspectRatios": [
+                "1:1"
+              ]
+            }
+          }
+        },
+        "userSelectable": true,
+        "premium": false
+      }
+    ]
+  }
+}

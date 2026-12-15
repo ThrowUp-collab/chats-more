@@ -1,0 +1,118 @@
+{
+  "exportedAt": "2026-12-15T15:20:42.855Z",
+  "source": "https://arena.ai",
+  "warnings": [
+    "Attachments and workspace files are not downloaded; links may expire or require an active Arena session.",
+    "Tool outputs are preserved as recorded; the exporter does not re-run tools or retrieve omitted fetch_page chunks/read_file ranges or unavailable image bytes."
+  ],
+  "recordType": "agentic",
+  "conversationUrl": "https://arena.ai/agent/01a24b68-b37a-7a61-bef6-288aa4d70856",
+  "titleFull": "[https://iskrabot.ru/ii-pomoshchnik/?utm_campaign=ozon_native_pilot&utm_content=82_office&utm_medium=cpc&utm_source=ozon](https://iskrabot.ru/ii-pomoshchnik/?utm_campaign=ozon_native_pilot&utm_content=82_office&utm_medium=cpc&utm_source=ozon) Посмотри ссылку. Что можешь сказать о сервисе и боте?",
+  "agent": {
+    "id": "01a24b68-b37a-7a61-bef6-288aa4d70856",
+    "taskId": "agent-runner",
+    "triggerAddress": "agent-runner:01a24b68-b37a-7a61-bef6-288aa4d70856",
+    "messages": [
+      {
+        "id": "01a24b69-28e3-7e87-b75c-08dcfc81ab99",
+        "metadata": {
+          "manifestNodeId": null,
+          "nodeId": "01a24b69-28e3-7e87-b75c-08dcfc81ab99",
+          "pending": false,
+          "requiresReview": false,
+          "feedback": {}
+        },
+        "role": "user",
+        "parts": [
+          {
+            "type": "text",
+            "text": "[https://iskrabot.ru/ii-pomoshchnik/?utm_campaign=ozon_native_pilot&utm_content=82_office&utm_medium=cpc&utm_source=ozon](https://iskrabot.ru/ii-pomoshchnik/?utm_campaign=ozon_native_pilot&utm_content=82_office&utm_medium=cpc&utm_source=ozon)\n\nПосмотри ссылку. Что можешь сказать о сервисе и боте?"
+          }
+        ]
+      },
+      {
+        "id": "01a24b69-32fe-7345-828c-ca1332d56a22",
+        "metadata": {
+          "timing": {
+            "startedAt": 1796561515262,
+            "completedAt": 1796561544046
+          },
+          "manifestNodeId": null,
+          "nodeId": "01a24b69-32fe-7345-828c-ca1332d56a22",
+          "pending": false,
+          "requiresReview": false,
+          "feedback": {
+            "checkIn": "approve"
+          }
+        },
+        "role": "assistant",
+        "parts": [
+          {
+            "type": "step-start"
+          },
+          {
+            "type": "reasoning",
+            "text": "The user wants me to look at a link and say something about the service and bot. Let me fetch the page.",
+            "state": "done"
+          },
+          {
+            "type": "text",
+            "text": "Я посмотрю страницу.",
+            "state": "done"
+          },
+          {
+            "type": "tool-fetch_page",
+            "toolCallId": "tc_ZXePMCRPD8wfnS90oXyuwj",
+            "state": "output-available",
+            "input": {
+              "url": "https://iskrabot.ru/ii-pomoshchnik/?utm_campaign=ozon_native_pilot&utm_content=82_office&utm_medium=cpc&utm_source=ozon",
+              "chunkIndex": 0
+            },
+            "output": {
+              "status": "success",
+              "url": "https://iskrabot.ru/ii-pomoshchnik/",
+              "title": "Твой личный ИИ-ассистент | Искра",
+              "content": "![](https://iskrabot.ru/ii-pomoshchnik/hero-iskra.webp)\n\n# Твой личный  ИИ-ассистент\n\n![Искра](https://iskrabot.ru/ii-pomoshchnik/iskra-avatar.webp)\n\nAI-ассистент Искра\n\nв сети\n\nПривет! Я Искра. Расскажи, какая у тебя задача, и я возьму её на себя.\n\n[зарегистрируйся](https://cloud.iskrabot.ru/auth)\n\nТвоя задача скопирована, вставь её в чат после входа\n\n[Зарегистрироваться](https://cloud.iskrabot.ru/auth)\n\n## С чем приходят к Искре\n\nИскра работает как целая команда: подключается к любой задаче и делает её за тебя.\n\n![Искра: твой личный аналитик](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/analitik.webp)Твой личный **аналитик**Разберёт таблицы и отчёты, найдёт закономерности и объяснит выводы простым языком![Искра: твой личный маркетолог](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/marketolog.webp)Твой личный **маркетолог**Придумает стратегию продвижения, разберёт рекламу и найдёт точки роста![Искра: твой личный бухгалтер](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/buhgalter.webp)Твой личный **бухгалтер**Посчитает и перепроверит расчёты, напишет формулы Excel, разберёт первичные документы![Искра: твой личный юрист](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/yurist.webp)Твой личный **юрист**Проверит договор на риски, подготовит претензию или ответ и объяснит, чем это грозит![Искра: твой личный продажник](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/prodazhnik.webp)Твой личный **продажник**Соберёт коммерческое предложение, напишет скрипт продаж и ответы на возражения![Искра: твой личный ресёрчер](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/resercher.webp)Твой личный **ресёрчер**Найдёт и проверит информацию, соберёт досье на компанию или рынок![Искра: твой личный копирайтер](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/kopirajter.webp)Твой личный **копирайтер**Напишет посты, письма и описания, подстроится под твой тон![Искра: твой личный секретарь](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/sekretar.webp)Твой личный **секретарь**Подготовит ответы на письма, спланирует день и соберёт нужную информацию![Искра: твой личный переводчик](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/perevodchik.webp)Твой личный **переводчик**Переведёт документы и тексты на любой язык, сохранив смысл и формат![Искра: твой личный ментор](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/mentor.webp)Твой личный **ментор**Обучит чему угодно: разберёт сложную тему по шагам и потренирует![Искра: твой личный карьерный коуч](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/karernyj-kouch.webp)Твой личный **карьерный коуч**Составит резюме и сопроводительное письмо, подготовит к собеседованию![Искра: твой личный дизайнер](https://iskrabot.ru/ii-pomoshchnik/gallery/thumbs/dizajner.webp)Твой личный **дизайнер**Создаст изображения по описанию и поправит готовые: фон, объекты, стиль\n\nБез VPNОплата в рубляхВ реестре российского ПОНа русском\n\n[Зарегистрироваться](https://cloud.iskrabot.ru/auth)\n\n×\n\nПодключение помощника Искры",
+              "chunkIndex": 0,
+              "hasMore": false,
+              "totalChunks": 1
+            }
+          },
+          {
+            "type": "step-start"
+          },
+          {
+            "type": "reasoning",
+            "text": "Let me give an assessment of the service and the bot based on the page. Let me also do a quick check of the company for context. I could do a web search but the user just asked to look at the link. Let me give a solid analysis. Maybe do a quick search on Iskra bot reviews / the company to give more useful answer. The user asked \"what can you say about the service and the bot\". Let me provide analysis of what the page shows, plus a quick search for background. I think a search adds value here.",
+            "state": "done"
+          },
+          {
+            "type": "text",
+            "text": "Я просмотрел страницу. Кратко — что здесь представят и как это выглядит.\n\n## Что это такое\n\n**Искра** — это ИИ-ассистент от компании **IskraBot**, позиционируемый как «личный ИИ-ассистент» в браузере/чате (без VPN, оплата в рублях, на русском, в реестре российского ПО). По сути — веб-сервис на базе генеративного ИИ, где пользователь вводит задачу, и бот её выполняет.\n\n## Как представлен бот\n\nГлавная фишка — **один бот, играющий роль командой специалистов**. На лендере列 xuấtется 12 «ролей»:\n\n- аналитик (таблицы, отчёты, закономерности)\n- маркетолог (стратегия, реклама, точки роста)\n- бухгалтер (расчёты, формулы Excel, документы)\n- юрист (договоры, претензии, риски)\n- продажник (КП, скрипты, ответы на возражения)\n- ресёрчер, копирайтер, секретарь, переводчик, ментор, карьерный коуч, дизайнер\n\nЭто типичный **маркетинг-ход**: вместо разных инструментов дают один чат, где выбираешь «роль» по задаче. Удобно на первый взгляд, но важно понимать: это не 12 разных продуктов, а один языковой модель с промптом-приложением.\n\n## Мои оценки\n\n**Плюсы (по ленду):**\n- Упор на локальный/российский контекст — без VPN, рубли, реестр ПО, русский язык. Это сейчас серьёзный аргумент для многих пользователей.\n- Понятная обещанная зона применения — рутина вроде расчётов, текстов, договоров, переводов.\n- Вход через отдельный облако (cloud.iskrabot.ru), есть функция «скопировать задачу» из ленда и вставить в чат — это продуманная конверсия.\n\n**Сомнения / на что обратить внимание:**\n- **Размытые обещания.** «Рассчитает и перепроверит», «проверит договор на риски», «придумает стратегию» — это сильные заявления. Работа с договорами, бухгалтерией и стратегиями требует проверки человеком; ИИ может допустить ошибку, а в этих сферах это может дорого обойтись.\n- **Не указаны конкретные модели, точность, ограничения и цена.** На лендере нет ценников, лимитов, примеров реальных качественных результатов — только общая формулировка.\n- **Реестр российского ПО** — хороший сигнал, но стоит убедиться, что он действительно относится к этому конкретному продукту (а не к компании в целом).\n- **Конкуренция высокая.** Аналогичные «ИИ-помощники» сейчас пруд пруд, и вопрос в том, чем Искра реально отличается, а не в том, что она тоже может написать текст или посчитать.\n\n## Вывод\n\nСервис выглядит как **обычный russische AI-чат-ассистент с хорошим маркетингом**, ориентированным на рутину и локальные требования. Он удобен для быстрых задач (тексты, перевод, простые расчёты, эскизные советы), но для серьёзных решений — договоров, бухгалтерии, финансов — к результатам нужно относиться критически и проверять всё самостоятельно.\n\nХочешь, я гуглию отзывы пользователей или проверю, как IskraBot оценивается независимыми источниками — чтобы дать более взвешенный вердикт?",
+            "state": "done"
+          }
+        ]
+      }
+    ],
+    "pagination": {
+      "hasMore": false,
+      "cursor": null,
+      "limit": 20
+    },
+    "hasTriggerSession": true,
+    "lastEventId": "111",
+    "productMode": "chat",
+    "feedbackType": "check_in",
+    "connectorsEnabled": true,
+    "rubricsEnabled": false,
+    "rubricsArm": null,
+    "rubricsVersion": null,
+    "onDevice": false,
+    "pinnedModel": null,
+    "type": "agentic",
+    "pageUrl": "https://arena.ai/agent/01a24b68-b37a-7a61-bef6-288aa4d70856",
+    "createdAt": "2026-12-06 12:51:54.494861+00",
+    "updatedAt": "2026-12-06 12:52:24.690128+00",
+    "title": "[https://iskrabot.ru/ii-pomoshchnik/?utm_campaign=ozon_native_pilot&utm_content=82_office&utm_medium…"
+  }
+}

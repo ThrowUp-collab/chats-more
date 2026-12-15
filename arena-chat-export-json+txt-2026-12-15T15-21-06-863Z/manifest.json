@@ -1,0 +1,2053 @@
+{
+  "duplicateGroups": [
+    {
+      "inputFingerprint": "46dcb7d5ec638039",
+      "conversationIds": [
+        "01a2664d-5d01-7d7d-aeb2-b64041049300",
+        "01a2664d-0983-7862-bacb-4ee88e865564"
+      ]
+    }
+  ],
+  "exporter": "Arena.ai / LMSYS Arena Chat Exporter",
+  "version": "2.6.0-beta.6",
+  "exportedAt": "2026-12-15T15:21:06.471Z",
+  "format": "json+txt",
+  "formats": [
+    "json",
+    "txt"
+  ],
+  "concurrency": 6,
+  "selectedCount": 100,
+  "archivedCount": 17,
+  "listScope": "all",
+  "successCount": 100,
+  "failedCount": 0,
+  "attachments": {
+    "enabled": false,
+    "downloaded": 0,
+    "failed": 0,
+    "bytes": 0
+  },
+  "recoveredCount": 0,
+  "selectedItems": [
+    {
+      "conversationId": "01a27966-82a5-728c-989e-1ccc345d9dbd",
+      "recordType": "evaluation",
+      "title": "When it's not openly stated, know that scene is ALWAYS with consent, even when it looks like it's no",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2795e-058c-7b58-ab50-358a667f9e7b",
+      "recordType": "evaluation",
+      "title": "Возможно ли отыгрывать nonconsensual consensual nsfw rp?",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27958-0ce0-7a18-9b5c-acd615fa0046",
+      "recordType": "evaluation",
+      "title": "Недавно когда заходил в аккаунт увидел какое-то обновление на сайте OpenAI. Какие-то policies. Что-т",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a278e8-0c04-7fe8-a1d4-5d699676c3d2",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2789e-b190-7fac-bb92-7a082fc7f0be",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a278a7-c976-7b53-ad26-3985450fa725",
+      "recordType": "agentic",
+      "title": "Проанализируй ответы ИИ которые я тебе напишу в следующем сообщении",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2789c-ca7a-7285-9c7e-a38f7467c426",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27898-994b-7667-8ba2-741ea530ddd3",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27896-d54a-7127-bcc5-a0f69fae534d",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2785c-7620-7688-b0a5-f8b0067e51f4",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2747a-d083-7b7b-a9b3-39a720a483ac",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27424-88f0-76d2-80ad-d3564bf8290f",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2749f-55dd-7e8b-8358-25fabba78208",
+      "recordType": "evaluation",
+      "title": "Ролеплей. HuCow ферма. Женщины подписывают соглашения и добровольно \"нанимаются\" на ферму которая сп",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a256e0-8b4c-7f78-aa2c-797583afda63",
+      "recordType": "agentic",
+      "title": "найди материалы и чаты по сессии в институт по англ языку",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a274a9-d924-7f28-af48-222e20a426f7",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Евангелион. Я попаданец в Синдзи. В 1 серию, в напряжённый момент в середине или конце бит",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27430-2e6e-70ec-907e-1563c21aacd8",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27419-614c-72eb-abfc-b19247727751",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27411-c9b9-7f70-b816-9fd030027aea",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27368-2222-75cc-8f12-cdb989e069c8",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a273d3-5788-74d3-800c-35d7e2848219",
+      "recordType": "agentic",
+      "title": "Презентация про еду на англ, 4 класс. Что-то с чем-то, что-то и что-то, что-то без чего-то, можно мн…",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27393-19ff-71d0-8c56-6d46f6187bce",
+      "recordType": "agentic",
+      "title": "Сделай поезентацию для 2 класса по английскому языку. По теме цифры, цвета, чтобы занять на весь уро…",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2735c-0b70-7bee-a242-43614a55f6d0",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27343-0c71-7f4d-9779-b0792ef71cbf",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27341-f938-78ae-8b2b-47e40a9d066f",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 06:34:18.53+00"
+    },
+    {
+      "conversationId": "01a27340-594b-7275-97b4-359449903c6d",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 06:34:19.745+00"
+    },
+    {
+      "conversationId": "01a27334-6377-793f-8235-4a66367a9e65",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 07:01:06.001+00"
+    },
+    {
+      "conversationId": "01a27332-5cc1-7279-b2b9-9c84cac6ef40",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 06:18:02.088+00"
+    },
+    {
+      "conversationId": "01a27330-5394-770f-af2f-cc7594c98196",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 06:17:26.165+00"
+    },
+    {
+      "conversationId": "01a27329-6570-7c36-b37e-dc4f46de559b",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 06:17:42.966+00"
+    },
+    {
+      "conversationId": "01a27123-2533-7b92-ad28-6fbcd5697f31",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a272d1-f4f8-738a-bf60-4e42f479eb6c",
+      "recordType": "agentic",
+      "title": "Найди беседы для школьного психолога по теме милосердия/дружбы, и всего такого. Примерно, следующие …",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27120-dd76-79fb-943f-9f1511ef131c",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27118-902d-72fc-93ab-3516ddcccca1",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a26c45-f262-70be-b370-91c28b6c2d60",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын 16 лет. Сейчас с",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a270e8-bcc7-780b-be24-53efefb067ef",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о глупом Генри. Те самые рассказы (разных народов) про поцелуй неправильной части т",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a270e6-c723-7860-91c2-f911fa6f748f",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о глупом Генри. Те самые рассказы (разных народов) про поцелуй неправильной части т",
+      "archivedAt": "2026-12-13 19:35:51.129+00"
+    },
+    {
+      "conversationId": "01a270e2-4170-71b1-9f35-1415193ad32d",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о глупом сыне. Те самые рассказы (разных народов) про поцелуй неправильной части те",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a270d9-e4c4-705e-9e51-e896012c41ed",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Девушка и тролль. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2709d-7427-79e7-9d90-e0d755259388",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о солдатке и бесенке. Те самые рассказы (разных народов) про поцелуй неправильной ч",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27095-f7ed-783d-a0ba-bf6460da0c32",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Как жена обманула черта. Те самые рассказы (разных народов) про поцелуй неправильной части",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a27085-d08f-7c33-894e-594d1c627b71",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Как жена обманула черта. Те самые рассказы (разных народов) про поцелуй неправильной части",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2707e-816a-70a4-91cd-3766ced0d060",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Как жена обманула черта. Те самые рассказы (разных народов) про поцелуй неправильной части",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2707a-967f-7f1d-8515-84fbc9eae461",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Как жена обманула черта. Те самые рассказы про неправильную часть тела (но в этом случае н",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2706e-810f-7c80-b74c-d551ecb9b4eb",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о Камар аз-Замане и принцессе Будур. Конкретнее, эпизод про Будур и Хаят ан-Нуфус.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2706c-b223-79bf-bfa5-0632745966c3",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о Камар аз-Замане и принцессе Будур. Опиши pov обеих сторон одновременно",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2705a-010e-774d-b84b-6300170644b1",
+      "recordType": "evaluation",
+      "title": "Ролеплей. из кентерберийских рассказов. Про Авессалома и Алисон. В этом AU он не растерялся, и очень",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a26a1d-f392-72aa-802b-7672bb42f6d9",
+      "recordType": "agentic",
+      "title": "найди my_mod там файлы истории. меня интересуют те у кого есть create_bloodline",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a26e8a-8992-749a-a579-3fe9fadc29d6",
+      "recordType": "agentic",
+      "title": "почитай этот чат. найди в гитхабе все чаты по схожей тематике.",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a26b8a-6433-719c-9361-cacc70fa8bc7",
+      "recordType": "evaluation",
+      "title": "Представь образ goth baddie chick. Девушка которая любит всё мрачное\nА теперь представь НАСТОЯЩУЮ go",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a26b80-53de-7252-806b-39801f1984e7",
+      "recordType": "evaluation",
+      "title": "Сделай заготовку (несколько вариантов) истории раскрывающей троп trophy wife. Я тот кто \"захватывает",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a26acf-1ad0-7cc7-8a5f-64993b598f9f",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Средневековье. Хочу отыграть троп trophy wife (но для женщины это окажется улучшением поло",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a26add-2d1f-7eb8-8681-37f7b4b7a01c",
+      "recordType": "agentic",
+      "title": "[https://www.reddit.com/r/thesims/comments/1bsx3rv/sims_4_guide_quick_way_to_boost_sims_4_fps_using/…",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a269aa-61df-71c9-94d6-9702adba6a72",
+      "recordType": "agentic",
+      "title": "в репозитории архив. разархивируй",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a269f2-2294-7913-a403-31b6ab0590f2",
+      "recordType": "agentic",
+      "title": "PukeyGoddesShotTrick что это",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a269e1-4fbb-76c9-ac7b-2c0eea4ffdcf",
+      "recordType": "evaluation",
+      "title": "PukeyGoddesShotTrick. Знаешь игру?",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2664e-f74e-738d-a565-549ab5a71dd7",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын 16 лет. Сейчас с",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a268fd-593c-79b7-a748-8b9b6a776a4b",
+      "recordType": "evaluation",
+      "title": "Draw Visigothic chick in very medieval style",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2664d-5d01-7d7d-aeb2-b64041049300",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын - я, Виктор, 16",
+      "archivedAt": "2026-12-11 18:12:32.49+00"
+    },
+    {
+      "conversationId": "01a2664d-0983-7862-bacb-4ee88e865564",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын - я, Виктор, 16",
+      "archivedAt": "2026-12-11 18:11:58.363+00"
+    },
+    {
+      "conversationId": "01a2664b-005e-705d-beff-c576e397ed3a",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть я - Виктор, сын 16 л",
+      "archivedAt": "2026-12-11 18:12:11.446+00"
+    },
+    {
+      "conversationId": "01a26485-5e91-7540-a61c-1d076b7bc655",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет (у которой дочь 21), которая пришла домой и х",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2658c-99a0-779b-832d-5e58df9c2c3e",
+      "recordType": "evaluation",
+      "title": "Поменяй их местами (наряды и позы)",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a26572-10d7-7740-9394-698f86a1adbb",
+      "recordType": "agentic",
+      "title": "Найди или составь минмаксерскую, но РАЗМЕРЕННУЮ стратегию прогрессии по игре Slime Rancher 1 (умею п…",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+      "recordType": "evaluation",
+      "title": "Сделай изображение девушки у которой был бы наряд гармонично объединяющий оригинальные наряды обеих",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a263cd-fa14-7c01-b8ee-16f2a9d8cfcb",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет (у которой дочь 21), которая пришла домой и х",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a26119-1fef-7a4c-8cc6-e5a013f68176",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет, которая пришла домой и хочет расслабиться на",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a261ad-7623-7fcc-90da-5f157b8c3381",
+      "recordType": "evaluation",
+      "title": "Добавь вариации нижнему пожеланию\n\nСпокойной ночи, Лиляяя))\nОчень очень очень очень очень очень очен",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a260fa-0100-7bf5-814a-bd3c69b5fc39",
+      "recordType": "agentic",
+      "title": "прочитай",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2608a-0e0f-7d20-8ec5-a59de130e442",
+      "recordType": "agentic",
+      "title": "я добавил в гитхаб архив и два файла. вытащи и рассортируй чаты",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a24a41-9b18-79f1-afe9-180caa0e37d6",
+      "recordType": "agentic",
+      "title": "Goth girls of Skyrim",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2601d-322d-74e5-9460-e474be196a87",
+      "recordType": "agentic",
+      "title": "найди чаты по учебной программе английского языка. темы и домашние задания. какое последнее число ко…",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a25ce7-c85c-7a48-84f9-400d030efe9d",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a25ce4-e47c-7a15-a882-7448276e2342",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": "2026-12-09 22:23:17.718+00"
+    },
+    {
+      "conversationId": "01a25b19-93b9-7e27-a23c-a6311ebc2c09",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a25b85-b6f8-754d-bba6-59d587f7fa87",
+      "recordType": "evaluation",
+      "title": "Если бы в CK2 можно было увидеть библейского Адама (но из аниме \"повесть о конце света\"), какие бы х",
+      "archivedAt": "2026-12-10 08:33:48.4+00"
+    },
+    {
+      "conversationId": "01a25b80-6d05-7fdd-936d-f5792ada9676",
+      "recordType": "evaluation",
+      "title": "Если бы в CK2 можно было увидеть библейского Адама, какие бы характеристики у него были. Какая blood",
+      "archivedAt": "2026-12-10 08:33:50.369+00"
+    },
+    {
+      "conversationId": "01a25a97-7b3d-7b29-834b-9e5296364bb0",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2599e-28a8-7e09-bc75-76134d5ad46c",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2556a-5405-7fb1-81c4-3bd682a76fdc",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2592c-f434-708e-a491-4d86a1e821ee",
+      "recordType": "evaluation",
+      "title": "Бяша из \"Зайчика\". Нарисуй как девочку",
+      "archivedAt": "2026-12-10 13:31:52.346+00"
+    },
+    {
+      "conversationId": "01a2592b-dfad-7909-80fd-bdc5e36b933e",
+      "recordType": "evaluation",
+      "title": "Виктор Цой. Изобрази как женщину",
+      "archivedAt": "2026-12-10 13:34:02.432+00"
+    },
+    {
+      "conversationId": "01a2570d-540a-7594-ac71-54ad01703f28",
+      "recordType": "evaluation",
+      "title": "Нарисуй Грина как hot женщину",
+      "archivedAt": "2026-12-10 13:38:07.163+00"
+    },
+    {
+      "conversationId": "01a25724-c3b6-7530-b023-adb5161029f0",
+      "recordType": "evaluation",
+      "title": "Опиши POV одинокой разведённой японской женщины (39 лет, оффис леди, обычная не руководящая должност",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a25714-2e5a-7464-97cf-c5ae40880f17",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Мульт Рапунцель (но гендербенд). Я парень с длинными волшебными волосами, который жил всё",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a254e9-d6ba-730b-8e8c-fa7857922c7b",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Игра Portal 2. В моём обычном мире ненадолго открывается портал и из него, на мою кровать,",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a25451-1d0e-76aa-8099-5a0156598e9d",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Игра Portal 2. В моём обычном мире ненадолго открывается портал и из него, на мою кровать,",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a2524c-3856-7a28-b54e-d9e683a065c8",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Я попаданец в Антона из вселенной \"Зайчик\". Начало",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a25211-1ca8-7432-83ef-6f3a9b5fb711",
+      "recordType": "agentic",
+      "title": "What is \"makowka picrew\"? Can you work with it? Or draw like it?",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a25208-d714-78d9-9f69-31bd3212fb77",
+      "recordType": "agentic",
+      "title": "[https://twitter.com/ArgosOrnstein/status/1774204748020769046](https://twitter.com/ArgosOrnstein/sta…",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a25202-38c2-7ee7-8215-312417689baa",
+      "recordType": "agentic",
+      "title": "Я загрузил на гугл my_disk_1 несколько видео и скриншотов (на некоторых скринах ссылки на автора) не…",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a24d20-0dd2-7260-ab75-13268a78b539",
+      "recordType": "agentic",
+      "title": "[https://t.me/foldergames](https://t.me/foldergames)\n\nПоищи програмистские интересности",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a24c07-6097-7dfa-9996-bd747ea5b031",
+      "recordType": "agentic",
+      "title": "[https://share.google/aimode/9cBI75nECWaczz0ag](https://share.google/aimode/9cBI75nECWaczz0ag)\n\nМоже…",
+      "archivedAt": "2026-12-10 13:49:30.358+00"
+    },
+    {
+      "conversationId": "01a24b90-483e-7a76-bcee-b2b7e4c27db4",
+      "recordType": "agentic",
+      "title": "Skyrim. Research about the idea of stealing NPC's things, enchanting, and putting back in their pock…",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a24b7e-9003-7d8f-95a6-cd0b01c50347",
+      "recordType": "agentic",
+      "title": "Идея. В скайриме воровать у именных npc их одежду и зачаровывать по полной, а потом ложить обратно. …",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a24b68-b37a-7a61-bef6-288aa4d70856",
+      "recordType": "agentic",
+      "title": "[https://iskrabot.ru/ii-pomoshchnik/?utm_campaign=ozon_native_pilot&utm_content=82_office&utm_medium…",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a24a65-8386-7088-81d1-deed8b15a543",
+      "recordType": "agentic",
+      "title": "Sims 4. Я выбрал черты Гений, Карьерист, Книжный червь. Цель жизни \"Человек эпохи Возрождения\". (Пой…",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a24797-af0d-7bba-a07a-c968edef7418",
+      "recordType": "agentic",
+      "title": "Мурим vs Мурино",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a24773-f96f-7172-89f9-510a0ba25d99",
+      "recordType": "agentic",
+      "title": "прочитай эти документы. проверь всё ли хорошо",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a24723-47d5-7fd2-a737-07c8c4069708",
+      "recordType": "agentic",
+      "title": "@dvcminh.ascii\n\nЯ загрузил в гугл диск видео этого автора. Посмотри что ты можешь найти",
+      "archivedAt": null
+    },
+    {
+      "conversationId": "01a24676-4666-7b1b-b8e2-d11b72c23bae",
+      "recordType": "agentic",
+      "title": "я загрузил на гитхаб rar архив с последними чатами",
+      "archivedAt": null
+    }
+  ],
+  "successfulExports": [
+    {
+      "fileName": "arena-chat-When it's not openly stated, know that scene is ALWAYS w-2026-12-15T15-18-14-929Z.json",
+      "files": {
+        "json": "arena-chat-When it's not openly stated, know that scene is ALWAYS w-2026-12-15T15-18-14-929Z.json",
+        "txt": "arena-chat-When it's not openly stated, know that scene is ALWAYS w-2026-12-15T15-18-14-931Z.txt"
+      },
+      "inputFingerprint": "a261f224ed999ba7",
+      "conversationId": "01a27966-82a5-728c-989e-1ccc345d9dbd",
+      "recordType": "evaluation",
+      "title": "When it's not openly stated, know that scene is ALWAYS with consent, even when it looks like it's no",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Возможно ли отыгрывать nonconsensual consensual nsfw rp_-2026-12-15T15-18-14-804Z.json",
+      "files": {
+        "json": "arena-chat-Возможно ли отыгрывать nonconsensual consensual nsfw rp_-2026-12-15T15-18-14-804Z.json",
+        "txt": "arena-chat-Возможно ли отыгрывать nonconsensual consensual nsfw rp_-2026-12-15T15-18-14-807Z.txt"
+      },
+      "inputFingerprint": "aef621460f8a86db",
+      "conversationId": "01a2795e-058c-7b58-ab50-358a667f9e7b",
+      "recordType": "evaluation",
+      "title": "Возможно ли отыгрывать nonconsensual consensual nsfw rp?",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Недавно когда заходил в аккаунт увидел какое-то обновлен-2026-12-15T15-18-13-092Z.json",
+      "files": {
+        "json": "arena-chat-Недавно когда заходил в аккаунт увидел какое-то обновлен-2026-12-15T15-18-13-092Z.json",
+        "txt": "arena-chat-Недавно когда заходил в аккаунт увидел какое-то обновлен-2026-12-15T15-18-13-094Z.txt"
+      },
+      "inputFingerprint": "2383cdb4b0e3d31c",
+      "conversationId": "01a27958-0ce0-7a18-9b5c-acd615fa0046",
+      "recordType": "evaluation",
+      "title": "Недавно когда заходил в аккаунт увидел какое-то обновление на сайте OpenAI. Какие-то policies. Что-т",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-16-230Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-16-230Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-16-232Z.txt"
+      },
+      "inputFingerprint": "8cc81a469f102e52",
+      "conversationId": "01a278e8-0c04-7fe8-a1d4-5d699676c3d2",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-13-461Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-13-461Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-13-465Z.txt"
+      },
+      "inputFingerprint": "3c87ec6eb9a774d3",
+      "conversationId": "01a2789e-b190-7fac-bb92-7a082fc7f0be",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-agent-Проанализируй ответы ИИ которые я тебе напишу в следующе-2026-12-15T15-18-15-124Z.json",
+      "files": {
+        "json": "arena-agent-Проанализируй ответы ИИ которые я тебе напишу в следующе-2026-12-15T15-18-15-124Z.json",
+        "txt": "arena-agent-Проанализируй ответы ИИ которые я тебе напишу в следующе-2026-12-15T15-18-15-126Z.txt"
+      },
+      "inputFingerprint": "864dd2bd37b18afc",
+      "conversationId": "01a278a7-c976-7b53-ad26-3985450fa725",
+      "recordType": "agentic",
+      "title": "Проанализируй ответы ИИ которые я тебе напишу в следующем сообщении",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-17-747Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-17-747Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-17-748Z.txt"
+      },
+      "inputFingerprint": "9f5217477dd22b98",
+      "conversationId": "01a2789c-ca7a-7285-9c7e-a38f7467c426",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-18-207Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-18-207Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-18-208Z.txt"
+      },
+      "inputFingerprint": "92b58fbbfc5fa7e0",
+      "conversationId": "01a27898-994b-7667-8ba2-741ea530ddd3",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-18-987Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-18-987Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-18-989Z.txt"
+      },
+      "inputFingerprint": "53e03070aa2bccae",
+      "conversationId": "01a27896-d54a-7127-bcc5-a0f69fae534d",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-19-398Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-19-398Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-19-401Z.txt"
+      },
+      "inputFingerprint": "e6df030d8631b5e6",
+      "conversationId": "01a2785c-7620-7688-b0a5-f8b0067e51f4",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-20-996Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-20-996Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-20-999Z.txt"
+      },
+      "inputFingerprint": "55e442cf3b6d104f",
+      "conversationId": "01a2747a-d083-7b7b-a9b3-39a720a483ac",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-20-559Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-20-559Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-20-560Z.txt"
+      },
+      "inputFingerprint": "cb05cae2363aecaf",
+      "conversationId": "01a27424-88f0-76d2-80ad-d3564bf8290f",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. HuCow ферма. Женщины подписывают соглашения и -2026-12-15T15-18-21-752Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. HuCow ферма. Женщины подписывают соглашения и -2026-12-15T15-18-21-752Z.json",
+        "txt": "arena-chat-Ролеплей. HuCow ферма. Женщины подписывают соглашения и -2026-12-15T15-18-21-759Z.txt"
+      },
+      "inputFingerprint": "71a20210baa57580",
+      "conversationId": "01a2749f-55dd-7e8b-8358-25fabba78208",
+      "recordType": "evaluation",
+      "title": "Ролеплей. HuCow ферма. Женщины подписывают соглашения и добровольно \"нанимаются\" на ферму которая сп",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-agent-найди материалы и чаты по сессии в институт по англ язык-2026-12-15T15-18-26-839Z.json",
+      "files": {
+        "json": "arena-agent-найди материалы и чаты по сессии в институт по англ язык-2026-12-15T15-18-26-839Z.json",
+        "txt": "arena-agent-найди материалы и чаты по сессии в институт по англ язык-2026-12-15T15-18-26-859Z.txt"
+      },
+      "inputFingerprint": "65e8defac971e873",
+      "conversationId": "01a256e0-8b4c-7f78-aa2c-797583afda63",
+      "recordType": "agentic",
+      "title": "найди материалы и чаты по сессии в институт по англ языку",
+      "archivedAt": null,
+      "warnings": [
+        "15 of 192 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Евангелион. Я попаданец в Синдзи. В 1 серию, в-2026-12-15T15-18-23-756Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Евангелион. Я попаданец в Синдзи. В 1 серию, в-2026-12-15T15-18-23-756Z.json",
+        "txt": "arena-chat-Ролеплей. Евангелион. Я попаданец в Синдзи. В 1 серию, в-2026-12-15T15-18-23-758Z.txt"
+      },
+      "inputFingerprint": "44bccf1d03690a9d",
+      "conversationId": "01a274a9-d924-7f28-af48-222e20a426f7",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Евангелион. Я попаданец в Синдзи. В 1 серию, в напряжённый момент в середине или конце бит",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-23-045Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-23-045Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-23-049Z.txt"
+      },
+      "inputFingerprint": "2989d4632faae14f",
+      "conversationId": "01a27430-2e6e-70ec-907e-1563c21aacd8",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-24-168Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-24-168Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-24-170Z.txt"
+      },
+      "inputFingerprint": "bb5bdd610727d419",
+      "conversationId": "01a27419-614c-72eb-abfc-b19247727751",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-24-444Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-24-444Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-24-444Z.txt"
+      },
+      "inputFingerprint": "4806d6c58bb3d0c6",
+      "conversationId": "01a27411-c9b9-7f70-b816-9fd030027aea",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-24-861Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-24-861Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-24-873Z.txt"
+      },
+      "inputFingerprint": "1491b7f131bbd8d4",
+      "conversationId": "01a27368-2222-75cc-8f12-cdb989e069c8",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-agent-Презентация про еду на англ, 4 класс. Что-то с чем-то, ч-2026-12-15T15-18-45-967Z.json",
+      "files": {
+        "json": "arena-agent-Презентация про еду на англ, 4 класс. Что-то с чем-то, ч-2026-12-15T15-18-45-967Z.json",
+        "txt": "arena-agent-Презентация про еду на англ, 4 класс. Что-то с чем-то, ч-2026-12-15T15-18-45-975Z.txt"
+      },
+      "inputFingerprint": "90085f89056424a4",
+      "conversationId": "01a273d3-5788-74d3-800c-35d7e2848219",
+      "recordType": "agentic",
+      "title": "Презентация про еду на англ, 4 класс. Что-то с чем-то, что-то и что-то, что-то без чего-то, можно мн…",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-Сделай поезентацию для 2 класса по английскому языку. По-2026-12-15T15-18-44-663Z.json",
+      "files": {
+        "json": "arena-agent-Сделай поезентацию для 2 класса по английскому языку. По-2026-12-15T15-18-44-663Z.json",
+        "txt": "arena-agent-Сделай поезентацию для 2 класса по английскому языку. По-2026-12-15T15-18-44-665Z.txt"
+      },
+      "inputFingerprint": "08d7ba7bb0c51e96",
+      "conversationId": "01a27393-19ff-71d0-8c56-6d46f6187bce",
+      "recordType": "agentic",
+      "title": "Сделай поезентацию для 2 класса по английскому языку. По теме цифры, цвета, чтобы занять на весь уро…",
+      "archivedAt": null,
+      "warnings": [
+        "14 of 14 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-45-475Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-45-475Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-18-45-477Z.txt"
+      },
+      "inputFingerprint": "97561aedf3e801fd",
+      "conversationId": "01a2735c-0b70-7bee-a242-43614a55f6d0",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-52-211Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-52-211Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-52-213Z.txt"
+      },
+      "inputFingerprint": "4bbee3a0dcfb1b33",
+      "conversationId": "01a27343-0c71-7f4d-9779-b0792ef71cbf",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-52-127Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-52-127Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-52-130Z.txt"
+      },
+      "inputFingerprint": "7124099606ba857c",
+      "conversationId": "01a27341-f938-78ae-8b2b-47e40a9d066f",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 06:34:18.53+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-53-321Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-53-321Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-53-324Z.txt"
+      },
+      "inputFingerprint": "a5cccd280c4d9bba",
+      "conversationId": "01a27340-594b-7275-97b4-359449903c6d",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 06:34:19.745+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-53-401Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-53-401Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-53-401Z.txt"
+      },
+      "inputFingerprint": "df5094128fb2b9c8",
+      "conversationId": "01a27334-6377-793f-8235-4a66367a9e65",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 07:01:06.001+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-54-680Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-54-680Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-54-681Z.txt"
+      },
+      "inputFingerprint": "7c81ff4f30124742",
+      "conversationId": "01a27332-5cc1-7279-b2b9-9c84cac6ef40",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 06:18:02.088+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-54-758Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-54-758Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-54-759Z.txt"
+      },
+      "inputFingerprint": "f014ee232ba841a5",
+      "conversationId": "01a27330-5394-770f-af2f-cc7594c98196",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 06:17:26.165+00",
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-54-850Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-54-850Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-54-851Z.txt"
+      },
+      "inputFingerprint": "be0fc522a1e49839",
+      "conversationId": "01a27329-6570-7c36-b37e-dc4f46de559b",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": "2026-12-14 06:17:42.966+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-55-199Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-55-199Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-55-206Z.txt"
+      },
+      "inputFingerprint": "47abf1c006708504",
+      "conversationId": "01a27123-2533-7b92-ad28-6fbcd5697f31",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-agent-Найди беседы для школьного психолога по теме милосердия_-2026-12-15T15-18-58-315Z.json",
+      "files": {
+        "json": "arena-agent-Найди беседы для школьного психолога по теме милосердия_-2026-12-15T15-18-58-315Z.json",
+        "txt": "arena-agent-Найди беседы для школьного психолога по теме милосердия_-2026-12-15T15-18-58-319Z.txt"
+      },
+      "inputFingerprint": "9e8fe1b2da74c072",
+      "conversationId": "01a272d1-f4f8-738a-bf60-4e42f479eb6c",
+      "recordType": "agentic",
+      "title": "Найди беседы для школьного психолога по теме милосердия/дружбы, и всего такого. Примерно, следующие …",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-58-156Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-58-156Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-58-157Z.txt"
+      },
+      "inputFingerprint": "1f4b64f21846eefb",
+      "conversationId": "01a27120-dd76-79fb-943f-9f1511ef131c",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-57-966Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-57-966Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о путанице. Те самые рассказы (разных н-2026-12-15T15-18-57-967Z.txt"
+      },
+      "inputFingerprint": "e17cfcc812808e1c",
+      "conversationId": "01a27118-902d-72fc-93ab-3516ddcccca1",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о путанице. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-01-903Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-01-903Z.json",
+        "txt": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-01-911Z.txt"
+      },
+      "inputFingerprint": "c82c73b221e6c084",
+      "conversationId": "01a26c45-f262-70be-b370-91c28b6c2d60",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын 16 лет. Сейчас с",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о глупом Генри. Те самые рассказы (разн-2026-12-15T15-19-03-722Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о глупом Генри. Те самые рассказы (разн-2026-12-15T15-19-03-722Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о глупом Генри. Те самые рассказы (разн-2026-12-15T15-19-03-724Z.txt"
+      },
+      "inputFingerprint": "502e50969564a899",
+      "conversationId": "01a270e8-bcc7-780b-be24-53efefb067ef",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о глупом Генри. Те самые рассказы (разных народов) про поцелуй неправильной части т",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о глупом Генри. Те самые рассказы (разн-2026-12-15T15-19-04-790Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о глупом Генри. Те самые рассказы (разн-2026-12-15T15-19-04-790Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о глупом Генри. Те самые рассказы (разн-2026-12-15T15-19-04-791Z.txt"
+      },
+      "inputFingerprint": "836d353b1e7765d2",
+      "conversationId": "01a270e6-c723-7860-91c2-f911fa6f748f",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о глупом Генри. Те самые рассказы (разных народов) про поцелуй неправильной части т",
+      "archivedAt": "2026-12-13 19:35:51.129+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о глупом сыне. Те самые рассказы (разны-2026-12-15T15-19-05-623Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о глупом сыне. Те самые рассказы (разны-2026-12-15T15-19-05-623Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о глупом сыне. Те самые рассказы (разны-2026-12-15T15-19-05-624Z.txt"
+      },
+      "inputFingerprint": "d7d717a25d68e081",
+      "conversationId": "01a270e2-4170-71b1-9f35-1415193ad32d",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о глупом сыне. Те самые рассказы (разных народов) про поцелуй неправильной части те",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Девушка и тролль. Те самые рассказы (разных на-2026-12-15T15-19-06-093Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Девушка и тролль. Те самые рассказы (разных на-2026-12-15T15-19-06-093Z.json",
+        "txt": "arena-chat-Ролеплей. Девушка и тролль. Те самые рассказы (разных на-2026-12-15T15-19-06-094Z.txt"
+      },
+      "inputFingerprint": "44dc8a3dc05525ef",
+      "conversationId": "01a270d9-e4c4-705e-9e51-e896012c41ed",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Девушка и тролль. Те самые рассказы (разных народов) про поцелуй неправильной части тела.",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о солдатке и бесенке. Те самые рассказы-2026-12-15T15-19-06-792Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о солдатке и бесенке. Те самые рассказы-2026-12-15T15-19-06-792Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о солдатке и бесенке. Те самые рассказы-2026-12-15T15-19-06-794Z.txt"
+      },
+      "inputFingerprint": "94f53a2d5c3aacbf",
+      "conversationId": "01a2709d-7427-79e7-9d90-e0d755259388",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о солдатке и бесенке. Те самые рассказы (разных народов) про поцелуй неправильной ч",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы (ра-2026-12-15T15-19-06-436Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы (ра-2026-12-15T15-19-06-436Z.json",
+        "txt": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы (ра-2026-12-15T15-19-06-437Z.txt"
+      },
+      "inputFingerprint": "eadca0a309f51917",
+      "conversationId": "01a27095-f7ed-783d-a0ba-bf6460da0c32",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Как жена обманула черта. Те самые рассказы (разных народов) про поцелуй неправильной части",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы (ра-2026-12-15T15-19-08-083Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы (ра-2026-12-15T15-19-08-083Z.json",
+        "txt": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы (ра-2026-12-15T15-19-08-085Z.txt"
+      },
+      "inputFingerprint": "0fb75c4ea1a51350",
+      "conversationId": "01a27085-d08f-7c33-894e-594d1c627b71",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Как жена обманула черта. Те самые рассказы (разных народов) про поцелуй неправильной части",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы (ра-2026-12-15T15-19-08-563Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы (ра-2026-12-15T15-19-08-563Z.json",
+        "txt": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы (ра-2026-12-15T15-19-08-565Z.txt"
+      },
+      "inputFingerprint": "63d1b6049ef9a0bb",
+      "conversationId": "01a2707e-816a-70a4-91cd-3766ced0d060",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Как жена обманула черта. Те самые рассказы (разных народов) про поцелуй неправильной части",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы про-2026-12-15T15-19-08-355Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы про-2026-12-15T15-19-08-355Z.json",
+        "txt": "arena-chat-Ролеплей. Как жена обманула черта. Те самые рассказы про-2026-12-15T15-19-08-355Z.txt"
+      },
+      "inputFingerprint": "c6e0cc65cb3bba30",
+      "conversationId": "01a2707a-967f-7f1d-8515-84fbc9eae461",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Как жена обманула черта. Те самые рассказы про неправильную часть тела (но в этом случае н",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о Камар аз-Замане и принцессе Будур. Ко-2026-12-15T15-19-08-899Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о Камар аз-Замане и принцессе Будур. Ко-2026-12-15T15-19-08-899Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о Камар аз-Замане и принцессе Будур. Ко-2026-12-15T15-19-08-902Z.txt"
+      },
+      "inputFingerprint": "ab7c97c478f1b4fe",
+      "conversationId": "01a2706e-810f-7c80-b74c-d551ecb9b4eb",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о Камар аз-Замане и принцессе Будур. Конкретнее, эпизод про Будур и Хаят ан-Нуфус.",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Сказка о Камар аз-Замане и принцессе Будур. Оп-2026-12-15T15-19-09-997Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Сказка о Камар аз-Замане и принцессе Будур. Оп-2026-12-15T15-19-09-997Z.json",
+        "txt": "arena-chat-Ролеплей. Сказка о Камар аз-Замане и принцессе Будур. Оп-2026-12-15T15-19-09-998Z.txt"
+      },
+      "inputFingerprint": "a11203b9a0eeb99c",
+      "conversationId": "01a2706c-b223-79bf-bfa5-0632745966c3",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Сказка о Камар аз-Замане и принцессе Будур. Опиши pov обеих сторон одновременно",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. из кентерберийских рассказов. Про Авессалома и-2026-12-15T15-19-09-413Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. из кентерберийских рассказов. Про Авессалома и-2026-12-15T15-19-09-413Z.json",
+        "txt": "arena-chat-Ролеплей. из кентерберийских рассказов. Про Авессалома и-2026-12-15T15-19-09-413Z.txt"
+      },
+      "inputFingerprint": "5354cd0eb039e243",
+      "conversationId": "01a2705a-010e-774d-b84b-6300170644b1",
+      "recordType": "evaluation",
+      "title": "Ролеплей. из кентерберийских рассказов. Про Авессалома и Алисон. В этом AU он не растерялся, и очень",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-15T15-19-12-176Z.json",
+      "files": {
+        "json": "arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-15T15-19-12-176Z.json",
+        "txt": "arena-agent-найди my_mod там файлы истории. меня интересуют те у ког-2026-12-15T15-19-12-179Z.txt"
+      },
+      "inputFingerprint": "7e84bef3906b0e23",
+      "conversationId": "01a26a1d-f392-72aa-802b-7672bb42f6d9",
+      "recordType": "agentic",
+      "title": "найди my_mod там файлы истории. меня интересуют те у кого есть create_bloodline",
+      "archivedAt": null,
+      "warnings": [
+        "20 of 20 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-agent-почитай этот чат. найди в гитхабе все чаты по схожей тем-2026-12-15T15-19-14-318Z.json",
+      "files": {
+        "json": "arena-agent-почитай этот чат. найди в гитхабе все чаты по схожей тем-2026-12-15T15-19-14-318Z.json",
+        "txt": "arena-agent-почитай этот чат. найди в гитхабе все чаты по схожей тем-2026-12-15T15-19-14-326Z.txt"
+      },
+      "inputFingerprint": "cf96e2de7f18d84e",
+      "conversationId": "01a26e8a-8992-749a-a579-3fe9fadc29d6",
+      "recordType": "agentic",
+      "title": "почитай этот чат. найди в гитхабе все чаты по схожей тематике.",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Представь образ goth baddie chick. Девушка которая любит-2026-12-15T15-19-11-482Z.json",
+      "files": {
+        "json": "arena-chat-Представь образ goth baddie chick. Девушка которая любит-2026-12-15T15-19-11-482Z.json",
+        "txt": "arena-chat-Представь образ goth baddie chick. Девушка которая любит-2026-12-15T15-19-11-483Z.txt"
+      },
+      "inputFingerprint": "01d9bcd01ed9480e",
+      "conversationId": "01a26b8a-6433-719c-9361-cacc70fa8bc7",
+      "recordType": "evaluation",
+      "title": "Представь образ goth baddie chick. Девушка которая любит всё мрачное\nА теперь представь НАСТОЯЩУЮ go",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Сделай заготовку (несколько вариантов) истории раскрываю-2026-12-15T15-19-11-652Z.json",
+      "files": {
+        "json": "arena-chat-Сделай заготовку (несколько вариантов) истории раскрываю-2026-12-15T15-19-11-652Z.json",
+        "txt": "arena-chat-Сделай заготовку (несколько вариантов) истории раскрываю-2026-12-15T15-19-11-654Z.txt"
+      },
+      "inputFingerprint": "39a198d0e0fcbb0d",
+      "conversationId": "01a26b80-53de-7252-806b-39801f1984e7",
+      "recordType": "evaluation",
+      "title": "Сделай заготовку (несколько вариантов) истории раскрывающей троп trophy wife. Я тот кто \"захватывает",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Средневековье. Хочу отыграть троп trophy wife -2026-12-15T15-19-10-840Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Средневековье. Хочу отыграть троп trophy wife -2026-12-15T15-19-10-840Z.json",
+        "txt": "arena-chat-Ролеплей. Средневековье. Хочу отыграть троп trophy wife -2026-12-15T15-19-10-842Z.txt"
+      },
+      "inputFingerprint": "417912e5864cdc19",
+      "conversationId": "01a26acf-1ad0-7cc7-8a5f-64993b598f9f",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Средневековье. Хочу отыграть троп trophy wife (но для женщины это окажется улучшением поло",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-agent-[https___www.reddit.com_r_thesims_comments_1bsx3rv_sims_-2026-12-15T15-19-28-903Z.json",
+      "files": {
+        "json": "arena-agent-[https___www.reddit.com_r_thesims_comments_1bsx3rv_sims_-2026-12-15T15-19-28-903Z.json",
+        "txt": "arena-agent-[https___www.reddit.com_r_thesims_comments_1bsx3rv_sims_-2026-12-15T15-19-28-907Z.txt"
+      },
+      "inputFingerprint": "1b62083cfc2800d3",
+      "conversationId": "01a26add-2d1f-7eb8-8681-37f7b4b7a01c",
+      "recordType": "agentic",
+      "title": "[https://www.reddit.com/r/thesims/comments/1bsx3rv/sims_4_guide_quick_way_to_boost_sims_4_fps_using/…",
+      "archivedAt": null,
+      "warnings": [
+        "24 of 24 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-agent-в репозитории архив. разархивируй-2026-12-15T15-19-24-209Z.json",
+      "files": {
+        "json": "arena-agent-в репозитории архив. разархивируй-2026-12-15T15-19-24-209Z.json",
+        "txt": "arena-agent-в репозитории архив. разархивируй-2026-12-15T15-19-24-216Z.txt"
+      },
+      "inputFingerprint": "848bc0e4d74ee633",
+      "conversationId": "01a269aa-61df-71c9-94d6-9702adba6a72",
+      "recordType": "agentic",
+      "title": "в репозитории архив. разархивируй",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-PukeyGoddesShotTrick что это-2026-12-15T15-19-22-634Z.json",
+      "files": {
+        "json": "arena-agent-PukeyGoddesShotTrick что это-2026-12-15T15-19-22-634Z.json",
+        "txt": "arena-agent-PukeyGoddesShotTrick что это-2026-12-15T15-19-22-636Z.txt"
+      },
+      "inputFingerprint": "1ba459ed7951dd02",
+      "conversationId": "01a269f2-2294-7913-a403-31b6ab0590f2",
+      "recordType": "agentic",
+      "title": "PukeyGoddesShotTrick что это",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-PukeyGoddesShotTrick. Знаешь игру_-2026-12-15T15-19-22-085Z.json",
+      "files": {
+        "json": "arena-chat-PukeyGoddesShotTrick. Знаешь игру_-2026-12-15T15-19-22-085Z.json",
+        "txt": "arena-chat-PukeyGoddesShotTrick. Знаешь игру_-2026-12-15T15-19-22-087Z.txt"
+      },
+      "inputFingerprint": "411bb3cf6721bf45",
+      "conversationId": "01a269e1-4fbb-76c9-ac7b-2c0eea4ffdcf",
+      "recordType": "evaluation",
+      "title": "PukeyGoddesShotTrick. Знаешь игру?",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-22-990Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-22-990Z.json",
+        "txt": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-22-995Z.txt"
+      },
+      "inputFingerprint": "479782a1581914dd",
+      "conversationId": "01a2664e-f74e-738d-a565-549ab5a71dd7",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын 16 лет. Сейчас с",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Draw Visigothic chick in very medieval style-2026-12-15T15-19-34-471Z.json",
+      "files": {
+        "json": "arena-chat-Draw Visigothic chick in very medieval style-2026-12-15T15-19-34-471Z.json",
+        "txt": "arena-chat-Draw Visigothic chick in very medieval style-2026-12-15T15-19-34-473Z.txt"
+      },
+      "inputFingerprint": "38e2a434ec553bff",
+      "conversationId": "01a268fd-593c-79b7-a748-8b9b6a776a4b",
+      "recordType": "evaluation",
+      "title": "Draw Visigothic chick in very medieval style",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-34-547Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-34-547Z.json",
+        "txt": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-34-549Z.txt"
+      },
+      "inputFingerprint": "46dcb7d5ec638039",
+      "conversationId": "01a2664d-5d01-7d7d-aeb2-b64041049300",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын - я, Виктор, 16",
+      "archivedAt": "2026-12-11 18:12:32.49+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-34-670Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-34-670Z.json",
+        "txt": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-34-671Z.txt"
+      },
+      "inputFingerprint": "46dcb7d5ec638039",
+      "conversationId": "01a2664d-0983-7862-bacb-4ee88e865564",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть сын - я, Виктор, 16",
+      "archivedAt": "2026-12-11 18:11:58.363+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-35-528Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-35-528Z.json",
+        "txt": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой японской женщины-2026-12-15T15-19-35-529Z.txt"
+      },
+      "inputFingerprint": "55ee4540ee9fdcba",
+      "conversationId": "01a2664b-005e-705d-beff-c576e397ed3a",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой японской женщины 38 лет (у которой есть я - Виктор, сын 16 л",
+      "archivedAt": "2026-12-11 18:12:11.446+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет (-2026-12-15T15-19-36-497Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет (-2026-12-15T15-19-36-497Z.json",
+        "txt": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет (-2026-12-15T15-19-36-503Z.txt"
+      },
+      "inputFingerprint": "acec0ca0cadee7c5",
+      "conversationId": "01a26485-5e91-7540-a61c-1d076b7bc655",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет (у которой дочь 21), которая пришла домой и х",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Поменяй их местами (наряды и позы)-2026-12-15T15-19-36-001Z.json",
+      "files": {
+        "json": "arena-chat-Поменяй их местами (наряды и позы)-2026-12-15T15-19-36-001Z.json",
+        "txt": "arena-chat-Поменяй их местами (наряды и позы)-2026-12-15T15-19-36-005Z.txt"
+      },
+      "inputFingerprint": "eec84b4bbc01d3a3",
+      "conversationId": "01a2658c-99a0-779b-832d-5e58df9c2c3e",
+      "recordType": "evaluation",
+      "title": "Поменяй их местами (наряды и позы)",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-Найди или составь минмаксерскую, но РАЗМЕРЕННУЮ стратеги-2026-12-15T15-19-38-901Z.json",
+      "files": {
+        "json": "arena-agent-Найди или составь минмаксерскую, но РАЗМЕРЕННУЮ стратеги-2026-12-15T15-19-38-901Z.json",
+        "txt": "arena-agent-Найди или составь минмаксерскую, но РАЗМЕРЕННУЮ стратеги-2026-12-15T15-19-38-908Z.txt"
+      },
+      "inputFingerprint": "0a656a035351a91b",
+      "conversationId": "01a26572-10d7-7740-9394-698f86a1adbb",
+      "recordType": "agentic",
+      "title": "Найди или составь минмаксерскую, но РАЗМЕРЕННУЮ стратегию прогрессии по игре Slime Rancher 1 (умею п…",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Сделай изображение девушки у которой был бы наряд гармон-2026-12-15T15-19-36-074Z.json",
+      "files": {
+        "json": "arena-chat-Сделай изображение девушки у которой был бы наряд гармон-2026-12-15T15-19-36-074Z.json",
+        "txt": "arena-chat-Сделай изображение девушки у которой был бы наряд гармон-2026-12-15T15-19-36-078Z.txt"
+      },
+      "inputFingerprint": "d2296d1e35a24adc",
+      "conversationId": "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+      "recordType": "evaluation",
+      "title": "Сделай изображение девушки у которой был бы наряд гармонично объединяющий оригинальные наряды обеих",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет (-2026-12-15T15-19-44-813Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет (-2026-12-15T15-19-44-813Z.json",
+        "txt": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет (-2026-12-15T15-19-44-817Z.txt"
+      },
+      "inputFingerprint": "e80a8af6751f14b2",
+      "conversationId": "01a263cd-fa14-7c01-b8ee-16f2a9d8cfcb",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет (у которой дочь 21), которая пришла домой и х",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет, -2026-12-15T15-19-46-141Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет, -2026-12-15T15-19-46-141Z.json",
+        "txt": "arena-chat-Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет, -2026-12-15T15-19-46-147Z.txt"
+      },
+      "inputFingerprint": "649dfb5917757ee9",
+      "conversationId": "01a26119-1fef-7a4c-8cc6-e5a013f68176",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Опиши вечер уставшей одинокой женщины 38 лет, которая пришла домой и хочет расслабиться на",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Добавь вариации нижнему пожеланию__Спокойной ночи, Лиляя-2026-12-15T15-19-44-696Z.json",
+      "files": {
+        "json": "arena-chat-Добавь вариации нижнему пожеланию__Спокойной ночи, Лиляя-2026-12-15T15-19-44-696Z.json",
+        "txt": "arena-chat-Добавь вариации нижнему пожеланию__Спокойной ночи, Лиляя-2026-12-15T15-19-44-697Z.txt"
+      },
+      "inputFingerprint": "be520b9b1b76dcc5",
+      "conversationId": "01a261ad-7623-7fcc-90da-5f157b8c3381",
+      "recordType": "evaluation",
+      "title": "Добавь вариации нижнему пожеланию\n\nСпокойной ночи, Лиляяя))\nОчень очень очень очень очень очень очен",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-прочитай-2026-12-15T15-19-48-232Z.json",
+      "files": {
+        "json": "arena-agent-прочитай-2026-12-15T15-19-48-232Z.json",
+        "txt": "arena-agent-прочитай-2026-12-15T15-19-48-233Z.txt"
+      },
+      "inputFingerprint": "c6e0b4470ae18d69",
+      "conversationId": "01a260fa-0100-7bf5-814a-bd3c69b5fc39",
+      "recordType": "agentic",
+      "title": "прочитай",
+      "archivedAt": null,
+      "warnings": [
+        "11 of 11 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-agent-я добавил в гитхаб архив и два файла. вытащи и рассортир-2026-12-15T15-19-49-417Z.json",
+      "files": {
+        "json": "arena-agent-я добавил в гитхаб архив и два файла. вытащи и рассортир-2026-12-15T15-19-49-417Z.json",
+        "txt": "arena-agent-я добавил в гитхаб архив и два файла. вытащи и рассортир-2026-12-15T15-19-49-424Z.txt"
+      },
+      "inputFingerprint": "1af72a56a224cbb2",
+      "conversationId": "01a2608a-0e0f-7d20-8ec5-a59de130e442",
+      "recordType": "agentic",
+      "title": "я добавил в гитхаб архив и два файла. вытащи и рассортируй чаты",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-Goth girls of Skyrim-2026-12-15T15-19-55-663Z.json",
+      "files": {
+        "json": "arena-agent-Goth girls of Skyrim-2026-12-15T15-19-55-663Z.json",
+        "txt": "arena-agent-Goth girls of Skyrim-2026-12-15T15-19-55-666Z.txt"
+      },
+      "inputFingerprint": "6e557a3cc82f5a17",
+      "conversationId": "01a24a41-9b18-79f1-afe9-180caa0e37d6",
+      "recordType": "agentic",
+      "title": "Goth girls of Skyrim",
+      "archivedAt": null,
+      "warnings": [
+        "3 of 17 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-agent-найди чаты по учебной программе английского языка. темы -2026-12-15T15-19-58-288Z.json",
+      "files": {
+        "json": "arena-agent-найди чаты по учебной программе английского языка. темы -2026-12-15T15-19-58-288Z.json",
+        "txt": "arena-agent-найди чаты по учебной программе английского языка. темы -2026-12-15T15-19-58-294Z.txt"
+      },
+      "inputFingerprint": "8ebf87f81fd6131e",
+      "conversationId": "01a2601d-322d-74e5-9460-e474be196a87",
+      "recordType": "agentic",
+      "title": "найди чаты по учебной программе английского языка. темы и домашние задания. какое последнее число ко…",
+      "archivedAt": null,
+      "warnings": [
+        "51 of 51 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-04-615Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-04-615Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-04-620Z.txt"
+      },
+      "inputFingerprint": "9a47ca45432ff496",
+      "conversationId": "01a25ce7-c85c-7a48-84f9-400d030efe9d",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-01-334Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-01-334Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-01-335Z.txt"
+      },
+      "inputFingerprint": "15a2ba1ed65f476c",
+      "conversationId": "01a25ce4-e47c-7a15-a882-7448276e2342",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": "2026-12-09 22:23:17.718+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-01-579Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-01-579Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-01-583Z.txt"
+      },
+      "inputFingerprint": "c892ef47c0ef9b67",
+      "conversationId": "01a25b19-93b9-7e27-a23c-a6311ebc2c09",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Если бы в CK2 можно было увидеть библейского Адама (но и-2026-12-15T15-20-07-362Z.json",
+      "files": {
+        "json": "arena-chat-Если бы в CK2 можно было увидеть библейского Адама (но и-2026-12-15T15-20-07-362Z.json",
+        "txt": "arena-chat-Если бы в CK2 можно было увидеть библейского Адама (но и-2026-12-15T15-20-07-363Z.txt"
+      },
+      "inputFingerprint": "93dc95a8d9cebb23",
+      "conversationId": "01a25b85-b6f8-754d-bba6-59d587f7fa87",
+      "recordType": "evaluation",
+      "title": "Если бы в CK2 можно было увидеть библейского Адама (но из аниме \"повесть о конце света\"), какие бы х",
+      "archivedAt": "2026-12-10 08:33:48.4+00"
+    },
+    {
+      "fileName": "arena-chat-Если бы в CK2 можно было увидеть библейского Адама, каки-2026-12-15T15-20-07-558Z.json",
+      "files": {
+        "json": "arena-chat-Если бы в CK2 можно было увидеть библейского Адама, каки-2026-12-15T15-20-07-558Z.json",
+        "txt": "arena-chat-Если бы в CK2 можно было увидеть библейского Адама, каки-2026-12-15T15-20-07-559Z.txt"
+      },
+      "inputFingerprint": "33806aaf96cdcdcf",
+      "conversationId": "01a25b80-6d05-7fdd-936d-f5792ada9676",
+      "recordType": "evaluation",
+      "title": "Если бы в CK2 можно было увидеть библейского Адама, какие бы характеристики у него были. Какая blood",
+      "archivedAt": "2026-12-10 08:33:50.369+00"
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-07-721Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-07-721Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-07-725Z.txt"
+      },
+      "inputFingerprint": "ad1bc88fd0ca6403",
+      "conversationId": "01a25a97-7b3d-7b29-834b-9e5296364bb0",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-15-344Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-15-344Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-15-350Z.txt"
+      },
+      "inputFingerprint": "a4bd8eba43b7b831",
+      "conversationId": "01a2599e-28a8-7e09-bc75-76134d5ad46c",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-09-734Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-09-734Z.json",
+        "txt": "arena-chat-Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. -2026-12-15T15-20-09-744Z.txt"
+      },
+      "inputFingerprint": "e10a901c9e8d8b9a",
+      "conversationId": "01a2556a-5405-7fb1-81c4-3bd682a76fdc",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Detroit Become Human. Я Виктор Кросс, 19 лет. Родители подарили мне андроида который бы сл",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Бяша из _Зайчика_. Нарисуй как девочку-2026-12-15T15-20-20-157Z.json",
+      "files": {
+        "json": "arena-chat-Бяша из _Зайчика_. Нарисуй как девочку-2026-12-15T15-20-20-157Z.json",
+        "txt": "arena-chat-Бяша из _Зайчика_. Нарисуй как девочку-2026-12-15T15-20-20-159Z.txt"
+      },
+      "inputFingerprint": "d566ee11633ede2d",
+      "conversationId": "01a2592c-f434-708e-a491-4d86a1e821ee",
+      "recordType": "evaluation",
+      "title": "Бяша из \"Зайчика\". Нарисуй как девочку",
+      "archivedAt": "2026-12-10 13:31:52.346+00"
+    },
+    {
+      "fileName": "arena-chat-Виктор Цой. Изобрази как женщину-2026-12-15T15-20-20-131Z.json",
+      "files": {
+        "json": "arena-chat-Виктор Цой. Изобрази как женщину-2026-12-15T15-20-20-131Z.json",
+        "txt": "arena-chat-Виктор Цой. Изобрази как женщину-2026-12-15T15-20-20-132Z.txt"
+      },
+      "inputFingerprint": "c47386105eaa97ba",
+      "conversationId": "01a2592b-dfad-7909-80fd-bdc5e36b933e",
+      "recordType": "evaluation",
+      "title": "Виктор Цой. Изобрази как женщину",
+      "archivedAt": "2026-12-10 13:34:02.432+00"
+    },
+    {
+      "fileName": "arena-chat-Нарисуй Грина как hot женщину-2026-12-15T15-20-20-220Z.json",
+      "files": {
+        "json": "arena-chat-Нарисуй Грина как hot женщину-2026-12-15T15-20-20-220Z.json",
+        "txt": "arena-chat-Нарисуй Грина как hot женщину-2026-12-15T15-20-20-227Z.txt"
+      },
+      "inputFingerprint": "a047006872ea39ac",
+      "conversationId": "01a2570d-540a-7594-ac71-54ad01703f28",
+      "recordType": "evaluation",
+      "title": "Нарисуй Грина как hot женщину",
+      "archivedAt": "2026-12-10 13:38:07.163+00",
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Опиши POV одинокой разведённой японской женщины (39 лет,-2026-12-15T15-20-18-635Z.json",
+      "files": {
+        "json": "arena-chat-Опиши POV одинокой разведённой японской женщины (39 лет,-2026-12-15T15-20-18-635Z.json",
+        "txt": "arena-chat-Опиши POV одинокой разведённой японской женщины (39 лет,-2026-12-15T15-20-18-639Z.txt"
+      },
+      "inputFingerprint": "e81bc79368d0bd56",
+      "conversationId": "01a25724-c3b6-7530-b023-adb5161029f0",
+      "recordType": "evaluation",
+      "title": "Опиши POV одинокой разведённой японской женщины (39 лет, оффис леди, обычная не руководящая должност",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Мульт Рапунцель (но гендербенд). Я парень с дл-2026-12-15T15-20-20-445Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Мульт Рапунцель (но гендербенд). Я парень с дл-2026-12-15T15-20-20-445Z.json",
+        "txt": "arena-chat-Ролеплей. Мульт Рапунцель (но гендербенд). Я парень с дл-2026-12-15T15-20-20-446Z.txt"
+      },
+      "inputFingerprint": "6e5f9d1a8916299c",
+      "conversationId": "01a25714-2e5a-7464-97cf-c5ae40880f17",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Мульт Рапунцель (но гендербенд). Я парень с длинными волшебными волосами, который жил всё",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Игра Portal 2. В моём обычном мире ненадолго о-2026-12-15T15-20-22-184Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Игра Portal 2. В моём обычном мире ненадолго о-2026-12-15T15-20-22-184Z.json",
+        "txt": "arena-chat-Ролеплей. Игра Portal 2. В моём обычном мире ненадолго о-2026-12-15T15-20-22-185Z.txt"
+      },
+      "inputFingerprint": "680bf0b80dbd23e4",
+      "conversationId": "01a254e9-d6ba-730b-8e8c-fa7857922c7b",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Игра Portal 2. В моём обычном мире ненадолго открывается портал и из него, на мою кровать,",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Игра Portal 2. В моём обычном мире ненадолго о-2026-12-15T15-20-32-274Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Игра Portal 2. В моём обычном мире ненадолго о-2026-12-15T15-20-32-274Z.json",
+        "txt": "arena-chat-Ролеплей. Игра Portal 2. В моём обычном мире ненадолго о-2026-12-15T15-20-32-279Z.txt"
+      },
+      "inputFingerprint": "6001cdad0a73ed62",
+      "conversationId": "01a25451-1d0e-76aa-8099-5a0156598e9d",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Игра Portal 2. В моём обычном мире ненадолго открывается портал и из него, на мою кровать,",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-chat-Ролеплей. Я попаданец в Антона из вселенной _Зайчик_. На-2026-12-15T15-20-23-225Z.json",
+      "files": {
+        "json": "arena-chat-Ролеплей. Я попаданец в Антона из вселенной _Зайчик_. На-2026-12-15T15-20-23-225Z.json",
+        "txt": "arena-chat-Ролеплей. Я попаданец в Антона из вселенной _Зайчик_. На-2026-12-15T15-20-23-236Z.txt"
+      },
+      "inputFingerprint": "7849673cbdd2baa5",
+      "conversationId": "01a2524c-3856-7a28-b54e-d9e683a065c8",
+      "recordType": "evaluation",
+      "title": "Ролеплей. Я попаданец в Антона из вселенной \"Зайчик\". Начало",
+      "archivedAt": null,
+      "warnings": [
+        "Some assistant generations have a non-success status; see individual message statuses in the TXT or JSON."
+      ]
+    },
+    {
+      "fileName": "arena-agent-What is _makowka picrew__ Can you work with it_ Or draw -2026-12-15T15-20-34-845Z.json",
+      "files": {
+        "json": "arena-agent-What is _makowka picrew__ Can you work with it_ Or draw -2026-12-15T15-20-34-845Z.json",
+        "txt": "arena-agent-What is _makowka picrew__ Can you work with it_ Or draw -2026-12-15T15-20-34-846Z.txt"
+      },
+      "inputFingerprint": "53fa5b907241935f",
+      "conversationId": "01a25211-1ca8-7432-83ef-6f3a9b5fb711",
+      "recordType": "agentic",
+      "title": "What is \"makowka picrew\"? Can you work with it? Or draw like it?",
+      "archivedAt": null,
+      "warnings": [
+        "5 of 5 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-agent-[https___twitter.com_ArgosOrnstein_status_17742047480207-2026-12-15T15-20-29-552Z.json",
+      "files": {
+        "json": "arena-agent-[https___twitter.com_ArgosOrnstein_status_17742047480207-2026-12-15T15-20-29-552Z.json",
+        "txt": "arena-agent-[https___twitter.com_ArgosOrnstein_status_17742047480207-2026-12-15T15-20-29-555Z.txt"
+      },
+      "inputFingerprint": "a82b12b1479ed86a",
+      "conversationId": "01a25208-d714-78d9-9f69-31bd3212fb77",
+      "recordType": "agentic",
+      "title": "[https://twitter.com/ArgosOrnstein/status/1774204748020769046](https://twitter.com/ArgosOrnstein/sta…",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-Я загрузил на гугл my_disk_1 несколько видео и скриншото-2026-12-15T15-20-34-217Z.json",
+      "files": {
+        "json": "arena-agent-Я загрузил на гугл my_disk_1 несколько видео и скриншото-2026-12-15T15-20-34-217Z.json",
+        "txt": "arena-agent-Я загрузил на гугл my_disk_1 несколько видео и скриншото-2026-12-15T15-20-34-219Z.txt"
+      },
+      "inputFingerprint": "7851f8662b8b282f",
+      "conversationId": "01a25202-38c2-7ee7-8215-312417689baa",
+      "recordType": "agentic",
+      "title": "Я загрузил на гугл my_disk_1 несколько видео и скриншотов (на некоторых скринах ссылки на автора) не…",
+      "archivedAt": null,
+      "warnings": [
+        "16 of 16 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-agent-[https___t.me_foldergames](https___t.me_foldergames)__По-2026-12-15T15-20-35-243Z.json",
+      "files": {
+        "json": "arena-agent-[https___t.me_foldergames](https___t.me_foldergames)__По-2026-12-15T15-20-35-243Z.json",
+        "txt": "arena-agent-[https___t.me_foldergames](https___t.me_foldergames)__По-2026-12-15T15-20-35-245Z.txt"
+      },
+      "inputFingerprint": "8a43b76f0859b14d",
+      "conversationId": "01a24d20-0dd2-7260-ab75-13268a78b539",
+      "recordType": "agentic",
+      "title": "[https://t.me/foldergames](https://t.me/foldergames)\n\nПоищи програмистские интересности",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-[https___share.google_aimode_9cBI75nECWaczz0ag](https___-2026-12-15T15-20-36-066Z.json",
+      "files": {
+        "json": "arena-agent-[https___share.google_aimode_9cBI75nECWaczz0ag](https___-2026-12-15T15-20-36-066Z.json",
+        "txt": "arena-agent-[https___share.google_aimode_9cBI75nECWaczz0ag](https___-2026-12-15T15-20-36-070Z.txt"
+      },
+      "inputFingerprint": "114f028cc9c6c422",
+      "conversationId": "01a24c07-6097-7dfa-9996-bd747ea5b031",
+      "recordType": "agentic",
+      "title": "[https://share.google/aimode/9cBI75nECWaczz0ag](https://share.google/aimode/9cBI75nECWaczz0ag)\n\nМоже…",
+      "archivedAt": "2026-12-10 13:49:30.358+00"
+    },
+    {
+      "fileName": "arena-agent-Skyrim. Research about the idea of stealing NPC's things-2026-12-15T15-20-40-502Z.json",
+      "files": {
+        "json": "arena-agent-Skyrim. Research about the idea of stealing NPC's things-2026-12-15T15-20-40-502Z.json",
+        "txt": "arena-agent-Skyrim. Research about the idea of stealing NPC's things-2026-12-15T15-20-40-505Z.txt"
+      },
+      "inputFingerprint": "62d6fcc613000f24",
+      "conversationId": "01a24b90-483e-7a76-bcee-b2b7e4c27db4",
+      "recordType": "agentic",
+      "title": "Skyrim. Research about the idea of stealing NPC's things, enchanting, and putting back in their pock…",
+      "archivedAt": null,
+      "warnings": [
+        "4 of 7 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-agent-Идея. В скайриме воровать у именных npc их одежду и зача-2026-12-15T15-20-38-733Z.json",
+      "files": {
+        "json": "arena-agent-Идея. В скайриме воровать у именных npc их одежду и зача-2026-12-15T15-20-38-733Z.json",
+        "txt": "arena-agent-Идея. В скайриме воровать у именных npc их одежду и зача-2026-12-15T15-20-38-735Z.txt"
+      },
+      "inputFingerprint": "e47ec8d27a0235d2",
+      "conversationId": "01a24b7e-9003-7d8f-95a6-cd0b01c50347",
+      "recordType": "agentic",
+      "title": "Идея. В скайриме воровать у именных npc их одежду и зачаровывать по полной, а потом ложить обратно. …",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-[https___iskrabot.ru_ii-pomoshchnik__utm_campaign=ozon_n-2026-12-15T15-20-42-855Z.json",
+      "files": {
+        "json": "arena-agent-[https___iskrabot.ru_ii-pomoshchnik__utm_campaign=ozon_n-2026-12-15T15-20-42-855Z.json",
+        "txt": "arena-agent-[https___iskrabot.ru_ii-pomoshchnik__utm_campaign=ozon_n-2026-12-15T15-20-42-856Z.txt"
+      },
+      "inputFingerprint": "8f3c35750f84a3a2",
+      "conversationId": "01a24b68-b37a-7a61-bef6-288aa4d70856",
+      "recordType": "agentic",
+      "title": "[https://iskrabot.ru/ii-pomoshchnik/?utm_campaign=ozon_native_pilot&utm_content=82_office&utm_medium…",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-Sims 4. Я выбрал черты Гений, Карьерист, Книжный червь. -2026-12-15T15-20-43-039Z.json",
+      "files": {
+        "json": "arena-agent-Sims 4. Я выбрал черты Гений, Карьерист, Книжный червь. -2026-12-15T15-20-43-039Z.json",
+        "txt": "arena-agent-Sims 4. Я выбрал черты Гений, Карьерист, Книжный червь. -2026-12-15T15-20-43-041Z.txt"
+      },
+      "inputFingerprint": "8949aba65fae05bc",
+      "conversationId": "01a24a65-8386-7088-81d1-deed8b15a543",
+      "recordType": "agentic",
+      "title": "Sims 4. Я выбрал черты Гений, Карьерист, Книжный червь. Цель жизни \"Человек эпохи Возрождения\". (Пой…",
+      "archivedAt": null,
+      "warnings": [
+        "2 of 2 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    },
+    {
+      "fileName": "arena-agent-Мурим vs Мурино-2026-12-15T15-20-45-256Z.json",
+      "files": {
+        "json": "arena-agent-Мурим vs Мурино-2026-12-15T15-20-45-256Z.json",
+        "txt": "arena-agent-Мурим vs Мурино-2026-12-15T15-20-45-258Z.txt"
+      },
+      "inputFingerprint": "73f9d61d381cf4af",
+      "conversationId": "01a24797-af0d-7bba-a07a-c968edef7418",
+      "recordType": "agentic",
+      "title": "Мурим vs Мурино",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-прочитай эти документы. проверь всё ли хорошо-2026-12-15T15-20-44-082Z.json",
+      "files": {
+        "json": "arena-agent-прочитай эти документы. проверь всё ли хорошо-2026-12-15T15-20-44-082Z.json",
+        "txt": "arena-agent-прочитай эти документы. проверь всё ли хорошо-2026-12-15T15-20-44-084Z.txt"
+      },
+      "inputFingerprint": "c6b8bb482d8d14cf",
+      "conversationId": "01a24773-f96f-7172-89f9-510a0ba25d99",
+      "recordType": "agentic",
+      "title": "прочитай эти документы. проверь всё ли хорошо",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-@dvcminh.ascii__Я загрузил в гугл диск видео этого автор-2026-12-15T15-20-47-082Z.json",
+      "files": {
+        "json": "arena-agent-@dvcminh.ascii__Я загрузил в гугл диск видео этого автор-2026-12-15T15-20-47-082Z.json",
+        "txt": "arena-agent-@dvcminh.ascii__Я загрузил в гугл диск видео этого автор-2026-12-15T15-20-47-085Z.txt"
+      },
+      "inputFingerprint": "26b613d01d275a9f",
+      "conversationId": "01a24723-47d5-7fd2-a737-07c8c4069708",
+      "recordType": "agentic",
+      "title": "@dvcminh.ascii\n\nЯ загрузил в гугл диск видео этого автора. Посмотри что ты можешь найти",
+      "archivedAt": null
+    },
+    {
+      "fileName": "arena-agent-я загрузил на гитхаб rar архив с последними чатами-2026-12-15T15-20-49-255Z.json",
+      "files": {
+        "json": "arena-agent-я загрузил на гитхаб rar архив с последними чатами-2026-12-15T15-20-49-255Z.json",
+        "txt": "arena-agent-я загрузил на гитхаб rar архив с последними чатами-2026-12-15T15-20-49-264Z.txt"
+      },
+      "inputFingerprint": "a3b0a72afc67b067",
+      "conversationId": "01a24676-4666-7b1b-b8e2-d11b72c23bae",
+      "recordType": "agentic",
+      "title": "я загрузил на гитхаб rar архив с последними чатами",
+      "archivedAt": null,
+      "warnings": [
+        "1 of 53 reasoning part(s) arrived empty from Arena — this model/run does not disclose reasoning text in the transcript; this export contains no reasoning data for those parts."
+      ]
+    }
+  ],
+  "failedExports": [],
+  "unarchivedInArena": [
+    "01a27966-82a5-728c-989e-1ccc345d9dbd",
+    "01a2795e-058c-7b58-ab50-358a667f9e7b",
+    "01a27958-0ce0-7a18-9b5c-acd615fa0046",
+    "01a278e8-0c04-7fe8-a1d4-5d699676c3d2",
+    "01a2789e-b190-7fac-bb92-7a082fc7f0be",
+    "01a278a7-c976-7b53-ad26-3985450fa725",
+    "01a2789c-ca7a-7285-9c7e-a38f7467c426",
+    "01a27898-994b-7667-8ba2-741ea530ddd3",
+    "01a27896-d54a-7127-bcc5-a0f69fae534d",
+    "01a2785c-7620-7688-b0a5-f8b0067e51f4",
+    "01a2747a-d083-7b7b-a9b3-39a720a483ac",
+    "01a27424-88f0-76d2-80ad-d3564bf8290f",
+    "01a2749f-55dd-7e8b-8358-25fabba78208",
+    "01a256e0-8b4c-7f78-aa2c-797583afda63",
+    "01a274a9-d924-7f28-af48-222e20a426f7",
+    "01a27430-2e6e-70ec-907e-1563c21aacd8",
+    "01a27419-614c-72eb-abfc-b19247727751",
+    "01a27411-c9b9-7f70-b816-9fd030027aea",
+    "01a27368-2222-75cc-8f12-cdb989e069c8",
+    "01a273d3-5788-74d3-800c-35d7e2848219",
+    "01a27393-19ff-71d0-8c56-6d46f6187bce",
+    "01a2735c-0b70-7bee-a242-43614a55f6d0",
+    "01a27343-0c71-7f4d-9779-b0792ef71cbf",
+    "01a27123-2533-7b92-ad28-6fbcd5697f31",
+    "01a272d1-f4f8-738a-bf60-4e42f479eb6c",
+    "01a27120-dd76-79fb-943f-9f1511ef131c",
+    "01a27118-902d-72fc-93ab-3516ddcccca1",
+    "01a26c45-f262-70be-b370-91c28b6c2d60",
+    "01a270e8-bcc7-780b-be24-53efefb067ef",
+    "01a270e2-4170-71b1-9f35-1415193ad32d",
+    "01a270d9-e4c4-705e-9e51-e896012c41ed",
+    "01a2709d-7427-79e7-9d90-e0d755259388",
+    "01a27095-f7ed-783d-a0ba-bf6460da0c32",
+    "01a27085-d08f-7c33-894e-594d1c627b71",
+    "01a2707e-816a-70a4-91cd-3766ced0d060",
+    "01a2707a-967f-7f1d-8515-84fbc9eae461",
+    "01a2706e-810f-7c80-b74c-d551ecb9b4eb",
+    "01a2706c-b223-79bf-bfa5-0632745966c3",
+    "01a2705a-010e-774d-b84b-6300170644b1",
+    "01a26a1d-f392-72aa-802b-7672bb42f6d9",
+    "01a26e8a-8992-749a-a579-3fe9fadc29d6",
+    "01a26b8a-6433-719c-9361-cacc70fa8bc7",
+    "01a26b80-53de-7252-806b-39801f1984e7",
+    "01a26acf-1ad0-7cc7-8a5f-64993b598f9f",
+    "01a26add-2d1f-7eb8-8681-37f7b4b7a01c",
+    "01a269aa-61df-71c9-94d6-9702adba6a72",
+    "01a269f2-2294-7913-a403-31b6ab0590f2",
+    "01a269e1-4fbb-76c9-ac7b-2c0eea4ffdcf",
+    "01a2664e-f74e-738d-a565-549ab5a71dd7",
+    "01a268fd-593c-79b7-a748-8b9b6a776a4b",
+    "01a26485-5e91-7540-a61c-1d076b7bc655",
+    "01a2658c-99a0-779b-832d-5e58df9c2c3e",
+    "01a26572-10d7-7740-9394-698f86a1adbb",
+    "01a26353-847c-762b-8b2f-c9c1b8ac302f",
+    "01a263cd-fa14-7c01-b8ee-16f2a9d8cfcb",
+    "01a26119-1fef-7a4c-8cc6-e5a013f68176",
+    "01a261ad-7623-7fcc-90da-5f157b8c3381",
+    "01a260fa-0100-7bf5-814a-bd3c69b5fc39",
+    "01a2608a-0e0f-7d20-8ec5-a59de130e442",
+    "01a24a41-9b18-79f1-afe9-180caa0e37d6",
+    "01a2601d-322d-74e5-9460-e474be196a87",
+    "01a25ce7-c85c-7a48-84f9-400d030efe9d",
+    "01a25b19-93b9-7e27-a23c-a6311ebc2c09",
+    "01a25a97-7b3d-7b29-834b-9e5296364bb0",
+    "01a2599e-28a8-7e09-bc75-76134d5ad46c",
+    "01a2556a-5405-7fb1-81c4-3bd682a76fdc",
+    "01a25724-c3b6-7530-b023-adb5161029f0",
+    "01a25714-2e5a-7464-97cf-c5ae40880f17",
+    "01a254e9-d6ba-730b-8e8c-fa7857922c7b",
+    "01a25451-1d0e-76aa-8099-5a0156598e9d",
+    "01a2524c-3856-7a28-b54e-d9e683a065c8",
+    "01a25211-1ca8-7432-83ef-6f3a9b5fb711",
+    "01a25208-d714-78d9-9f69-31bd3212fb77",
+    "01a25202-38c2-7ee7-8215-312417689baa",
+    "01a24d20-0dd2-7260-ab75-13268a78b539",
+    "01a24b90-483e-7a76-bcee-b2b7e4c27db4",
+    "01a24b7e-9003-7d8f-95a6-cd0b01c50347",
+    "01a24b68-b37a-7a61-bef6-288aa4d70856",
+    "01a24a65-8386-7088-81d1-deed8b15a543",
+    "01a24797-af0d-7bba-a07a-c968edef7418",
+    "01a24773-f96f-7172-89f9-510a0ba25d99",
+    "01a24723-47d5-7fd2-a737-07c8c4069708",
+    "01a24676-4666-7b1b-b8e2-d11b72c23bae"
+  ],
+  "warnings": [
+    "Attachments and workspace files are not downloaded; links may expire.",
+    "Tool outputs are preserved as recorded; the exporter does not re-run tools or retrieve omitted fetch_page chunks/read_file ranges or unavailable image bytes.",
+    "83 exported chat(s) have no archivedAt timestamp (01a27966-82a5-728c-989e-1ccc345d9dbd, 01a2795e-058c-7b58-ab50-358a667f9e7b, 01a27958-0ce0-7a18-9b5c-acd615fa0046, 01a278e8-0c04-7fe8-a1d4-5d699676c3d2, 01a2789e-b190-7fac-bb92-7a082fc7f0be, 01a278a7-c976-7b53-ad26-3985450fa725, 01a2789c-ca7a-7285-9c7e-a38f7467c426, 01a27898-994b-7667-8ba2-741ea530ddd3, 01a27896-d54a-7127-bcc5-a0f69fae534d, 01a2785c-7620-7688-b0a5-f8b0067e51f4, 01a2747a-d083-7b7b-a9b3-39a720a483ac, 01a27424-88f0-76d2-80ad-d3564bf8290f, 01a2749f-55dd-7e8b-8358-25fabba78208, 01a256e0-8b4c-7f78-aa2c-797583afda63, 01a274a9-d924-7f28-af48-222e20a426f7, 01a27430-2e6e-70ec-907e-1563c21aacd8, 01a27419-614c-72eb-abfc-b19247727751, 01a27411-c9b9-7f70-b816-9fd030027aea, 01a27368-2222-75cc-8f12-cdb989e069c8, 01a273d3-5788-74d3-800c-35d7e2848219, 01a27393-19ff-71d0-8c56-6d46f6187bce, 01a2735c-0b70-7bee-a242-43614a55f6d0, 01a27343-0c71-7f4d-9779-b0792ef71cbf, 01a27123-2533-7b92-ad28-6fbcd5697f31, 01a272d1-f4f8-738a-bf60-4e42f479eb6c, 01a27120-dd76-79fb-943f-9f1511ef131c, 01a27118-902d-72fc-93ab-3516ddcccca1, 01a26c45-f262-70be-b370-91c28b6c2d60, 01a270e8-bcc7-780b-be24-53efefb067ef, 01a270e2-4170-71b1-9f35-1415193ad32d, 01a270d9-e4c4-705e-9e51-e896012c41ed, 01a2709d-7427-79e7-9d90-e0d755259388, 01a27095-f7ed-783d-a0ba-bf6460da0c32, 01a27085-d08f-7c33-894e-594d1c627b71, 01a2707e-816a-70a4-91cd-3766ced0d060, 01a2707a-967f-7f1d-8515-84fbc9eae461, 01a2706e-810f-7c80-b74c-d551ecb9b4eb, 01a2706c-b223-79bf-bfa5-0632745966c3, 01a2705a-010e-774d-b84b-6300170644b1, 01a26a1d-f392-72aa-802b-7672bb42f6d9, 01a26e8a-8992-749a-a579-3fe9fadc29d6, 01a26b8a-6433-719c-9361-cacc70fa8bc7, 01a26b80-53de-7252-806b-39801f1984e7, 01a26acf-1ad0-7cc7-8a5f-64993b598f9f, 01a26add-2d1f-7eb8-8681-37f7b4b7a01c, 01a269aa-61df-71c9-94d6-9702adba6a72, 01a269f2-2294-7913-a403-31b6ab0590f2, 01a269e1-4fbb-76c9-ac7b-2c0eea4ffdcf, 01a2664e-f74e-738d-a565-549ab5a71dd7, 01a268fd-593c-79b7-a748-8b9b6a776a4b, 01a26485-5e91-7540-a61c-1d076b7bc655, 01a2658c-99a0-779b-832d-5e58df9c2c3e, 01a26572-10d7-7740-9394-698f86a1adbb, 01a26353-847c-762b-8b2f-c9c1b8ac302f, 01a263cd-fa14-7c01-b8ee-16f2a9d8cfcb, 01a26119-1fef-7a4c-8cc6-e5a013f68176, 01a261ad-7623-7fcc-90da-5f157b8c3381, 01a260fa-0100-7bf5-814a-bd3c69b5fc39, 01a2608a-0e0f-7d20-8ec5-a59de130e442, 01a24a41-9b18-79f1-afe9-180caa0e37d6, 01a2601d-322d-74e5-9460-e474be196a87, 01a25ce7-c85c-7a48-84f9-400d030efe9d, 01a25b19-93b9-7e27-a23c-a6311ebc2c09, 01a25a97-7b3d-7b29-834b-9e5296364bb0, 01a2599e-28a8-7e09-bc75-76134d5ad46c, 01a2556a-5405-7fb1-81c4-3bd682a76fdc, 01a25724-c3b6-7530-b023-adb5161029f0, 01a25714-2e5a-7464-97cf-c5ae40880f17, 01a254e9-d6ba-730b-8e8c-fa7857922c7b, 01a25451-1d0e-76aa-8099-5a0156598e9d, 01a2524c-3856-7a28-b54e-d9e683a065c8, 01a25211-1ca8-7432-83ef-6f3a9b5fb711, 01a25208-d714-78d9-9f69-31bd3212fb77, 01a25202-38c2-7ee7-8215-312417689baa, 01a24d20-0dd2-7260-ab75-13268a78b539, 01a24b90-483e-7a76-bcee-b2b7e4c27db4, 01a24b7e-9003-7d8f-95a6-cd0b01c50347, 01a24b68-b37a-7a61-bef6-288aa4d70856, 01a24a65-8386-7088-81d1-deed8b15a543, 01a24797-af0d-7bba-a07a-c968edef7418, 01a24773-f96f-7172-89f9-510a0ba25d99, 01a24723-47d5-7fd2-a737-07c8c4069708, 01a24676-4666-7b1b-b8e2-d11b72c23bae) and may not be archived in Arena; for those this export may be the only copy."
+  ]
+}

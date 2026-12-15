@@ -1,0 +1,2444 @@
+{
+  "schema": 2,
+  "exporterVersion": "2.6.0-beta.6",
+  "kind": "batch",
+  "startedAt": "2026-12-15T15:18:11.951Z",
+  "elapsedMsBeforeZipFinish": 174805,
+  "browser": {
+    "family": "Firefox",
+    "version": "160.0"
+  },
+  "history": {
+    "status": "complete",
+    "pages": 2,
+    "entries": 100,
+    "durationMs": 1442
+  },
+  "summary": {
+    "selected": 100,
+    "success": 100,
+    "failed": 0,
+    "attachmentsIncluded": false,
+    "recovered": 0,
+    "formats": [
+      "json",
+      "txt"
+    ],
+    "concurrency": 6,
+    "zipWriter": "streaming"
+  },
+  "events": [
+    {
+      "type": "request_complete",
+      "offsetMs": 1141,
+      "endpoint": "evaluation",
+      "chat": 3,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1104,
+      "bodyMs": 2,
+      "parseMs": 0,
+      "characters": 22627
+    },
+    {
+      "type": "chat",
+      "offsetMs": 1483,
+      "chat": 3,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1450,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 1509,
+      "endpoint": "evaluation",
+      "chat": 5,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1459,
+      "bodyMs": 7,
+      "parseMs": 1,
+      "characters": 98689
+    },
+    {
+      "type": "chat",
+      "offsetMs": 2817,
+      "chat": 5,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2775,
+      "messages": 20
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 2853,
+      "endpoint": "evaluation",
+      "chat": 2,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1416,
+      "bodyMs": 1350,
+      "parseMs": 1,
+      "characters": 7803
+    },
+    {
+      "type": "chat",
+      "offsetMs": 2963,
+      "chat": 2,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2877,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 2978,
+      "endpoint": "evaluation",
+      "chat": 1,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1408,
+      "bodyMs": 1475,
+      "parseMs": 1,
+      "characters": 14888
+    },
+    {
+      "type": "chat",
+      "offsetMs": 3154,
+      "chat": 1,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 3061,
+      "messages": 6
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 3172,
+      "endpoint": "chat",
+      "chat": 6,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1464,
+      "bodyMs": 1668,
+      "parseMs": 0,
+      "characters": 44008
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 3172,
+      "chat": 6,
+      "messages": 12,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 4260,
+      "chat": 6,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4223,
+      "messages": 12
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 4278,
+      "endpoint": "evaluation",
+      "chat": 4,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1414,
+      "bodyMs": 2774,
+      "parseMs": 0,
+      "characters": 40638
+    },
+    {
+      "type": "chat",
+      "offsetMs": 4921,
+      "chat": 4,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4832,
+      "messages": 8
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 5795,
+      "endpoint": "evaluation",
+      "chat": 7,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 855,
+      "bodyMs": 1,
+      "parseMs": 0,
+      "characters": 11694
+    },
+    {
+      "type": "chat",
+      "offsetMs": 5954,
+      "chat": 7,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1015,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 6256,
+      "endpoint": "evaluation",
+      "chat": 8,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1233,
+      "bodyMs": 2,
+      "parseMs": 1,
+      "characters": 27737
+    },
+    {
+      "type": "chat",
+      "offsetMs": 6686,
+      "chat": 8,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1667,
+      "messages": 12
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 7035,
+      "endpoint": "evaluation",
+      "chat": 9,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2010,
+      "bodyMs": 2,
+      "parseMs": 0,
+      "characters": 28633
+    },
+    {
+      "type": "chat",
+      "offsetMs": 7424,
+      "chat": 9,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2402,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 7447,
+      "endpoint": "evaluation",
+      "chat": 10,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2414,
+      "bodyMs": 6,
+      "parseMs": 1,
+      "characters": 87879
+    },
+    {
+      "type": "chat",
+      "offsetMs": 8590,
+      "chat": 10,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 3565,
+      "messages": 18
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 8607,
+      "endpoint": "evaluation",
+      "chat": 12,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2384,
+      "bodyMs": 1165,
+      "parseMs": 0,
+      "characters": 23191
+    },
+    {
+      "type": "chat",
+      "offsetMs": 9027,
+      "chat": 12,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 3970,
+      "messages": 12
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 9045,
+      "endpoint": "evaluation",
+      "chat": 11,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2391,
+      "bodyMs": 1601,
+      "parseMs": 1,
+      "characters": 51992
+    },
+    {
+      "type": "chat",
+      "offsetMs": 9740,
+      "chat": 11,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4688,
+      "messages": 34
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 9800,
+      "endpoint": "evaluation",
+      "chat": 13,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 3776,
+      "bodyMs": 36,
+      "parseMs": 2,
+      "characters": 44080
+    },
+    {
+      "type": "chat",
+      "offsetMs": 10553,
+      "chat": 13,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4569,
+      "messages": 28
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 10581,
+      "endpoint": "chat",
+      "chat": 14,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 3030,
+      "bodyMs": 810,
+      "parseMs": 8,
+      "characters": 671047
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 10581,
+      "chat": 14,
+      "messages": 20,
+      "hasMore": true
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 11092,
+      "endpoint": "evaluation",
+      "chat": 16,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1288,
+      "bodyMs": 33,
+      "parseMs": 1,
+      "characters": 36823
+    },
+    {
+      "type": "chat",
+      "offsetMs": 11783,
+      "chat": 16,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2015,
+      "messages": 18
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 11804,
+      "endpoint": "evaluation",
+      "chat": 15,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1304,
+      "bodyMs": 743,
+      "parseMs": 1,
+      "characters": 20517
+    },
+    {
+      "type": "chat",
+      "offsetMs": 12178,
+      "chat": 15,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2422,
+      "messages": 10
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 12217,
+      "endpoint": "evaluation",
+      "chat": 17,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2406,
+      "bodyMs": 16,
+      "parseMs": 0,
+      "characters": 12807
+    },
+    {
+      "type": "chat",
+      "offsetMs": 12472,
+      "chat": 17,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2679,
+      "messages": 6
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 12493,
+      "endpoint": "evaluation",
+      "chat": 18,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1628,
+      "bodyMs": 280,
+      "parseMs": 1,
+      "characters": 16285
+    },
+    {
+      "type": "chat",
+      "offsetMs": 12869,
+      "chat": 18,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2285,
+      "messages": 6
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 12910,
+      "endpoint": "evaluation",
+      "chat": 19,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1620,
+      "bodyMs": 695,
+      "parseMs": 1,
+      "characters": 111218
+    },
+    {
+      "type": "chat",
+      "offsetMs": 14818,
+      "chat": 19,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4225,
+      "messages": 58
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 14883,
+      "endpoint": "chat_messages",
+      "chat": 14,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2315,
+      "bodyMs": 1978,
+      "parseMs": 9,
+      "characters": 901253
+    },
+    {
+      "type": "transcript_page",
+      "offsetMs": 14884,
+      "chat": 14,
+      "page": 1,
+      "received": 16,
+      "added": 16,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 14887,
+      "chat": 14,
+      "empty": 15,
+      "total": 192
+    },
+    {
+      "type": "chat",
+      "offsetMs": 32681,
+      "chat": 14,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 25950,
+      "messages": 36
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 32712,
+      "endpoint": "chat",
+      "chat": 21,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1951,
+      "bodyMs": 17874,
+      "parseMs": 0,
+      "characters": 79118
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 32712,
+      "chat": 21,
+      "messages": 4,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 32712,
+      "chat": 21,
+      "empty": 14,
+      "total": 14
+    },
+    {
+      "type": "chat",
+      "offsetMs": 33507,
+      "chat": 21,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 20621,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 33523,
+      "endpoint": "evaluation",
+      "chat": 22,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1948,
+      "bodyMs": 18685,
+      "parseMs": 0,
+      "characters": 21583
+    },
+    {
+      "type": "chat",
+      "offsetMs": 33985,
+      "chat": 22,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 21095,
+      "messages": 8
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 34016,
+      "endpoint": "chat",
+      "chat": 20,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2647,
+      "bodyMs": 19165,
+      "parseMs": 5,
+      "characters": 577064
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 34016,
+      "chat": 20,
+      "messages": 4,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 40149,
+      "chat": 20,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 27953,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 40176,
+      "endpoint": "evaluation",
+      "chat": 24,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 17846,
+      "bodyMs": 7474,
+      "parseMs": 0,
+      "characters": 2880
+    },
+    {
+      "type": "chat",
+      "offsetMs": 40245,
+      "chat": 24,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 25390,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 40259,
+      "endpoint": "evaluation",
+      "chat": 23,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 17860,
+      "bodyMs": 7557,
+      "parseMs": 1,
+      "characters": 51374
+    },
+    {
+      "type": "chat",
+      "offsetMs": 41304,
+      "chat": 23,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 26464,
+      "messages": 25
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 41368,
+      "endpoint": "evaluation",
+      "chat": 25,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 6171,
+      "bodyMs": 1191,
+      "parseMs": 0,
+      "characters": 2809
+    },
+    {
+      "type": "chat",
+      "offsetMs": 41433,
+      "chat": 25,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 7429,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 41450,
+      "endpoint": "evaluation",
+      "chat": 26,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1171,
+      "bodyMs": 106,
+      "parseMs": 0,
+      "characters": 2827
+    },
+    {
+      "type": "chat",
+      "offsetMs": 41507,
+      "chat": 26,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1335,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 42729,
+      "endpoint": "evaluation",
+      "chat": 27,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1400,
+      "bodyMs": 8,
+      "parseMs": 0,
+      "characters": 2873
+    },
+    {
+      "type": "chat",
+      "offsetMs": 42784,
+      "chat": 27,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1463,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 42807,
+      "endpoint": "evaluation",
+      "chat": 28,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1374,
+      "bodyMs": 80,
+      "parseMs": 1,
+      "characters": 4670
+    },
+    {
+      "type": "chat",
+      "offsetMs": 42883,
+      "chat": 28,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1532,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 42899,
+      "endpoint": "evaluation",
+      "chat": 29,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1368,
+      "bodyMs": 171,
+      "parseMs": 0,
+      "characters": 9789
+    },
+    {
+      "type": "chat",
+      "offsetMs": 43143,
+      "chat": 29,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1784,
+      "messages": 3
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 43248,
+      "endpoint": "evaluation",
+      "chat": 30,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1735,
+      "bodyMs": 64,
+      "parseMs": 2,
+      "characters": 155914
+    },
+    {
+      "type": "chat",
+      "offsetMs": 45963,
+      "chat": 30,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4517,
+      "messages": 96
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 46015,
+      "endpoint": "evaluation",
+      "chat": 33,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 3179,
+      "bodyMs": 30,
+      "parseMs": 1,
+      "characters": 6690
+    },
+    {
+      "type": "chat",
+      "offsetMs": 46188,
+      "chat": 33,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 3383,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 46205,
+      "endpoint": "evaluation",
+      "chat": 32,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 4448,
+      "bodyMs": 218,
+      "parseMs": 0,
+      "characters": 5684
+    },
+    {
+      "type": "chat",
+      "offsetMs": 46346,
+      "chat": 32,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4808,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 46364,
+      "endpoint": "chat",
+      "chat": 31,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 4485,
+      "bodyMs": 367,
+      "parseMs": 4,
+      "characters": 212364
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 46364,
+      "chat": 31,
+      "messages": 8,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 49923,
+      "chat": 31,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 8414,
+      "messages": 8
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 49952,
+      "endpoint": "evaluation",
+      "chat": 34,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2834,
+      "bodyMs": 3953,
+      "parseMs": 2,
+      "characters": 115695
+    },
+    {
+      "type": "chat",
+      "offsetMs": 51752,
+      "chat": 34,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 8590,
+      "messages": 92
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 51770,
+      "endpoint": "evaluation",
+      "chat": 35,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2780,
+      "bodyMs": 5772,
+      "parseMs": 0,
+      "characters": 43854
+    },
+    {
+      "type": "chat",
+      "offsetMs": 52753,
+      "chat": 35,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 9535,
+      "messages": 18
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 52839,
+      "endpoint": "evaluation",
+      "chat": 36,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 6796,
+      "bodyMs": 62,
+      "parseMs": 0,
+      "characters": 2552
+    },
+    {
+      "type": "chat",
+      "offsetMs": 52934,
+      "chat": 36,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 6953,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 53672,
+      "endpoint": "evaluation",
+      "chat": 37,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 896,
+      "bodyMs": 1,
+      "parseMs": 0,
+      "characters": 8967
+    },
+    {
+      "type": "chat",
+      "offsetMs": 53853,
+      "chat": 37,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1079,
+      "messages": 5
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 54142,
+      "endpoint": "evaluation",
+      "chat": 38,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1313,
+      "bodyMs": 2,
+      "parseMs": 1,
+      "characters": 15560
+    },
+    {
+      "type": "chat",
+      "offsetMs": 54464,
+      "chat": 38,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1638,
+      "messages": 6
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 54485,
+      "endpoint": "evaluation",
+      "chat": 40,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1534,
+      "bodyMs": 2,
+      "parseMs": 0,
+      "characters": 13714
+    },
+    {
+      "type": "chat",
+      "offsetMs": 54818,
+      "chat": 40,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1868,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 54839,
+      "endpoint": "evaluation",
+      "chat": 39,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1650,
+      "bodyMs": 355,
+      "parseMs": 1,
+      "characters": 59022
+    },
+    {
+      "type": "chat",
+      "offsetMs": 56098,
+      "chat": 39,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 3265,
+      "messages": 25
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 56132,
+      "endpoint": "evaluation",
+      "chat": 41,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 3158,
+      "bodyMs": 11,
+      "parseMs": 1,
+      "characters": 10183
+    },
+    {
+      "type": "chat",
+      "offsetMs": 56387,
+      "chat": 41,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 3426,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 56403,
+      "endpoint": "evaluation",
+      "chat": 43,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2249,
+      "bodyMs": 283,
+      "parseMs": 0,
+      "characters": 7288
+    },
+    {
+      "type": "chat",
+      "offsetMs": 56594,
+      "chat": 43,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2724,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 56612,
+      "endpoint": "evaluation",
+      "chat": 42,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 3135,
+      "bodyMs": 492,
+      "parseMs": 0,
+      "characters": 12522
+    },
+    {
+      "type": "chat",
+      "offsetMs": 56920,
+      "chat": 42,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 3936,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 56947,
+      "endpoint": "evaluation",
+      "chat": 44,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2108,
+      "bodyMs": 4,
+      "parseMs": 0,
+      "characters": 8909
+    },
+    {
+      "type": "chat",
+      "offsetMs": 57182,
+      "chat": 44,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2347,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 57462,
+      "endpoint": "evaluation",
+      "chat": 46,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1332,
+      "bodyMs": 2,
+      "parseMs": 0,
+      "characters": 6522
+    },
+    {
+      "type": "chat",
+      "offsetMs": 57621,
+      "chat": 46,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1494,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 58046,
+      "endpoint": "evaluation",
+      "chat": 45,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1927,
+      "bodyMs": 2,
+      "parseMs": 0,
+      "characters": 7256
+    },
+    {
+      "type": "chat",
+      "offsetMs": 58226,
+      "chat": 45,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2109,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 58889,
+      "endpoint": "evaluation",
+      "chat": 51,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1220,
+      "bodyMs": 2,
+      "parseMs": 1,
+      "characters": 29825
+    },
+    {
+      "type": "chat",
+      "offsetMs": 59508,
+      "chat": 51,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1842,
+      "messages": 14
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 59531,
+      "endpoint": "evaluation",
+      "chat": 49,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2326,
+      "bodyMs": 5,
+      "parseMs": 1,
+      "characters": 6346
+    },
+    {
+      "type": "chat",
+      "offsetMs": 59685,
+      "chat": 49,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2486,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 59701,
+      "endpoint": "evaluation",
+      "chat": 50,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2320,
+      "bodyMs": 175,
+      "parseMs": 0,
+      "characters": 22569
+    },
+    {
+      "type": "chat",
+      "offsetMs": 60189,
+      "chat": 50,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2984,
+      "messages": 6
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 60222,
+      "endpoint": "chat",
+      "chat": 47,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2588,
+      "bodyMs": 693,
+      "parseMs": 3,
+      "characters": 161825
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 60223,
+      "chat": 47,
+      "messages": 14,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 60224,
+      "chat": 47,
+      "empty": 20,
+      "total": 20
+    },
+    {
+      "type": "chat",
+      "offsetMs": 61421,
+      "chat": 47,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4484,
+      "messages": 14
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 62365,
+      "endpoint": "chat",
+      "chat": 48,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 3275,
+      "bodyMs": 2141,
+      "parseMs": 8,
+      "characters": 761867
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 62365,
+      "chat": 48,
+      "messages": 10,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 70076,
+      "chat": 48,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 13136,
+      "messages": 10
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 70132,
+      "endpoint": "evaluation",
+      "chat": 55,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 8672,
+      "bodyMs": 19,
+      "parseMs": 3,
+      "characters": 23610
+    },
+    {
+      "type": "chat",
+      "offsetMs": 70664,
+      "chat": 55,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 9227,
+      "messages": 12
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 70683,
+      "endpoint": "chat",
+      "chat": 54,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 9902,
+      "bodyMs": 570,
+      "parseMs": 1,
+      "characters": 43206
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 70683,
+      "chat": 54,
+      "messages": 2,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 71020,
+      "chat": 54,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 10811,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 71039,
+      "endpoint": "evaluation",
+      "chat": 56,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 8632,
+      "bodyMs": 925,
+      "parseMs": 1,
+      "characters": 73698
+    },
+    {
+      "type": "chat",
+      "offsetMs": 72233,
+      "chat": 56,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 10754,
+      "messages": 62
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 72256,
+      "endpoint": "chat",
+      "chat": 53,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 9907,
+      "bodyMs": 2138,
+      "parseMs": 5,
+      "characters": 509370
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 72256,
+      "chat": 53,
+      "messages": 14,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 76915,
+      "chat": 53,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 16709,
+      "messages": 14
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 76951,
+      "endpoint": "chat",
+      "chat": 52,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 11868,
+      "bodyMs": 6830,
+      "parseMs": 8,
+      "characters": 419918
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 76951,
+      "chat": 52,
+      "messages": 4,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 76952,
+      "chat": 52,
+      "empty": 24,
+      "total": 24
+    },
+    {
+      "type": "chat",
+      "offsetMs": 82429,
+      "chat": 52,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 24185,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 82518,
+      "endpoint": "evaluation",
+      "chat": 57,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 6816,
+      "bodyMs": 5585,
+      "parseMs": 1,
+      "characters": 11457
+    },
+    {
+      "type": "chat",
+      "offsetMs": 82567,
+      "chat": 57,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 12451,
+      "messages": 8
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 82595,
+      "endpoint": "evaluation",
+      "chat": 58,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 5517,
+      "bodyMs": 144,
+      "parseMs": 1,
+      "characters": 2728
+    },
+    {
+      "type": "chat",
+      "offsetMs": 82703,
+      "chat": 58,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 5770,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 82719,
+      "endpoint": "evaluation",
+      "chat": 59,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 5515,
+      "bodyMs": 268,
+      "parseMs": 0,
+      "characters": 2726
+    },
+    {
+      "type": "chat",
+      "offsetMs": 82765,
+      "chat": 59,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 5829,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 83577,
+      "endpoint": "evaluation",
+      "chat": 60,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1059,
+      "bodyMs": 1,
+      "parseMs": 1,
+      "characters": 2689
+    },
+    {
+      "type": "chat",
+      "offsetMs": 83622,
+      "chat": 60,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1107,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 84050,
+      "endpoint": "evaluation",
+      "chat": 62,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1277,
+      "bodyMs": 5,
+      "parseMs": 1,
+      "characters": 11652
+    },
+    {
+      "type": "chat",
+      "offsetMs": 84098,
+      "chat": 62,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1331,
+      "messages": 8
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 84122,
+      "endpoint": "evaluation",
+      "chat": 64,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1271,
+      "bodyMs": 73,
+      "parseMs": 1,
+      "characters": 16847
+    },
+    {
+      "type": "chat",
+      "offsetMs": 84186,
+      "chat": 64,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 1410,
+      "messages": 11
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 84546,
+      "endpoint": "evaluation",
+      "chat": 61,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1455,
+      "bodyMs": 497,
+      "parseMs": 2,
+      "characters": 121622
+    },
+    {
+      "type": "chat",
+      "offsetMs": 86916,
+      "chat": 61,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4325,
+      "messages": 64
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 86950,
+      "endpoint": "chat",
+      "chat": 63,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1431,
+      "bodyMs": 2742,
+      "parseMs": 7,
+      "characters": 474145
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 86950,
+      "chat": 63,
+      "messages": 2,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 92714,
+      "chat": 63,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 9944,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 92745,
+      "endpoint": "evaluation",
+      "chat": 67,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2737,
+      "bodyMs": 5806,
+      "parseMs": 0,
+      "characters": 7189
+    },
+    {
+      "type": "chat",
+      "offsetMs": 92843,
+      "chat": 67,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 8641,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 92862,
+      "endpoint": "evaluation",
+      "chat": 65,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 4157,
+      "bodyMs": 5922,
+      "parseMs": 2,
+      "characters": 61732
+    },
+    {
+      "type": "chat",
+      "offsetMs": 94150,
+      "chat": 65,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 11370,
+      "messages": 36
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 94189,
+      "endpoint": "evaluation",
+      "chat": 66,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 9092,
+      "bodyMs": 1455,
+      "parseMs": 1,
+      "characters": 113613
+    },
+    {
+      "type": "chat",
+      "offsetMs": 96263,
+      "chat": 66,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 12622,
+      "messages": 55
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 96280,
+      "endpoint": "chat",
+      "chat": 68,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 8511,
+      "bodyMs": 3540,
+      "parseMs": 1,
+      "characters": 50933
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 96280,
+      "chat": 68,
+      "messages": 4,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 96281,
+      "chat": 68,
+      "empty": 11,
+      "total": 11
+    },
+    {
+      "type": "chat",
+      "offsetMs": 97442,
+      "chat": 68,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 13215,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 97466,
+      "endpoint": "chat",
+      "chat": 69,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 5799,
+      "bodyMs": 4728,
+      "parseMs": 5,
+      "characters": 534671
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 97466,
+      "chat": 69,
+      "messages": 10,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 103642,
+      "chat": 69,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 16709,
+      "messages": 10
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 103711,
+      "endpoint": "chat",
+      "chat": 70,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 9484,
+      "bodyMs": 48,
+      "parseMs": 1,
+      "characters": 183821
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 103711,
+      "chat": 70,
+      "messages": 10,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 103712,
+      "chat": 70,
+      "empty": 3,
+      "total": 17
+    },
+    {
+      "type": "chat",
+      "offsetMs": 106309,
+      "chat": 70,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 12132,
+      "messages": 10
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 106336,
+      "endpoint": "chat",
+      "chat": 71,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 9483,
+      "bodyMs": 2668,
+      "parseMs": 5,
+      "characters": 332352
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 106336,
+      "chat": 71,
+      "messages": 6,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 106337,
+      "chat": 71,
+      "empty": 51,
+      "total": 51
+    },
+    {
+      "type": "chat",
+      "offsetMs": 109301,
+      "chat": 71,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 15121,
+      "messages": 6
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 109382,
+      "endpoint": "evaluation",
+      "chat": 73,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 5648,
+      "bodyMs": 62,
+      "parseMs": 0,
+      "characters": 8363
+    },
+    {
+      "type": "chat",
+      "offsetMs": 109609,
+      "chat": 73,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 5937,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 109628,
+      "endpoint": "evaluation",
+      "chat": 74,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 5643,
+      "bodyMs": 306,
+      "parseMs": 1,
+      "characters": 146377
+    },
+    {
+      "type": "chat",
+      "offsetMs": 112646,
+      "chat": 74,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 8970,
+      "messages": 50
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 112664,
+      "endpoint": "evaluation",
+      "chat": 72,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 5663,
+      "bodyMs": 3339,
+      "parseMs": 2,
+      "characters": 138471
+    },
+    {
+      "type": "chat",
+      "offsetMs": 115393,
+      "chat": 72,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 11735,
+      "messages": 55
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 115411,
+      "endpoint": "evaluation",
+      "chat": 75,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 3003,
+      "bodyMs": 6080,
+      "parseMs": 0,
+      "characters": 6956
+    },
+    {
+      "type": "chat",
+      "offsetMs": 115555,
+      "chat": 75,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 9228,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 115607,
+      "endpoint": "evaluation",
+      "chat": 76,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 6253,
+      "bodyMs": 25,
+      "parseMs": 1,
+      "characters": 6763
+    },
+    {
+      "type": "chat",
+      "offsetMs": 115752,
+      "chat": 76,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 6424,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 115770,
+      "endpoint": "evaluation",
+      "chat": 77,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 6197,
+      "bodyMs": 192,
+      "parseMs": 1,
+      "characters": 100012
+    },
+    {
+      "type": "chat",
+      "offsetMs": 117659,
+      "chat": 77,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 8279,
+      "messages": 43
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 117783,
+      "endpoint": "evaluation",
+      "chat": 79,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2100,
+      "bodyMs": 96,
+      "parseMs": 2,
+      "characters": 267710
+    },
+    {
+      "type": "chat",
+      "offsetMs": 123343,
+      "chat": 79,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 7759,
+      "messages": 108
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 123392,
+      "endpoint": "evaluation",
+      "chat": 78,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2109,
+      "bodyMs": 5707,
+      "parseMs": 1,
+      "characters": 163801
+    },
+    {
+      "type": "chat",
+      "offsetMs": 126616,
+      "chat": 78,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 11043,
+      "messages": 68
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 126684,
+      "endpoint": "evaluation",
+      "chat": 83,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 5636,
+      "bodyMs": 3323,
+      "parseMs": 1,
+      "characters": 62891
+    },
+    {
+      "type": "chat",
+      "offsetMs": 128152,
+      "chat": 83,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 10427,
+      "messages": 16
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 128180,
+      "endpoint": "evaluation",
+      "chat": 81,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 5671,
+      "bodyMs": 4810,
+      "parseMs": 1,
+      "characters": 2834
+    },
+    {
+      "type": "chat",
+      "offsetMs": 128204,
+      "chat": 81,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 10507,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 128206,
+      "endpoint": "evaluation",
+      "chat": 80,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 5690,
+      "bodyMs": 4836,
+      "parseMs": 0,
+      "characters": 7227
+    },
+    {
+      "type": "chat",
+      "offsetMs": 128251,
+      "chat": 80,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 10572,
+      "messages": 7
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 128269,
+      "endpoint": "evaluation",
+      "chat": 82,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 5656,
+      "bodyMs": 4898,
+      "parseMs": 0,
+      "characters": 52240
+    },
+    {
+      "type": "chat",
+      "offsetMs": 128455,
+      "chat": 82,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 10742,
+      "messages": 43
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 128493,
+      "endpoint": "evaluation",
+      "chat": 84,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1798,
+      "bodyMs": 20,
+      "parseMs": 0,
+      "characters": 8620
+    },
+    {
+      "type": "chat",
+      "offsetMs": 128703,
+      "chat": 84,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2029,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 130233,
+      "endpoint": "evaluation",
+      "chat": 85,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1755,
+      "bodyMs": 2,
+      "parseMs": 0,
+      "characters": 24875
+    },
+    {
+      "type": "chat",
+      "offsetMs": 130754,
+      "chat": 85,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 2279,
+      "messages": 12
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 131273,
+      "endpoint": "evaluation",
+      "chat": 87,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 1136,
+      "bodyMs": 1650,
+      "parseMs": 3,
+      "characters": 291111
+    },
+    {
+      "type": "chat",
+      "offsetMs": 137572,
+      "chat": 87,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 9089,
+      "messages": 117
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 137600,
+      "endpoint": "chat",
+      "chat": 89,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2050,
+      "bodyMs": 6827,
+      "parseMs": 2,
+      "characters": 233212
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 137600,
+      "chat": 89,
+      "messages": 4,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 140288,
+      "chat": 89,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 11567,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 140323,
+      "endpoint": "evaluation",
+      "chat": 86,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 9113,
+      "bodyMs": 2729,
+      "parseMs": 2,
+      "characters": 95746
+    },
+    {
+      "type": "chat",
+      "offsetMs": 142245,
+      "chat": 86,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 13766,
+      "messages": 40
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 142265,
+      "endpoint": "chat",
+      "chat": 90,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 8869,
+      "bodyMs": 4669,
+      "parseMs": 3,
+      "characters": 101567
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 142266,
+      "chat": 90,
+      "messages": 2,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 142266,
+      "chat": 90,
+      "empty": 16,
+      "total": 16
+    },
+    {
+      "type": "chat",
+      "offsetMs": 142876,
+      "chat": 90,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 14153,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 142893,
+      "endpoint": "chat",
+      "chat": 88,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 9104,
+      "bodyMs": 5299,
+      "parseMs": 1,
+      "characters": 28454
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 142893,
+      "chat": 88,
+      "messages": 4,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 142894,
+      "chat": 88,
+      "empty": 5,
+      "total": 5
+    },
+    {
+      "type": "chat",
+      "offsetMs": 143274,
+      "chat": 88,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 14786,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 143292,
+      "endpoint": "chat",
+      "chat": 91,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 6811,
+      "bodyMs": 5696,
+      "parseMs": 0,
+      "characters": 61799
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 143292,
+      "chat": 91,
+      "messages": 2,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 144043,
+      "chat": 91,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 13260,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 144114,
+      "endpoint": "chat",
+      "chat": 92,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 3751,
+      "bodyMs": 51,
+      "parseMs": 1,
+      "characters": 19541
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 144114,
+      "chat": 92,
+      "messages": 4,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 144381,
+      "chat": 92,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4072,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 146782,
+      "endpoint": "chat",
+      "chat": 94,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2317,
+      "bodyMs": 368,
+      "parseMs": 1,
+      "characters": 119409
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 146782,
+      "chat": 94,
+      "messages": 4,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 148519,
+      "chat": 94,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 4424,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 148550,
+      "endpoint": "chat",
+      "chat": 93,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 2232,
+      "bodyMs": 2252,
+      "parseMs": 3,
+      "characters": 189273
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 148551,
+      "chat": 93,
+      "messages": 4,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 148551,
+      "chat": 93,
+      "empty": 4,
+      "total": 7
+    },
+    {
+      "type": "chat",
+      "offsetMs": 150867,
+      "chat": 93,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 6805,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 150903,
+      "endpoint": "chat",
+      "chat": 95,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 4437,
+      "bodyMs": 2366,
+      "parseMs": 0,
+      "characters": 8328
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 150904,
+      "chat": 95,
+      "messages": 2,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 151068,
+      "chat": 95,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 6968,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 151087,
+      "endpoint": "chat",
+      "chat": 96,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 4432,
+      "bodyMs": 2549,
+      "parseMs": 1,
+      "characters": 75818
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 151087,
+      "chat": 96,
+      "messages": 2,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 151088,
+      "chat": 96,
+      "empty": 2,
+      "total": 2
+    },
+    {
+      "type": "chat",
+      "offsetMs": 152113,
+      "chat": 96,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 8009,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 152131,
+      "endpoint": "chat",
+      "chat": 98,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 4086,
+      "bodyMs": 3585,
+      "parseMs": 2,
+      "characters": 109409
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 152131,
+      "chat": 98,
+      "messages": 2,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 153284,
+      "chat": 98,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 8826,
+      "messages": 2
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 153304,
+      "endpoint": "chat",
+      "chat": 97,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 4147,
+      "bodyMs": 4758,
+      "parseMs": 1,
+      "characters": 96129
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 153304,
+      "chat": 97,
+      "messages": 5,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 155092,
+      "chat": 97,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 10694,
+      "messages": 5
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 155131,
+      "endpoint": "chat",
+      "chat": 99,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 4223,
+      "bodyMs": 16,
+      "parseMs": 3,
+      "characters": 216631
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 155131,
+      "chat": 99,
+      "messages": 4,
+      "hasMore": false
+    },
+    {
+      "type": "chat",
+      "offsetMs": 156920,
+      "chat": 99,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 6032,
+      "messages": 4
+    },
+    {
+      "type": "request_complete",
+      "offsetMs": 157303,
+      "endpoint": "chat",
+      "chat": 100,
+      "attempt": 1,
+      "status": 200,
+      "headersMs": 4213,
+      "bodyMs": 2181,
+      "parseMs": 10,
+      "characters": 1341932
+    },
+    {
+      "type": "transcript_initial",
+      "offsetMs": 157304,
+      "chat": 100,
+      "messages": 2,
+      "hasMore": false
+    },
+    {
+      "type": "empty_reasoning",
+      "offsetMs": 157304,
+      "chat": 100,
+      "empty": 1,
+      "total": 53
+    },
+    {
+      "type": "chat",
+      "offsetMs": 174515,
+      "chat": 100,
+      "pass": 1,
+      "status": "success",
+      "durationMs": 23617,
+      "messages": 2
+    },
+    {
+      "type": "archive_validation",
+      "offsetMs": 174518,
+      "selected": 100,
+      "success": 100,
+      "failed": 0,
+      "recovered": 0
+    }
+  ],
+  "droppedEvents": 0,
+  "privacy": "No message text, titles, filenames, URLs, cursor values, response bodies or credentials are intentionally recorded. Chat numbers are local to this run.",
+  "zipStatus": "ZIP data was being assembled when this log was written; final ZIP completion and browser save cannot be observed from inside the ZIP."
+}

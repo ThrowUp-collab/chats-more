@@ -1,0 +1,112 @@
+{
+  "exportedAt": "2026-12-15T15:20:20.131Z",
+  "source": "https://arena.ai",
+  "warnings": [
+    "Attachments and workspace files are not downloaded; links may expire or require an active Arena session."
+  ],
+  "recordType": "evaluation",
+  "conversationUrl": "https://arena.ai/c/01a2592b-dfad-7909-80fd-bdc5e36b933e",
+  "archivedAt": "2026-12-10 13:34:02.432+00",
+  "evaluation": {
+    "id": "01a2592b-dfad-7909-80fd-bdc5e36b933e",
+    "userId": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58",
+    "title": "Виктор Цой. Изобрази как женщину",
+    "mode": "direct-battle",
+    "visibility": "public",
+    "lastMessageIds": [
+      "01a2592b-e03b-7b68-9a86-734537d8a88f"
+    ],
+    "archivedAt": "2026-12-10 13:34:02.432+00",
+    "deletedAt": null,
+    "deletionPendingProcessing": false,
+    "createdAt": "2026-12-09 04:59:38.282+00",
+    "updatedAt": "2026-12-09 04:59:38.639697+00",
+    "messages": [
+      {
+        "id": "01a2592b-e03a-75f1-b034-536e0bb85943",
+        "evaluationSessionId": "01a2592b-dfad-7909-80fd-bdc5e36b933e",
+        "evaluationId": "01a2592b-e4fc-7cc5-9633-a170bc5152d7",
+        "role": "user",
+        "parentMessageIds": [],
+        "content": "Виктор Цой. Изобрази как женщину",
+        "experimental_attachments": [],
+        "modelId": null,
+        "createdAt": "2026-12-09T04:59:38.6313+00:00",
+        "updatedAt": "2026-12-09T04:59:38.6313+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {}
+      },
+      {
+        "id": "01a2592b-e03b-7b68-9a86-734537d8a88f",
+        "evaluationSessionId": "01a2592b-dfad-7909-80fd-bdc5e36b933e",
+        "evaluationId": "01a2592b-e4fc-7cc5-9633-a170bc5152d7",
+        "role": "assistant",
+        "parentMessageIds": [
+          "01a2592b-e03a-75f1-b034-536e0bb85943"
+        ],
+        "content": "",
+        "experimental_attachments": [
+          {
+            "name": "01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792408270-b5213c5e-ee34-47e2-a932-4a54314cb29c-01a2592b-e03b-7b68-9a86-734537d8a88f.png",
+            "contentType": "image/png",
+            "url": "https://messages-prod.27c852f3500f38c1e7786e2c9ff9e48f.r2.cloudflarestorage.com/01a11c4c-8de0-7c62-8a94-e3c8ea6c1b58/1796792408270-b5213c5e-ee34-47e2-a932-4a54314cb29c-01a2592b-e03b-7b68-9a86-734537d8a88f.png"
+          }
+        ],
+        "modelId": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "createdAt": "2026-12-09T04:59:38.636438+00:00",
+        "updatedAt": "2026-12-09T05:00:10.562516+00:00",
+        "participantPosition": "a",
+        "status": "success",
+        "failureReason": null,
+        "activeWorkflowRunId": null,
+        "metadata": {
+          "routedModelOrganization": "openai",
+          "fromAutoRouter": true
+        }
+      }
+    ],
+    "maskedEvaluations": [
+      {
+        "id": "01a2592b-e4fc-7cc5-9633-a170bc5152d7",
+        "modality": "image",
+        "arenaId": "2768d403-e212-404e-aa31-fd3b50eeed09",
+        "metadata": null
+      }
+    ],
+    "pairwiseFeedbacks": [],
+    "pointwiseFeedbacks": [],
+    "revealedModels": [
+      {
+        "id": "019b24bb-5caf-71c3-b854-37d0c7086f21",
+        "organization": "boss-bandit",
+        "provider": "boss-bandit",
+        "publicName": "Max",
+        "displayName": "Max",
+        "capabilities": {
+          "inputCapabilities": {
+            "text": true,
+            "image": {
+              "requiresUpload": false,
+              "multipleImages": true
+            }
+          },
+          "outputCapabilities": {
+            "text": true,
+            "web": true,
+            "image": {
+              "aspectRatios": [
+                "1:1"
+              ]
+            },
+            "search": true
+          }
+        },
+        "userSelectable": true,
+        "premium": false
+      }
+    ]
+  }
+}
