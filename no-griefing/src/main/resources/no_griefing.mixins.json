@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "package": "dev.no_griefing.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ServerExplosionMixin",
+    "LevelMixin",
+    "FarmlandBlockMixin",
+    "CampfireBlockMixin",
+    "EatBlockGoalMixin",
+    "EndermanTakeBlockGoalMixin",
+    "EndermanLeaveBlockGoalMixin",
+    "BreakDoorGoalMixin",
+    "RemoveBlockGoalMixin",
+    "RavagerMixin",
+    "WitherBossMixin",
+    "EnderDragonMixin",
+    "SmallFireballMixin",
+    "FireBlockMixin",
+    "LavaFluidMixin",
+    "HostileProjectileBlockMixin",
+    "LivingEntityMixin",
+    "EndCrystalMixin",
+    "SilverfishMergeWithStoneGoalMixin",
+    "SilverfishWakeUpFriendsGoalMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
