@@ -2,7 +2,9 @@
 # scenario4.sh LABEL   (LABEL = MOD or VANILLA, printed into every marker)
 #
 # Discriminating A/B scenario for no-griefing 1.0.1/1.0.2 verification.
-# Designed 31.12.2026 in a sandbox WITHOUT Java/Minecraft; NOT YET RUN anywhere.
+# Designed 31.12.2026; REWRITTEN for MC 26.4.1 and RUN 31.12.2026 as
+# VANILLA -> MOD on fresh worlds (results: docs/HANDOFF.md, logs:
+# tests/logs/). Every improvement below came from those live runs.
 # First run MUST be the VANILLA control: every "positive control" below
 # (fire age advances, creeper destroys dirt, leaves burn, enderman steals,
 # silverfish infests, redstone primes TNT) has to trigger in vanilla, or the
@@ -59,7 +61,7 @@ set -u
 L=${1:-}
 if [ -z "$L" ]; then echo "usage: NG_FIFO=... $0 MOD|VANILLA" >&2; exit 2; fi
 F=${NG_FIFO:-/home/user/mcserver/stdin.fifo}
-[ -p "$F" ] || { echo "ERROR: $F is not a fifo - start the server with stdin from this fifo first (see PLAN.md Phase 0)" >&2; exit 2; }
+[ -p "$F" ] || { echo "ERROR: $F is not a fifo - start the server with stdin from this fifo first (see docs/PLAN.md Phase 0)" >&2; exit 2; }
 c(){ echo "$1" > "$F"; sleep "${2:-0.35}"; }
 # count X1 X2 Y BLOCK Z1 Z2 LABEL  (position-by-position, NOT clone...filtered:
 # clone returns the region VOLUME, which proved nothing in scenario.sh)
@@ -132,7 +134,7 @@ say "GOLEM_HP_AFTER_CREEPER_ABOVE"
 
 # ---------- CHARGED CREEPER on dirt ----------
 # VERIFY before trusting: NBT field name for charged creeper in 26.4.1
-# (expected "powered:1b" - confirm in decompiled Creeper class, PLAN Phase 1).
+# (expected "powered:1b" - confirm in decompiled Creeper class, docs/PLAN.md Phase 1).
 c "fill 440 99 400 452 99 412 minecraft:stone" 0.8
 c "fill 440 100 400 452 100 412 minecraft:dirt" 0.8
 count 440 452 100 minecraft:dirt 400 412 CHARGED_BEFORE

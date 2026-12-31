@@ -82,7 +82,7 @@ check("mod version placeholder in fabric.mod.json is expanded by processResource
 check("gradle.properties declares a mod version", bool(props.get("version")), str(props.get("version")))
 
 # --- test scenarios present where docs say they are ------------------------
-scenarios = root / "майн мод 3"
+scenarios = root / "tests" / "scenarios"
 for name in ("scenario.sh", "scenario2.sh", "scenario3.sh", "scenario4.sh"):
     check(f"test scenario present: {name}", (scenarios / name).is_file())
 
