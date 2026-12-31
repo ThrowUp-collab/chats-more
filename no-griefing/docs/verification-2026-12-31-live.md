@@ -1,112 +1,139 @@
 # Живая проверка 1.0.2 — 31.12.2026 (вечер)
 
-Отличие от всех предыдущих отчётов: **здесь нет ничего, что не было бы получено
-на реально запущенном сервере**. Ни одного утверждения «по декомпилу».
+Здесь только то, что получено на реально запущенном сервере. Ни одного
+утверждения «по декомпилу без прогона».
 
 ## Стенд
 
 | Что | Значение |
 |---|---|
 | Minecraft | 26.4.1 (server jar от Mojang, деобфусцированный) |
-| Загрузчик | Fabric Loader 0.20.1, installer 2.0.1, sponge-mixin 0.17.5+mixin.0.8.7 |
+| Загрузчик | Fabric Loader 0.20.1 (installer 2.0.1), sponge-mixin 0.17.5+mixin.0.8.7 |
 | Java | Temurin JDK 25.0.5.1+2 |
 | Мод | `no-griefing-1.0.2.jar`, SHA-256 `8372f4714a57aa2e7bdde7658685f687d1bb4125d05119aef7a0d581988c8d44` |
-| Мир | `minecraft:flat`, seed 424242, `online-mode=false`, порт 25566 |
-| Память | `-Xms512M -Xmx1100M` (в песочнице 2 ГБ RAM) |
-| Команды | через FIFO `/home/user/mcserver/stdin.fifo` (`tests/harness/start-server.sh`) |
+| Мир | `minecraft:flat`, seed 424242, `online-mode=false`, порт 25566, **свежий мир на каждый режим** |
+| Память | `-Xms512M -Xmx1100M` |
+| Команды | FIFO `stdin.fifo` (как в `tests/harness/start-server.sh`) |
+| Логи | `tests/logs/live-2026-12-31/` |
 
-Сборка мода: `./gradlew build` → **BUILD SUCCESSFUL in 6m 3s** (Gradle 9.9.3,
-Fabric Loom 1.19.7, JDK 25), задачи `compileJava … jar … build`, JAR 21 470 байт,
-`fabric.mod.json.version = 1.0.2`, в архиве 20 миксин-классов + `no_griefing.mixins.json`.
-Заметка: в 26.4.1 нет маппингов (`Mappings not present!`), поэтому Loom не запускает
-`remapJar` — артефакт это обычный `jar`, и это нормально.
+Сборка: `./gradlew build` → **BUILD SUCCESSFUL in 6m 3s** (Gradle 9.9.3, Loom 1.19.7,
+JDK 25), `build/libs/no-griefing-1.0.2.jar` = `artifacts/no-griefing-1.0.2.jar`,
+`fabric.mod.json.version = 1.0.2`, 20 миксин-классов в архиве.
+В 26.4.1 нет маппингов (`Mappings not present!`), поэтому Loom не делает `remapJar` —
+это ожидаемо.
 
-## Прогон 1 — MOD 1.0.2, загрузка всех целевых классов
+---
 
-Загрузчик: `Loading 5 mods: fabricloader 0.20.1, mixinextras 0.5.5, java 25,
-minecraft 26.4.1, no_griefing 1.0.2`.
+## 1. Загрузка мода и все целевые классы
 
-Командами `/summon` и `/setblock` принудительно загружены классы **всех** целей
-миксинов: creeper, enderman, silverfish, blaze, ravager, iron_golem,
-zombie_villager, vindicator, zombie, sheep, bat, wither, end_crystal,
-small_fireball, primed tnt, `farmland`, `campfire`, `fire`, `lava`, `dirt`,
-`stone` (fill 330 блоков), деревенский житель, и **ender_dragon** через
-`execute in minecraft:the_end run summon minecraft:ender_dragon 0 80 0`.
+`Loading 5 mods … no_griefing 1.0.2`. Командами `/summon` и `/setblock`
+принудительно загружены классы всех целей миксинов (creeper, enderman, silverfish,
+blaze, ravager, iron_golem, zombie_villager, vindicator, zombie, sheep, bat, wither,
+end_crystal, small_fireball, primed tnt, `farmland`, `campfire`, `fire`, `lava`,
+`ender_dragon` через `execute in the_end`).
 
-Результат: **ни одного** `Mixin apply … failed`, ни одного `Exception`, ни одного
-`MixinTransformerError` в логе. Единственная `ERROR`-строка —
-`No key layers in MapLike[{}]` — это артефакт `generator-settings={}` в
-`server.properties` (плоский мир без слоёв), к моду отношения не имеет.
+**Ни одного `Mixin apply … failed`, ни одного `Exception`.** Единственная
+`ERROR`-строка — `No key layers in MapLike[{}]` — артефакт `generator-settings={}`.
 
-> Лог этого прогона был перезаписан копированием (ошибка стенда), поэтому в
-> `tests/logs/smoke-2026-12-31/` его нет; выписки выше — из консоли прогона.
-> Данные ниже (прогоны 2–5) сохранены полностью.
+---
 
-## Прогон 2–3 — крипер: VANILLA vs MOD (одинаковая геометрия)
+## 2. `scenario4.sh` — VANILLA vs MOD (одна и та же геометрия, свежие миры)
 
-Фикстура (обе стороны): `fill 610 99 400 616 99 406 stone`,
-`fill 610 100 400 616 100 406 dirt`, `kill @e[type=creeper]`,
-`summon creeper 613 101 403 {ignited:1b,ExplosionRadius:3b,Fuse:0s}`,
-ожидание 9 с, затем проверки.
+Логи: `s4-vanilla.log`, `s4-mod.log`. Счётчики — «сколько блоков данного типа».
 
-| Проверка | VANILLA (`vanilla-creeper.log`) | MOD 1.0.2 (`mod-1.0.2.log`) |
-|---|---|---|
-| `T3_CREEPER_GONE` / `M3_CREEPER_GONE` | да | да |
-| центр `613 100 403` | **`T3_DIRT_CENTER_BROKEN`** | **`M3_DIRT_CENTER_INTACT`** |
-| угол `610 100 400` | — | `M3_DIRT_CORNER_INTACT` |
+| Проверка | VANILLA | MOD 1.0.2 | Смысл |
+|---|---|---|---|
+| Огонь на нетераке: age 5/10/15 | видели | **видели (28 замеров)** | старение огня модом **не сломано** |
+| Крипер на земле | 169 → **146** | 169 → **169** | взрыв блоки ломает / не ломает |
+| Заряженный крипер | 169 → **9** | 169 → **169** | то же |
+| Здоровье железного голема | 100.0 → **89.666664** | 100.0 → **89.666664** | урон от взрыва **сохранён** |
+| Листва (огнеопасная) | 49 → 48 | 49 → 49 | поджог листвы |
+| Эндермен «взял» блок (травяной блок) | 56 → **45** | 56 → **56** | кража блоков заблокирована |
+| Эндермен «положил» блок (обсидиан) | 0 → **6** | 0 → **0** | подкладка блоков заблокирована |
+| Чешуйницы заразили камень | 0 → **6** | 0 → **0** | заражение заблокировано |
+| TNT, подожжённый огнём (земля) | 48 → **7** | 48 → **48** | огонь больше не поджигает TNT |
+| TNT от красного камня (земля) | 49 → **6** | 49 → **6** | **разрешённое поведение сохранено** |
 
-Вывод: крипер в моде **взрывается** (сущность исчезает — урон/звук/эффекты целы),
-но блоки не разрушает. Это первое живое подтверждение `ServerExplosionMixin`
-именно на артефакте 1.0.2.
+Все семь злокозненных веток в ванили сработали, в моде — ни одна; «разрешённые»
+(урон, старение огня, TNT от редстоуна) работают одинаково. Ошибок миксинов в логе нет.
 
-## Прогон 4–5 — визер-роза: главный фикс 1.0.2
+---
 
-Фикстура: платформа `dirt` на y=99, зомби стоит в воздухе на y=100,
-убийца — **`WitherBoss`** (в ваниле ветка `createWitherRose` достижима только при
-`killer instanceof WitherBoss`; пиллагер/игрок её не запускают):
+## 3. `scenario5.sh` v2 → v3: почему переписан
 
-```
-summon minecraft:wither 650 100 402 {PersistenceRequired:1b,Tags:["…w"]}
-summon minecraft:zombie 642 100 402 {PersistenceRequired:1b,Tags:["…z"]}
-damage @e[type=minecraft:zombie,tag=…z,limit=1] 100 minecraft:wither by @e[type=minecraft:wither,tag=…w,limit=1]
-```
+Первый прогон v2 дал ванильный контроль только в §A-клетке и §E, а §A-роза, §C и §D
+напечатали `INVALID_VANILLA_*`. Живые зонды (`tests/scenarios/probe5.sh`,
+`probe5b.sh`, `probe5c.sh`, лог `probe-vanilla.log`) нашли три конкретные причины —
+это ошибки **тестов**, не мода:
 
-| Проверка | VANILLA, `mob_griefing=true` (`vanilla-rose.log`) | MOD 1.0.2 (`mod-1.0.2.log`) |
-|---|---|---|
-| блок `wither_rose` на месте смерти | **`V6_ROSE_BLOCK`** | **`M6_NO_ROSE_BLOCK`, `M7_NO_ROSE_BLOCK`** |
-| предметы на земле | только `minecraft:rotten_flesh` | `minecraft:rotten_flesh` + **ровно один `minecraft:wither_rose`** |
+1. **§A роза.** `/damage @e[type=zombie,tag=…] …` с селектором, который матчит
+   несколько зомби, **не делает ничего**: `/damage` принимает ровно одну сущность.
+   Лечение — `execute as @e[…,limit=1] run damage @s …`. Зонд: 3 розы вместо 0.
+2. **§C лава.** Огонь возникает, но вспыхивает и догорает раньше, чем v2 делал
+   единственный замер (90 с). Зонд: 7 блоков огня на y100 и 23 на y101 через 40 с.
+   Лечение — замеры по ходу окна (35 с и 60 с) + контроль «доски сгорели».
+3. **§D блейз.** «Разозлить блейза големом» не работает: блейз в ванили целится
+   только в игроков, `HurtByTargetGoal` у него не заводится (зонд: 0 файерболов,
+   блейз погиб от голема). Лечение — детерминированный **враждебный снаряд**:
+   `small_fireball` с `Owner:<UUID зомби>`, UUID берётся из чата сервера, игрок
+   не нужен. Это заодно закрывает дыру «TNT от снаряда».
+4. **§B End Crystal** больше не скипается: `execute in minecraft:the_end` даёт
+   не-null `getDragonFight()`, огонь от кристалла в ванили реально появляется.
 
-(M6 — первый заход, M7 — чистый контрольный заход после `kill @e[type=item]`:
-один зомби → один `wither_rose` + один `rotten_flesh`.)
+## 4. `scenario5.sh` v3 — VANILLA vs MOD (свежие миры)
 
-Вывод: **фикс визер-розы подтверждён поведенчески**. Ваниль ставит блок и не даёт
-предмета; мод не ставит блок и отдаёт предмет. Именно этот сценарий в 1.0.1
-терял розу полностью (редирект `setBlockAndUpdate → false` при безусловном
-`plantedWitherRose = true`).
+Логи: `s5v3-vanilla.log`, `s5v3-mod.log`.
 
-## Ловушки, найденные по ходу (важно для будущих сценариев)
+| Секция | Проверка | VANILLA | MOD 1.0.2 |
+|---|---|---|---|
+| A | блоков розы на месте смертей 3 зомби | **3** | **0** |
+| A | предметов `wither_rose` на земле | 0 (только 2 кирпича + 2 гнилая плоть) | **3** (+ 2 гнилая плоть) |
+| A | кирпич в клетке визера | 49 → **17** | 49 → **49** |
+| B | огонь от End Crystal (Край) | **был (8/8 замеров), 1 блок** | **0** |
+| C | огонь у лавы через 35 с | **2 блока (y101)** | **0** |
+| C | доски стены | 56 → **49** (сгорели) | 56 → **56** |
+| D | TNT, поражённый враждебным фаерболом | **взорван** (земля 285 → 243) | **цел** (285 → 285) |
+| D | огонь от враждебного фаербола | **1 блок** | **0** |
+| E | заражённый камень | 3 → **5** | 3 → **3** |
+| E | число чешуйниц | 3 → **5** | 3 → **3** |
 
-1. `gamerule mobGriefing true` в 26.4.1 — **`Incorrect argument for command`**;
-   правильный id — `mob_griefing` (snake_case). Именно так в `scenario4.sh`.
-2. **Камень не годится как мишень для крипера**: при `ExplosionRadius:3` блок с
-   `blast_resistance 6.0` (stone) в ванили уцелел, а `dirt` (0.5) — разрушился.
-   Проверка «камень цел» даёт PASS и в ванили, т.е. ничего не доказывает.
-   Все фикстуры взрывов должны считать `dirt`/листву, как в `scenario4.sh`.
-3. `damage … by @e[type=…,tag=…]`: если селектор не находит сущность, команда пишет
-   `No entity was found` и урона не наносит — фикстура тихо не срабатывает.
-   Тег убийцы нужно проверять до замера.
-4. NBT-селектор с кавычками (`nbt={Item:{id:"…"}}`) ломается при передаче через
-   `echo … > fifo` (экранирование). Надёжнее считать предметы через
-   `execute as @e[type=item] run data get entity @s Item.id`.
-5. `createWitherRose` достижим **только** с `WitherBoss`-убийцей; фикстура с
-   пиллагером или `/kill` ничего не проверяет.
+Все четыре ранее «слепые» секции теперь дискриминируют, и все результаты смотрят
+в ожидаемую сторону: в ванили гриферство есть, в моде — нет.
 
-## Что по-прежнему НЕ проверено живьём
+**Итог:** поведенчески подтверждены `ServerExplosionMixin`, `EndermanTakeBlockGoal`,
+`EndermanLeaveBlockGoal`, `SilverfishMergeWithStoneGoal`, `SilverfishWakeUpFriendsGoal`,
+`LivingEntityMixin` (роза: ни блока, ни потери предмета), `WitherBossMixin`,
+`EndCrystalMixin`, `LavaFluidMixin`, `FireBlockMixin` (старение цело, TNT от огня
+не поджигается), `SmallFireballMixin`, `HostileProjectileBlockMixin` (TNT от снаряда),
+и сохранность урона (`ServerExplosion` не трогает урон, только блоки).
 
-- `scenario4.sh` целиком (огонь/листва/эндермены/чешуйницы/TNT-редстоун) на 1.0.2.
-- `scenario5.sh` v2: §A (клетка визера), §B (End Crystal — нужен Край),
-  §C (лава у дерева), §D (блейз → файербол), §E (чешуйницы, счётчик сущностей).
-- `HostileProjectileBlockMixin` + `TntBlock.onProjectileHit` — детерминированной
-  фикстуры нет.
-- `EatBlockGoalMixin` (овца/лиса ест траву) — класс загружен без ошибок, поведение
-  не проверялось.
+---
+
+## 5. Что осталось непокрытым живьём
+
+- `BreakDoorGoalMixin` (зомби/виндикатор ломает дверь) — фикстуры нет.
+- `CampfireBlockMixin`, `FarmlandBlockMixin`, `EatBlockGoalMixin` (овца/лиса ест
+  траву), `RemoveBlockGoalMixin` (кролик/овца съедает блок), `RavagerMixin` —
+  классы загружаются без ошибок, поведение не проверялось.
+- `EnderDragonMixin` — проверен только факт загрузки класса и байткод-анализ
+  (`inWall` в 26.4.1 никто не читает); живого прогона на драконе нет.
+- `LevelMixin` — покрыт косвенно (через взрывы), отдельных замеров нет.
+
+## 6. Ловушки стенда (для будущих прогонов)
+
+1. Геймрулы в 26.4.1 — snake_case (`mob_griefing`), `mobGriefing` даёт
+   `Incorrect argument for command`; `doFireTick`/`doDaylightCycle` больше нет.
+2. `fire_spread_radius_around_player -1` обязателен: иначе без игроков огонь
+   не тикает вообще.
+3. **Камень — плохая мишень для крипера**: `blast_resistance 6.0` выживает при
+   `ExplosionRadius:3` и в ванили. Считать `dirt` (0.5) или листву.
+4. `/damage` принимает ровно одну сущность; селектор на несколько — молча ничего.
+5. `createWitherRose` достижим только с `WitherBoss`-убийцей (пиллагер/игрок не
+   запускают ветку).
+6. Огонь от лавы живёт ~40 с: замер «в конце окна» его не видит.
+7. Блейз не берёт в цель не-игрока; для «враждебного снаряда» нужен
+   `small_fireball` с `Owner:<UUID>`.
+8. Предметы надёжнее считать через `execute as @e[type=item] run data get entity @s Item.id`,
+   а не NBT-селектором с кавычками (экранирование в FIFO).
+9. Сущности тикают только в forceload-чанках; селекторы с x/y/z + `distance=` с
+   консоли не матчат никого.
