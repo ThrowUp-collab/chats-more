@@ -259,8 +259,11 @@ c "scoreboard players get total cnt" 0.5
 c "scoreboard players operation sf mem = total cnt" 0.3
 # notifyHurt() срабатывает только если у источника урона есть сущность ИЛИ damage
 # type в теге always_triggers_silverfish (там ТОЛЬКО minecraft:magic).
-c "damage @e[type=silverfish,tag=ngsf] 1 minecraft:magic" 0.5
-c "damage @e[type=silverfish,tag=ngsf] 1 minecraft:magic" 0.5
+# /damage принимает ровно ОДНУ сущность: селектор на нескольких молча отклоняется
+# (в прогонах 31.12 это сделало §E слепой по чешуйницам), поэтому бьём через
+# execute as ... run damage @s — команда выполняется по разу для каждого моба.
+c "execute as @e[type=silverfish,tag=ngsf] run damage @s 1 minecraft:magic" 0.5
+c "execute as @e[type=silverfish,tag=ngsf] run damage @s 1 minecraft:magic" 0.5
 sleep 100
 count 520 526 100 minecraft:infested_stone 446 452 INFESTED_AFTER
 blind_eq inf E_INFESTED_UNCHANGED
@@ -271,12 +274,12 @@ c "scoreboard players get total cnt" 0.5
 blind_eq sf E_SILVERFISH_COUNT_UNCHANGED
 
 # ---------- что ожидать в каждом режиме ----------
-# VANILLA: rose_block=3, rose_item=0, cage_bricks_drop>0 (49→32),
+# VANILLA: rose_block=3, rose_item=0 (всего предметов 4), cage_bricks_drop>0,
 #          end_fire>0, fire_C>0 (на T35 или T60), D: TNT уничтожен, dirt убыл, огонь>0,
-#          infested 3→5, silverfish 3→5.
-# MOD:     rose_block=0, rose_item>0 (ровно 3), cage_bricks_drop=0 (49→49),
+#          infested 3→5, при работающем /damage чешуйницы разбудятся и размножатся.
+# MOD:     rose_block=0, rose_item=3 (всего предметов 5), cage_bricks_drop=0 (49→49),
 #          end_fire=0, fire_C=0, D: TNT на месте, dirt не изменился, огонь=0,
-#          infested 3→3, silverfish 3→3.
+#          infested 3→3, число чешуйниц не растёт.
 say "SCENARIO5_${L}_EXPECT_IF_VANILLA: rose_block=3 rose_item=0 cage_bricks_drop>0 end_fire>0 fire_C>0 TNT_destroyed=1 D_fire>0 infested_drop=2 sf_grow=2"
 say "SCENARIO5_${L}_EXPECT_IF_MOD: rose_block=0 rose_item=3 cage_bricks_drop=0 end_fire=0 fire_C=0 TNT_destroyed=0 D_fire=0 infested_drop=0 sf_grow=0"
 
