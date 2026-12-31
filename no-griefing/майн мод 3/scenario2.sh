@@ -1,7 +1,17 @@
 #!/bin/bash
-# usage: scenario2.sh LABEL   -- writes console commands into server stdin fifo
-L=$1
-F=/home/user/mcserver/stdin.fifo
+# usage: NG_FIFO=/path/to/stdin.fifo scenario2.sh LABEL
+# writes console commands into the server stdin fifo (path via NG_FIFO,
+# default kept from the 30.12.2026 session for compatibility)
+#
+# KNOWN INVALID FIXTURES (run 30.12.2026, see PLAN.md Phase 2):
+# FIRE (oak planks) and ENDERMAN (single mob, daylight, 60 s) triggered
+# NOTHING in vanilla either (49->49 and 81->81) - those two results prove
+# nothing about the mod. Only CREEPER (169->169 vs vanilla 169->168, weak
+# stone fixture) and TNT (equal in both modes, by design) were indicative.
+# Use scenario4.sh for the discriminating re-run.
+L=${1:-}
+[ -n "$L" ] || { echo "usage: NG_FIFO=... $0 MOD|VANILLA" >&2; exit 2; }
+F=${NG_FIFO:-/home/user/mcserver/stdin.fifo}
 c(){ echo "$1" > $F; sleep "${2:-0.3}"; }
 # count X1 X2 Y BLOCK Z1 Z2 LABEL
 count(){

@@ -1,4 +1,12 @@
 #!/bin/bash
+# DEPRECATED - DO NOT USE for verification (30.12.2026 finding):
+# this script counts blocks with `clone ... filtered`, which returns the
+# VOLUME of the region, not the number of matching blocks - its before/after
+# numbers (e.g. "81 -> 81") are meaningless. Superseded by scenario2.sh
+# (position-by-position scoreboard counting, creeper/TNT only) and
+# scenario4.sh (discriminating fire/enderman/silverfish fixtures).
+# Kept only as a historical record of the first attempt.
+#
 # usage: scenario.sh  (writes console commands into server stdin fifo)
 F=/home/user/mcserver/stdin.fifo
 c(){ echo "$1" > $F; sleep "${2:-1}"; }

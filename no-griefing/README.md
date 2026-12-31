@@ -3,7 +3,7 @@
 Fabric-мод для **Minecraft Java 26.4.1** (Java 25, Fabric Loader ≥ 0.20.1, **без Fabric API**).
 Ставится копированием `.jar` в `mods/` — команды и `/gamerule` не требуются.
 
-Исходники восстановлены из экспорта чата `MINECRAFT MOD.json` / `MINECRAFT MOD.txt` (версия 1.0.0) и исправлены по итогам ревью. **Игровой A/B-прогон после правок не проводился** — в среде этого репозитория нет Java/Gradle/сервера 26.4.1. Для сборки на машине с **JDK 25** и доступом к Maven Fabric/Mojang достаточно `./gradlew build` (Gradle 9.9.3 и Fabric Loom 1.19-SNAPSHOT уже прописаны в wrapper и `build.gradle`); результатом будет `build/libs/no-griefing-1.0.1.jar`.
+Исходники восстановлены из экспорта чата `MINECRAFT MOD.json` / `MINECRAFT MOD.txt` (версия 1.0.0) и исправлены по итогам ревью. Версия **1.0.1 собрана** (JDK 25, `./gradlew build`) и частично проверена на выделенном сервере 26.4.1 — см. `майн мод 3/no-griefing-check-report.md`: сборка, применение всех 20 миксинов и TNT — подтверждены; криппер — слабый сигнал (камень в фикстуре); **огонь и эндермен в том прогоне не доказаны** (фикстуры не срабатывали даже в ваниле). Добивка проверок и аудит миксинов по декомпилированным исходникам Minecraft — в `PLAN.md`. Для сборки на машине с **JDK 25** и доступом к Maven Fabric/Mojang достаточно `./gradlew build` (Gradle 9.9.3 и Fabric Loom 1.19-SNAPSHOT уже прописаны в wrapper и `build.gradle`); результатом будет `build/libs/no-griefing-1.0.1.jar`. Статическую согласованность без Java можно проверить `python3 tools/check_static.py`.
 
 ---
 
