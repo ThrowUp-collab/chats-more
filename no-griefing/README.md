@@ -3,20 +3,27 @@
 Fabric-мод для **Minecraft Java 26.4.1** (Java 25, Fabric Loader ≥ 0.20.1, **без Fabric API**).
 Ставится копированием `.jar` в `mods/` — команды и `/gamerule` не требуются.
 
-> **1.0.2 — исходники готовы, но JAR ещё не собран** (в сессии 31.12.2026 не
-> было доступа к Maven/Mojang и JDK 25). Сборка и живой прогон — в следующей
-> сессии с сетью. Последний проверенный JAR — 1.0.1: `artifacts/no-griefing-1.0.1.jar`.
-> Что изменилось в 1.0.2 — `CHANGELOG.md`.
+> **1.0.2 — собрана и частично проверена в игре** (`artifacts/no-griefing-1.0.2.jar`,
+> SHA-256 в `CHANGELOG.md`). На живом Fabric-сервере 26.4.1 подтверждено: мод грузится
+> без ошибок миксинов, крипер взрывается, но блоки не ломает, а визер-роза больше не
+> ставится блоком и выпадает предметом (`docs/verification-2026-12-31-live.md`).
+> Что изменилось — `CHANGELOG.md`; что подтвердилось/опровергнуто в утверждениях
+> прошлых сессий — `docs/audit-2026-12-31-chat6.md`.
 
 Исходники восстановлены из экспорта чата `chats/01-MINECRAFT-MOD.json` / `.txt` (версия 1.0.0) и исправлены по итогам ревью. Для сборки на машине с **JDK 25** и доступом к Maven Fabric/Mojang достаточно `./gradlew build` (Gradle 9.9.3 и Fabric Loom 1.19-SNAPSHOT уже прописаны в wrapper и `build.gradle`); результатом будет `build/libs/no-griefing-1.0.2.jar`. Статическую согласованность без Java можно проверить `python3 tools/check_static.py`.
 
 ### Статус проверки (31.12.2026)
 
-- **Сборка**: `./gradlew build` (JDK 25) — успешно; SHA-256 JAR `6ed89b87…a9a4` совпадает с отчётом 30.12 (воспроизводимо).
+- **Сборка 1.0.2**: `./gradlew build` (Gradle 9.9.3 / Loom 1.19.7 / JDK 25) — `BUILD SUCCESSFUL in 6m 3s`, артефакт `build/libs/no-griefing-1.0.2.jar` → `artifacts/no-griefing-1.0.2.jar`, SHA-256 `8372f471…c8d44`. Сборка 1.0.1 (`6ed89b87…a9a4`) тоже воспроизводилась.
+- **Живой прогон 1.0.2 (31.12, вечер)**: мод загружается (`no_griefing 1.0.2`), все 20 целевых классов загружены без `Mixin apply failed`; крипер: ваниль ломает `dirt`, мод — нет; визер-роза: ваниль ставит блок без предмета, мод — предмет без блока. Подробно и с логами — `docs/verification-2026-12-31-live.md`.
 - **Аудит по байткоду MC 26.4.1**: все 20 миксинов сверены (`javap` по свежему Minecraft JAR); ошибок миксинов в логе сервера нет.
 - **Живой A/B-прогон** (Fabric server 26.4.1, свежий мир, seed 424242): ванильный контроль сработал по всем фикстурам; с модом все гриферские эффекты = 0, при этом урон/дроп/старение огня/TNT-от-редстоуна сохранены. Полная таблица — `docs/HANDOFF.md` (раздел «2026-12-31 — Фазы 0–2 выполнены локально»), логи — `tests/logs/`. Сценарий — `tests/scenarios/scenario4.sh`, стенд — `tests/harness/`.
-- **Ещё не доказано поведенческим тестом**: визер, лава, гасты/фаерболы, End Crystal, дракон, пробуждение чешуйниц со счётчиком сущностей — фикстуры для них добавлены в `tests/scenarios/scenario5.sh`, но ещё не прогонялись (нужна сеть + сервер).
-- **Исправлено в 1.0.2 по итогам аудита** (сборка ещё не проверена): баг визер-розы (`LivingEntityMixin`) и коллизия дракона со стенами (`EnderDragonMixin`). Подробно — `CHANGELOG.md` и `docs/mixin-audit-2026-12-31.md`.
+- **Ещё не доказано поведенческим тестом**: визер, лава, гасты/фаерболы, End Crystal, дракон, пробуждение чешуйниц со счётчиком сущностей. Фикстуры — `tests/scenarios/scenario5.sh` (**v2**: §A/§C/§E переделаны после аудита, §B требует Края), но прогонов ещё не было.
+- **Исправлено в 1.0.2**: баг визер-розы (`LivingEntityMixin`, подтверждён байткодом).
+  `EnderDragonMixin` в 1.0.2 переписан **не как «фикс бага», а как приведение к ванильному
+  `mob_griefing=false`** — аудит показал, что поле `EnderDragon.inWall` в 26.4.1 никто не
+  читает, т.е. в 1.0.1 дракон и так не ломал блоки и ничего не «терял».
+  Подробно — `CHANGELOG.md`, `docs/mixin-audit-2026-12-31.md`, `docs/audit-2026-12-31-chat6.md`.
 
 ### Структура папки
 
@@ -26,12 +33,12 @@ no-griefing/
 ├── README.md                          # этот файл — что мод делает и чего не делает
 ├── CHANGELOG.md                       # история версий (1.0.0 → 1.0.1 → 1.0.2)
 ├── tools/check_static.py              # статические проверки без Java
-├── docs/                              # HANDOFF.md, PLAN.md, precheck-отчёт, mixin-audit, reports/
+├── docs/                              # HANDOFF.md, PLAN.md, precheck, mixin-audit, audit-…-chat6, reports/
 ├── tests/scenarios/                   # scenario.sh … scenario5.sh (консольные A/B-сценарии)
 ├── tests/harness/                     # start-server.sh, server.properties, eula.txt
 ├── tests/logs/                        # vanilla-run3.log (контроль), mod-run.log, vanilla-run2.log
-├── artifacts/                         # no-griefing-1.0.1.jar, workspace-1.0.0.zip
-├── chats/                             # экспорты чатов Arena 1–5 (история разработки)
+├── artifacts/                         # no-griefing-1.0.2.jar, no-griefing-1.0.1.jar, workspace-1.0.0.zip
+├── chats/                             # экспорты чатов Arena 1–6 (история разработки)
 └── archive/handoff-2026-12-31/        # патч-передача и ранняя версия scenario4 (история)
 ```
 

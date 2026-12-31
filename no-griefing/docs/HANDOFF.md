@@ -37,7 +37,7 @@
 
 ### 1. Среда и сборка
 
-В песочнице, где делалось ревью, **нет `java` и нет доступа к maven.fabricmc.net** — поэтому 1.0.1 **не собрана и не проверена в игре**. Для сборки нужна среда с:
+**[УСТАРЕЛО: среда с сетью и JDK 25 нашлась — 1.0.2 собрана `./gradlew build` и проверена живьём 31.12.2026, см. раздел в конце файла и `docs/verification-2026-12-31-live.md`.]** В песочнице, где делалось ревью, **нет `java` и нет доступа к maven.fabricmc.net** — поэтому 1.0.1 **не собрана и не проверена в игре**. Для сборки нужна среда с:
 - **JDK 25** (в чате агент ставил JDK 25 во временный `.cache/jdk25`);
 - интернетом к `maven.fabricmc.net`, Maven Central, `services.gradle.org` и загрузке Minecraft 26.4.1 / Fabric Loader 0.20.1;
 - **Fabric Loom 1.19-SNAPSHOT** (уже в `build.gradle`), Gradle **9.9.3** (wrapper уже в `no-griefing/gradle/wrapper/`).
@@ -105,10 +105,15 @@ cd no-griefing && ./gradlew build
   безусловно) → блок не ставился И предмет не выпадал. Теперь редирект
   `GameRules.get(MOB_GRIEFING) → false` для hostile killer: ванильная ветка
   пропускается целиком, роза выпадает предметом.
-- **`EnderDragonMixin` — исправлена коллизия.** Старый редирект `removeBlock → false`
-  оставлял `hitWall=false` → дракон не замечал стены (нет урона от столкновения,
-  нет обхода). Теперь редирект `GameRules.get(MOB_GRIEFING) → false` → ванильная
-  ветка `hitWall = true; continue` (идентично `mob_griefing=false`).
+- **`EnderDragonMixin` — приведение к ванильной семантике (НЕ фикс бага).**
+  Изначальная формулировка («потерян `hitWall` → нет урона от столкновения и обхода
+  стены») **опровергнута аудитом вечера 31.12**: `checkWalls` возвращает boolean,
+  он пишется в `EnderDragon.inWall`, а поле `inWall` в 26.4.1 никто не читает
+  (скан всех классов `server.jar` и `client.jar` — единственная ссылка на запись
+  внутри самого `EnderDragon`). В 1.0.1 блоки и так не ломались; отличие было только
+  в отсутствии `levelEvent(2008)`. Редирект `GameRules.get(MOB_GRIEFING) → false`
+  оставлен, потому что он чище воспроизводит ванильный `mob_griefing=false`
+  (ветка `hitWall = true; continue`), но это не «исправление».
 - **`tests/scenarios/scenario5.sh`** — новый A/B-сценарий: §A визер-роза + визер,
   §B End Crystal (в свежем overworld INVALID by design), §C лава в деревянном
   доме, §D враждебный файербол, §E P0#8 чешуйницы со счётчиком сущностей.
@@ -125,3 +130,63 @@ cd no-griefing && ./gradlew build
 3. В `scenario5.sh` §E чешуйницы: если в VANILLA счётчик сущностей не вырос —
    секция INVALID (нужен удар по чешуйницам или игрок); §B гонять в Краю или
    после дракона, иначе INVALID.
+
+## 2026-12-31 (вечер) — аудит чата 6 + сборка 1.0.2 + переделка scenario5 (v2)
+
+Сессия шла в песочнице **с полным интернетом** (в отличие от сессии, записанной в
+`chats/06-майн-мод-6.json`), поэтому впервые удалось проверить утверждения не по
+сниппетам, а по настоящим артефактам.
+
+**Что проверено (и чем):**
+- Скачан официальный `server.jar` для 26.4.1 (Mojang, деобфусцированный), поставлен
+  Temurin JDK 25, прогнан `javap -p -c` по всем целевым классам.
+- Исходники 1.0.2 **скомпилированы** `javac --release 25` против реального
+  `server-26.4.1.jar` + `fabric-loader 0.20.1` + `sponge-mixin 0.17.5` — 0 ошибок.
+- Проверены все 20 миксинов: классы, методы и **точные дескрипторы** `INVOKE`
+  существуют; `compatibilityLevel: JAVA_25` поддерживается.
+- Просканированы constant pool всех 19 142 классов (`server.jar` + `client.jar`)
+  на ссылки на конкретные поля — так и нашлось, что `EnderDragon.inWall` мёртв.
+- Подтверждены байткодом: баг визер-розы; `ServerLevel.canSpreadFireAround`
+  (`-1` = тикать всегда); `FireBlock.tick` (старение через `setBlock(...,260)`);
+  `LavaFluid.randomTick` = только поджог; `EndCrystal.tick` требует `getDragonFight()`;
+  `WitherBoss.hurtServer` армит `destroyBlocksTick` **после** проверки неуязвимости;
+  `/summon`-визер без спавн-неуязвимости (`makeInvulnerable()` зовёт только
+  `WitherSkullBlock`); `always_triggers_silverfish` = только `magic`;
+  `LavaFluid.getSlopeFindDistance` = 2 в overworld; блейз не имеет `IronGolem`
+  в целях, но имеет `HurtByTargetGoal`.
+
+**Исправлено в репозитории:**
+- `scenario5.sh` → **v2**: §A (визер без `Invulnerable`, кирпичная клетка 1x1 = его
+  зона разрушения), §B (скип в overworld), §C (лава вплотную к стене), §D (блейз
+  берёт цель через `HurtByTargetGoal`; TNT/доски — «наблюдение»), §E (урон
+  `minecraft:magic`), плюс автоматические `INVALID_VANILLA_*` в ванильном прогоне.
+- Тексты про дракона в `README.md`, `CHANGELOG.md`, `docs/mixin-audit-2026-12-31.md`
+  приведены в соответствие с байткодом.
+- Добавлен `docs/audit-2026-12-31-chat6.md` — полный аудит экспорта чата 6.
+
+**Сборка:** `./gradlew build` (Gradle 9.9.3, Loom 1.19.7, JDK 25) — `BUILD SUCCESSFUL
+in 6m 3s`; `build/libs/no-griefing-1.0.2.jar` → `artifacts/no-griefing-1.0.2.jar`,
+SHA-256 `8372f4714a57aa2e7bdde7658685f687d1bb4125d05119aef7a0d581988c8d44`.
+
+**Живой прогон 1.0.2 (тот же вечер, Fabric 26.4.1 / JDK 25 / flat seed 424242):**
+отчёт — `docs/verification-2026-12-31-live.md`, логи — `tests/logs/smoke-2026-12-31/`.
+Коротко:
+1. Загрузка: `Loading 5 mods … no_griefing 1.0.2`; все 20 целевых классов прогнаны
+   через `/summon`/`/setblock` — ни одного `Mixin apply failed`, ни одного исключения.
+2. Крипер на `dirt`: VANILLA `T3_DIRT_CENTER_BROKEN` vs MOD `M3_DIRT_CENTER_INTACT`
+   (сущность исчезает в обоих — взрыв цел, блоки нет).
+3. Визер-роза: VANILLA (`mob_griefing=true`) `V6_ROSE_BLOCK`; MOD `M*_NO_ROSE_BLOCK`
+   + ровно один предмет `minecraft:wither_rose`. **Главный фикс 1.0.2 подтверждён в игре.**
+4. Ловушки стенда: геймрул `mob_griefing` (snake_case); камень не годится как мишень
+   для крипера (`blast_resistance 6.0` выживает и в ванили); `createWitherRose`
+   достижим только с `WitherBoss`-убийцей; `damage … by <пустой селектор>` тихо не
+   наносит урона; предметы считать через `data get entity @s Item.id`.
+
+**Следующие шаги (по порядку):**
+1. Живой прогон `scenario4.sh` VANILLA → MOD на 1.0.2 (регрессия) — ожидается
+   та же картина, что у 1.0.1.
+2. Живой прогон `scenario5.sh` (v2) VANILLA → MOD. Если в ванильном прогоне
+   появился `INVALID_VANILLA_*` — секция считается непокрытой, а не «PASS».
+3. Отдельный End-прогон для `EndCrystalMixin` (§B).
+4. Детерминированная фикстура для `TntBlock.onProjectileHit` (вражеский снаряд
+   прямо в TNT) — пока не покрыто.

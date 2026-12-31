@@ -1,10 +1,13 @@
 # Аудит 20 миксинов по декомпилу MC 26.4.1 — без сборки (31.12.2026)
 
-Проведён **без Java/Minecraft** (в этой сессии сети до Maven/Mojang нет):
-по сниппетам декомпила, которые уже лежат в `no-griefing/chats/01-MINECRAFT-MOD.json`
-и `chats/05-майн-мод-5.json` (тот же MC 26.4.1), плюс байткод-выдержки
-`javap` из сессии 31.12.2026 (msg 7 чата 5). Где факт не доказуем по
-имеющимся сниппетам — помечено «НЕ ПРОВЕРЕНО» и вынесено в сценарий/план.
+**Обновлено 31.12.2026 (вечер, аудит чата 6, `docs/audit-2026-12-31-chat6.md`).**
+Первичный аудит делался без Java по сниппетам декомпила (`chats/01-MINECRAFT-MOD.json`,
+`chats/05-майн-мод-5.json`) и выдержкам `javap` из сессии 31.12. Потом он был
+**перепроверен по настоящему `server-26.4.1.jar`** (деобфусцированный jar Mojang,
+JDK 25, `javap -p -c` + скан constant pool всех 19 142 классов), а исходники 1.0.2
+скомпилированы `javac --release 25` против этого jar — 0 ошибок. Две записи
+таблицы пришлось поправить: см. пометки **[ИСПРАВЛЕНО АУДИТОМ] ниже (строка 12 —
+«баг дракона» оказался не багом; строка 17 — подтверждён.
 
 Обозначения: **OK** — цель/семантика совпадает; **FIX** — исправлено в 1.0.2;
 **N/A** — в ванили сценарий недостижим; **TODO** — оставлено на живую проверку.
@@ -22,7 +25,7 @@
 | 9 | `RemoveBlockGoalMixin` | `RemoveBlockGoal.canUse()` | `@Inject HEAD cancel` если `removerMob` hostile | Ваниль: зомби ломает яйца черепах; `canUse=false` отключает только это | OK (TODO живой тест) |
 | 10 | `RavagerMixin` | `Ravager.aiStep()` → `ServerLevel.destroyBlock` | `@Redirect` при hostile `entity` | Разоритель ломает только листву/урожай этим вызовом; атаки идут мимо | OK (TODO живой тест) |
 | 11 | `WitherBossMixin` | `WitherBoss.customServerAiStep` → `destroyBlock` | `@Redirect` при hostile `entity` | Единственный `destroyBlock` в методе — в блоке `destroyBlocksTick == 0 && MOB_GRIEFING`; атаки/головы не трогаются | OK; новый тест — сценарий 5, §A |
-| 12 | `EnderDragonMixin` | `EnderDragon.checkWalls(ServerLevel,AABB)` | 1.0.1: `@Redirect removeBlock`; **1.0.2: `@Redirect GameRules.get(MOB_GRIEFING)` → false** | В ванили при `MOB_GRIEFING=false` та же ветка `hitWall=true; continue`. Старый редирект оставлял `hitWall=false` → блоки целы, но дракон «пролетал сквозь стену» (нет урона от столкновения и обхода стены). Новый редирект воспроизводит ванильное `mob_griefing=false` целиком | **FIX (1.0.2)** |
+| 12 | `EnderDragonMixin` | `EnderDragon.checkWalls(ServerLevel,AABB)` | 1.0.1: `@Redirect removeBlock`; **1.0.2: `@Redirect GameRules.get(MOB_GRIEFING)` → false** | **[ИСПРАВЛЕНО АУДИТОМ]** В ванили при `MOB_GRIEFING=false` та же ветка `hitWall=true; continue` — новый редирект воспроизводит `mob_griefing=false` целиком. **Но «багом» это не было**: `checkWalls` возвращает boolean, который складывается в `EnderDragon.inWall`, а поле `inWall` в 26.4.1 **никто не читает** (скан constant pool `server-26.4.1.jar` + `client.jar`: единственная ссылка — запись внутри самого `EnderDragon`). В 1.0.1 блоки тоже не ломались, отличие было только в отсутствии `levelEvent(2008)` (частицы/звук). Ни «урона от столкновения», ни «обхода препятствия» от `inWall` не зависит | **OK (не FIX)**: правка 1.0.2 = приведение к ванильной семантике, не исправление бага |
 | 13 | `SmallFireballMixin` | `SmallFireball.onHitBlock` → `setBlockAndUpdate` | `@Redirect` при hostile `self` | Владелец-игрок не hostile → огонь ставится как в ванили | OK; новый тест — сценарий 5, §D |
 | 14 | `FireBlockMixin` | `FireBlock.checkBurnOut` (cancel) + `FireBlock.tick` → `setBlockAndUpdate` | `@Inject HEAD cancel` / `@Redirect` → false | Старение огня идёт через `Level.setBlock(pos, state, 260)`, редирект его не видит → огонь стареет и гаснет; отменяются сжигание соседей и поджог TNT от огня | OK; A/B сценарий 4 (probe AGE5/10/15; TNT+огонь 48→48) |
 | 15 | `LavaFluidMixin` | `LavaFluid.randomTick` | `@Inject HEAD cancel` | Тело метода целиком = постановка огня у горючих соседей (2 ветки); `spreadTo` (вода→камень/обсидиан) не тронут | OK; новый тест — сценарий 5, §C |
