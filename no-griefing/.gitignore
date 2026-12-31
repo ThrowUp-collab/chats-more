@@ -7,6 +7,10 @@ bin/
 run/
 *.log
 logs/
+# But keep the log map tracked:
+!tests/logs/
+tests/logs/*
+!tests/logs/README.md
 
 # Tool caches
 .gradle/

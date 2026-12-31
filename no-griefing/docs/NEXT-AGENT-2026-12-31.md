@@ -14,7 +14,7 @@
 - Живые A/B-прогоны (VANILLA → MOD на свежих мирах) — `scenario4.sh`,
   `scenario5.sh` (v3), `scenario6.sh`, `scenario7.sh`; логи в `tests/logs/`.
 - Пять коммитов этой сессии применены в GitHub (патчами из
-  `no-griefing-handoff-2026-12-31.zip`): `97ddbc9`, `e83f559`, `0f1857a`,
+  `../archive/no-griefing-handoff-2026-12-31.zip`): `97ddbc9`, `e83f559`, `0f1857a`,
   `0a892c0`, `8d63ec9`. Последующая сверка по логам исправила
   `tools/parse_markers.py`, таблицу §E в `docs/verification-2026-12-31-live.md`
   и команду `/damage` в `scenario5.sh` §E — эти правки ещё не прогонялись

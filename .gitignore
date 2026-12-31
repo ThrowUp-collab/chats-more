@@ -1,0 +1,15 @@
+# Python/tool caches
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Local scratch
+*.tmp
+*.fifo
