@@ -3,7 +3,7 @@
 # writes console commands into the server stdin fifo (path via NG_FIFO,
 # default kept from the 30.12.2026 session for compatibility)
 #
-# KNOWN INVALID FIXTURES (run 30.12.2026, see PLAN.md Phase 2):
+# KNOWN INVALID FIXTURES (run 30.12.2026, see docs/PLAN.md Phase 2):
 # FIRE (oak planks) and ENDERMAN (single mob, daylight, 60 s) triggered
 # NOTHING in vanilla either (49->49 and 81->81) - those two results prove
 # nothing about the mod. Only CREEPER (169->169 vs vanilla 169->168, weak

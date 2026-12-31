@@ -1,9 +1,39 @@
-# no-griefing 1.0.1 (патч к экспорту `MINECRAFT MOD`)
+# no-griefing 1.0.2 (патч к экспорту `MINECRAFT MOD`)
 
 Fabric-мод для **Minecraft Java 26.4.1** (Java 25, Fabric Loader ≥ 0.20.1, **без Fabric API**).
 Ставится копированием `.jar` в `mods/` — команды и `/gamerule` не требуются.
 
-Исходники восстановлены из экспорта чата `MINECRAFT MOD.json` / `MINECRAFT MOD.txt` (версия 1.0.0) и исправлены по итогам ревью. Версия **1.0.1 собрана** (JDK 25, `./gradlew build`) и частично проверена на выделенном сервере 26.4.1 — см. `майн мод 3/no-griefing-check-report.md`: сборка, применение всех 20 миксинов и TNT — подтверждены; криппер — слабый сигнал (камень в фикстуре); **огонь и эндермен в том прогоне не доказаны** (фикстуры не срабатывали даже в ваниле). Добивка проверок и аудит миксинов по декомпилированным исходникам Minecraft — в `PLAN.md`. Для сборки на машине с **JDK 25** и доступом к Maven Fabric/Mojang достаточно `./gradlew build` (Gradle 9.9.3 и Fabric Loom 1.19-SNAPSHOT уже прописаны в wrapper и `build.gradle`); результатом будет `build/libs/no-griefing-1.0.1.jar`. Статическую согласованность без Java можно проверить `python3 tools/check_static.py`.
+> **1.0.2 — исходники готовы, но JAR ещё не собран** (в сессии 31.12.2026 не
+> было доступа к Maven/Mojang и JDK 25). Сборка и живой прогон — в следующей
+> сессии с сетью. Последний проверенный JAR — 1.0.1: `artifacts/no-griefing-1.0.1.jar`.
+> Что изменилось в 1.0.2 — `CHANGELOG.md`.
+
+Исходники восстановлены из экспорта чата `chats/01-MINECRAFT-MOD.json` / `.txt` (версия 1.0.0) и исправлены по итогам ревью. Для сборки на машине с **JDK 25** и доступом к Maven Fabric/Mojang достаточно `./gradlew build` (Gradle 9.9.3 и Fabric Loom 1.19-SNAPSHOT уже прописаны в wrapper и `build.gradle`); результатом будет `build/libs/no-griefing-1.0.2.jar`. Статическую согласованность без Java можно проверить `python3 tools/check_static.py`.
+
+### Статус проверки (31.12.2026)
+
+- **Сборка**: `./gradlew build` (JDK 25) — успешно; SHA-256 JAR `6ed89b87…a9a4` совпадает с отчётом 30.12 (воспроизводимо).
+- **Аудит по байткоду MC 26.4.1**: все 20 миксинов сверены (`javap` по свежему Minecraft JAR); ошибок миксинов в логе сервера нет.
+- **Живой A/B-прогон** (Fabric server 26.4.1, свежий мир, seed 424242): ванильный контроль сработал по всем фикстурам; с модом все гриферские эффекты = 0, при этом урон/дроп/старение огня/TNT-от-редстоуна сохранены. Полная таблица — `docs/HANDOFF.md` (раздел «2026-12-31 — Фазы 0–2 выполнены локально»), логи — `tests/logs/`. Сценарий — `tests/scenarios/scenario4.sh`, стенд — `tests/harness/`.
+- **Ещё не доказано поведенческим тестом**: визер, лава, гасты/фаерболы, End Crystal, дракон, пробуждение чешуйниц со счётчиком сущностей — фикстуры для них добавлены в `tests/scenarios/scenario5.sh`, но ещё не прогонялись (нужна сеть + сервер).
+- **Исправлено в 1.0.2 по итогам аудита** (сборка ещё не проверена): баг визер-розы (`LivingEntityMixin`) и коллизия дракона со стенами (`EnderDragonMixin`). Подробно — `CHANGELOG.md` и `docs/mixin-audit-2026-12-31.md`.
+
+### Структура папки
+
+```
+no-griefing/
+├── src/ … build.gradle, gradlew …     # исходники и сборка (Gradle-проект в корне)
+├── README.md                          # этот файл — что мод делает и чего не делает
+├── CHANGELOG.md                       # история версий (1.0.0 → 1.0.1 → 1.0.2)
+├── tools/check_static.py              # статические проверки без Java
+├── docs/                              # HANDOFF.md, PLAN.md, precheck-отчёт, mixin-audit, reports/
+├── tests/scenarios/                   # scenario.sh … scenario5.sh (консольные A/B-сценарии)
+├── tests/harness/                     # start-server.sh, server.properties, eula.txt
+├── tests/logs/                        # vanilla-run3.log (контроль), mod-run.log, vanilla-run2.log
+├── artifacts/                         # no-griefing-1.0.1.jar, workspace-1.0.0.zip
+├── chats/                             # экспорты чатов Arena 1–5 (история разработки)
+└── archive/handoff-2026-12-31/        # патч-передача и ранняя версия scenario4 (история)
+```
 
 ---
 
@@ -54,7 +84,15 @@ Fabric-мод для **Minecraft Java 26.4.1** (Java 25, Fabric Loader ≥ 0.20.
 
 ## Проверка после сборки (рекомендуемый минимум)
 
-- Спокойный эндермен рядом с блоком из `ENDERMAN_HOLDABLE`: с модом блок остаётся, без мода исчезает; то же для установки carries-блока.
-- Чешуйница рядом с камнем: не превращает его в `infested_stone`, но продолжает двигаться; при ударе не ломает соседние заражённые блоки.
-- TNT: огниво по блоку и рычаг подрывают; огонь рядом не подрывает.
-- Повторить маркеры из чата: `AB_RESULT enabled/disabled`, `FARMLAND_AB_RESULT`, `DAMAGE_RESULT`, `NEUTRAL_RESULT`, `HOSTILE_FIRE_RESULT`, `PLAYER_CONTROL_RESULT`.
+Сценарии и их результаты (все прогоны 30–31.12.2026, MC 26.4.1):
+
+| Сценарий | Что проверяет | Статус |
+|---|---|---|
+| `tests/scenarios/scenario.sh` | первый прогон 30.12 — **DEPRECATED**: считал объём области, а не блоки | не использовать |
+| `tests/scenarios/scenario2.sh` | огонь/эндермен 30.12 — **INVALID**: фикстуры не срабатывали даже в ванили (причина найдена 31.12: `fire_spread_radius_around_player`) | перекрыт scenario4 |
+| `tests/scenarios/scenario3.sh` | то же + боковой огонь — **INVALID** по той же причине | перекрыт scenario4 |
+| `tests/scenarios/scenario4.sh` | дискриминирующий A/B: криппер/заряженный, HP голема, листва, эндермен take/leave, чешуйницы, TNT+огонь, TNT+редстоун, проба старения огня | **PASS в ванили и в моде** (30.12 отчёт `docs/reports/no-griefing-check-report.md` — слабый сигнал криппера, перекрыт 31.12) |
+| `tests/scenarios/scenario5.sh` | визер-роза (блок vs предмет), визер, End Crystal, лава, враждебный файербол, P0#8 чешуйницы | **ещё не запускался** — написан 31.12.2026 |
+| ручные пробы (в логах `tests/logs/`) | `carriedBlockState` эндермена, селекторы `tag=`+`limit=1`, `data get ... Health` | подтверждены живыми прогонами |
+
+Как запускать: стенд — `tests/harness/start-server.sh` (Fabric server 26.4.1, stdin через FIFO), затем `NG_FIFO=/path/to/stdin.fifo tests/scenarios/scenario4.sh VANILLA` на свежем мире и `scenario4.sh MOD` на таком же свежем мире с JAR в `mods/`. Сначала ванила: если позитивные контроли не сработали — тест INVALID, а не PASS. Полные детали и ловушки харнеса 26.4.1 — в `docs/HANDOFF.md`, план дальнейших работ — в `docs/PLAN.md`.

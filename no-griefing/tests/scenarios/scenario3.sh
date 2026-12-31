@@ -1,7 +1,7 @@
 #!/bin/bash
 # usage: NG_FIFO=/path/to/stdin.fifo scenario3.sh LABEL
 #
-# KNOWN INVALID FIXTURES (run 30.12.2026, see PLAN.md Phase 2): side-fire
+# KNOWN INVALID FIXTURES (run 30.12.2026, see docs/PLAN.md Phase 2): side-fire
 # on oak planks and a single daylight enderman triggered NOTHING in vanilla
 # either (49->49 at 100 s, 81->81 at 120 s) - these results prove nothing
 # about the mod. Use scenario4.sh for the discriminating re-run.
