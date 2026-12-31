@@ -70,3 +70,22 @@ cd no-griefing && ./gradlew build
 - Если будет просить «список мирных/агрессивных» — он уже готов в `no-griefing/README.md`.
 - Отчёт о сборке должен честно разделять: что проверено в прошлой сессии (1.0.0), что исправлено в 1.0.1, что проверено теперь. Не заявлять «всё PASS» без реального прогона.
 - В репозитории на `main` уже лежат `MINECRAFT MOD.txt` и `MINECRAFT MOD.json` (коммит `59cc343`); в этой ветке они есть локально как распакованные копии, но в PR не входят.
+
+## 2026-12-31 — Фазы 0–2 выполнены локально (без пуша/PR)
+
+Серверный харнес поднят в песочнице (Fabric server 26.4.1 через fabric-installer 2.0.1, Temurin JDK 25, stdin по FIFO, свежий мир на запуск). `майн мод 3/scenario4.sh` переписан под 26.4.1 и прогнан VANILLA → MOD.
+
+Критичные ловушки харнеса 26.4.1 (все проверены вживую и байткодом):
+- `doFireTick`/`doDaylightCycle` удалены; gamerule id — snake_case (`mob_griefing`, `random_tick_speed`). Заморозка ночи: `time set midnight` + `time pause`.
+- ОГОНЬ: `fire_spread_radius_around_player` (default 128). Без игроков в радиусе `FireBlock.tick()` сразу делает return (`canSpreadFireAround=false`): огонь не стареет, не распространяется, TNT не поджигает. Фикс: `gamerule fire_spread_radius_around_player -1`. Именно это маскировалось под «невалидные фикстуры» в scenario2/3.
+- Селекторы: `x/y/z` + `distance=` с консоли не матчат никого (distance меряется от исполнителя); `data get entity` требует `limit=1`. Использовать `tag=`+`limit=1`.
+- NBT эндермена: ключ `carriedBlockState` (BlockState-codec; работает строковая форма `"minecraft:stone"`, map-форма — ключ `id`). Старый `carriedBlock:{Name:...}` молча игнорируется.
+- Сущности тикают только в forceload-чанках (иначе мобы «заморожены»). `EndermanLeaveBlockGoal`: ролл 1/1000 за тик на носителя + эндермены телепортируются прочь — нужны много носителей, частые tp-ресеты по разным точкам и пол без пустоты.
+
+Результаты A/B (scenario4, свежий мир, seed 424242; полные логи — mcserver/vanilla-run3.log, mod-run.log):
+- Ваниль: все положительные контроли сработали (probe AGE15+STILL_PRESENT; creeper 169→145; charged 169→7; golem HP 100→89.67; leaves 49→20; take 56→49 + carriedBlockState=grass_block; leave 0→7 obsidian; infested 0→6; TNT+fire GONE/48→8; TNT+redstone 49→3).
+- Мод 1.0.1: пробы сохранены (probe AGE5/10/15+STILL_PRESENT; golem HP 100→89.666664f — бит-в-бит как ваниль; TNT+redstone 49→7), все гриферские эффекты = 0 (creeper/charged 169→169; leaves 49→49; take 56→56 и carried пуст; leave 0→0; infested 0→0; TNT+fire REMAINS/48→48 — вариант A работает). Ошибок миксинов/декода в логе нет.
+
+Гипотезы PLAN 1a/1b окончательно опровергнуты (старение огня в моде работает — проба в MOD зелёная; дубля чешуйниц при пробуждении нет).
+
+Осталось на 1.0.2 (из precheck-отчёта): баг wither-rose (`createWitherRose` ставит plantedWitherRose=true даже когда редирект мода не дал поставить блок: роза не появляется и предмет не выпадает при hostile-убийце) и прочие пункты списка.
