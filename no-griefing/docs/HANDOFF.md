@@ -89,8 +89,39 @@ cd no-griefing && ./gradlew build
 
 Гипотезы PLAN 1a/1b окончательно опровергнуты (старение огня в моде работает — проба в MOD зелёная; дубля чешуйниц при пробуждении нет).
 
-Осталось на 1.0.2 (из precheck-отчёта): баг wither-rose (`createWitherRose` ставит plantedWitherRose=true даже когда редирект мода не дал поставить блок: роза не появляется и предмет не выпадает при hostile-убийце) и прочие пункты списка.
+Осталось на 1.0.2 (из precheck-отчёта) — **исправлено в 1.0.2 вечером 31.12.2026, см. раздел ниже**: баг wither-rose (`createWitherRose` ставит plantedWitherRose=true даже когда редирект мода не дал поставить блок: роза не появляется и предмет не выпадает при hostile-убийце) и прочие пункты списка.
 
 ## 2026-12-31 — папка приведена в порядок
 
 Все материалы моду собраны в `no-griefing/`; экспорты чатов Arena 1–5 — в `chats/` (01-MINECRAFT-MOD.*, 02-майнкрафт-мод-2.json, 03-майн-мод-3.json, 04-майн-мод-4.json, 05-майн-мод-5.json); отчёты и планы — в `docs/`; сценарии, стенд и логи — в `tests/`; JAR и `workspace-1.0.0.zip` — в `artifacts/`; патч-передача и ранний scenario4 — в `archive/handoff-2026-12-31/`. Каноническая версия `scenario4.sh` теперь одна — `tests/scenarios/scenario4.sh` (протестированная в MC 26.4.1), путь в `tools/check_static.py` обновлён. Не-модовые материалы (архив чатов 2026-12-15, сохранённые страницы бенчмарка, «Мурино», ролеплей .docx) вынесены в `other/` в корне репозитория.
+
+## 2026-12-31 (вечер) — 1.0.2: фиксы + сценарий 5 + аудит (без сборки)
+
+В этой сессии не было ни JDK 25, ни доступа к Maven/Mojang (сеть только GitHub/pypi),
+поэтому **сборка и живые прогоны не выполнялись** — сделано всё, что можно без них:
+
+- **`LivingEntityMixin` (визер-роза) — исправлен баг 1.0.1.** Старый редирект
+  `setBlockAndUpdate → false` оставлял `plantedWitherRose=true` (флаг ставится
+  безусловно) → блок не ставился И предмет не выпадал. Теперь редирект
+  `GameRules.get(MOB_GRIEFING) → false` для hostile killer: ванильная ветка
+  пропускается целиком, роза выпадает предметом.
+- **`EnderDragonMixin` — исправлена коллизия.** Старый редирект `removeBlock → false`
+  оставлял `hitWall=false` → дракон не замечал стены (нет урона от столкновения,
+  нет обхода). Теперь редирект `GameRules.get(MOB_GRIEFING) → false` → ванильная
+  ветка `hitWall = true; continue` (идентично `mob_griefing=false`).
+- **`tests/scenarios/scenario5.sh`** — новый A/B-сценарий: §A визер-роза + визер,
+  §B End Crystal (в свежем overworld INVALID by design), §C лава в деревянном
+  доме, §D враждебный файербол, §E P0#8 чешуйницы со счётчиком сущностей.
+  Сценарий написан, но **не запускался**.
+- **`docs/mixin-audit-2026-12-31.md`** — аудит всех 20 миксинов по декомпилу
+  (без сборки), таблица «цель → перехват → вердикт».
+- `gradle.properties` → `version=1.0.2`; добавлен `CHANGELOG.md`;
+  `tools/check_static.py` проверяет и `scenario5.sh`.
+
+Что проверить первым делом в сессии с сетью:
+1. `curl -L https://api.adoptium.net/v3/binary/latest/25/ga/linux/x64/jdk/hotspot/normal/eclipse` → JDK 25, затем `./gradlew build` (ожидается `build/libs/no-griefing-1.0.2.jar`).
+2. Поднять Fabric 26.4.1 сервер (рецепт в `tests/harness/README.md`) и прогнать
+   `scenario4.sh` VANILLA → MOD (регрессия) и `scenario5.sh` VANILLA → MOD.
+3. В `scenario5.sh` §E чешуйницы: если в VANILLA счётчик сущностей не вырос —
+   секция INVALID (нужен удар по чешуйницам или игрок); §B гонять в Краю или
+   после дракона, иначе INVALID.

@@ -83,7 +83,7 @@ check("gradle.properties declares a mod version", bool(props.get("version")), st
 
 # --- test scenarios present where docs say they are ------------------------
 scenarios = root / "tests" / "scenarios"
-for name in ("scenario.sh", "scenario2.sh", "scenario3.sh", "scenario4.sh"):
+for name in ("scenario.sh", "scenario2.sh", "scenario3.sh", "scenario4.sh", "scenario5.sh"):
     check(f"test scenario present: {name}", (scenarios / name).is_file())
 
 print()
