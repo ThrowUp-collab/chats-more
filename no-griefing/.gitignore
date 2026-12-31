@@ -1,0 +1,23 @@
+# Build output (JARs go to a GitHub Release, not the source tree)
+build/
+out/
+bin/
+
+# Local Minecraft server / client run directories used by Loom and by tests
+run/
+*.log
+logs/
+
+# Tool caches
+.gradle/
+.kotlin/
+
+# OS / editor noise
+.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Local test harness state (server stdin fifo, world backups live outside the repo)
+*.fifo
+stdin.fifo
