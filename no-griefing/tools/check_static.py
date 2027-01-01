@@ -83,8 +83,19 @@ check("gradle.properties declares a mod version", bool(props.get("version")), st
 
 # --- test scenarios present where docs say they are ------------------------
 scenarios = root / "tests" / "scenarios"
-for name in ("scenario.sh", "scenario2.sh", "scenario3.sh", "scenario4.sh", "scenario5.sh"):
+for name in ("scenario.sh", "scenario2.sh", "scenario3.sh", "scenario4.sh",
+             "scenario5.sh", "scenario6.sh", "scenario7.sh"):
     check(f"test scenario present: {name}", (scenarios / name).is_file())
+for name in ("probe5.sh", "probe5b.sh", "probe5c.sh"):
+    check(f"probe kept as evidence: {name}", (scenarios / name).is_file())
+check("portable lava/burn A-B script present: ab_lava.py", (root / "tests" / "ab_lava.py").is_file())
+
+# --- live evidence directories the documents point at ---------------------
+for rel in ("tests/logs/live-2026-12-31", "tests/logs/live-2027-01-01"):
+    check(f"live log directory present: {rel}", (root / rel).is_dir())
+for rel in ("docs/NEXT-AGENT-2026-12-31.md", "docs/reports/LAVA-1.0.4-REPORT.md",
+            "docs/audit-2027-01-01-chat10.md", "docs/audit-2027-01-01-chat11.md"):
+    check(f"document present: {rel}", (root / rel).is_file())
 
 print()
 if failures:

@@ -11,11 +11,20 @@ Fabric-мод для **Minecraft Java 26.4.1** (Java 25, Fabric Loader ≥ 0.20.
 > случайным огнём, а свои огниво/рычаг/кнопка/плита работают.
 > Таблицы «ваниль против мода» — `docs/verification-2026-12-31-live.md`;
 > отчёт по лаве/огню 1.0.4 — `docs/reports/LAVA-1.0.4-REPORT.md`;
-> что подтвердилось/опровергнуто в утверждениях прошлых сессий — `docs/audit-2026-12-31-chat6.md`.
+> что подтвердилось/опровергнуто в утверждениях прошлых сессий — `docs/audit-2026-12-31-chat6.md`,
+> обзор репозитория 01.01.2027 — `docs/audit-2027-01-01-chat11.md`.
 
-Исходники восстановлены из экспорта чата `chats/01-MINECRAFT-MOD.json` / `.txt` (версия 1.0.0) и исправлены по итогам ревью. Для сборки на машине с **JDK 25** и доступом к Maven Fabric/Mojang достаточно `./gradlew build` (Gradle 9.9.3 и Fabric Loom 1.19-SNAPSHOT уже прописаны в wrapper и `build.gradle`); результатом будет `build/libs/no-griefing-1.0.4.jar`. Статическую согласованность без Java можно проверить `python3 tools/check_static.py`.
+> **Два ограничения установки, о которых надо знать заранее.**
+> 1. В `fabric.mod.json` стоит `"minecraft": "26.4.1"` — точная версия. Как только игра
+>    обновится до 26.4.2, Fabric Loader откажется грузить мод, пока JAR не пересоберут
+>    (или пока диапазон не расширят на `>=26.4.1`).
+> 2. Огонь на незерраке (`infiniburn`) в моде гаснет, в ванили — нет; остальное
+>    поведение огня совпадает с задуманным. Разбор — `docs/FIRE-AND-LAVA.md`.
 
-### Статус проверки (31.12.2026)
+Исходники восстановлены из экспорта чата `chats/01-MINECRAFT-MOD.json` / `.txt` (версия 1.0.0) и исправлены по итогам ревью. Для сборки на машине с **JDK 25** и доступом к Maven Fabric/Mojang достаточно `./gradlew build` (Gradle 9.9.3 и Fabric Loom `1.19-SNAPSHOT`, в сборке 1.0.4 развернулся в 1.19.7,
+уже прописаны в wrapper и `build.gradle`); результатом будет `build/libs/no-griefing-1.0.4.jar`. Статическую согласованность без Java можно проверить `python3 tools/check_static.py`.
+
+### Статус проверки (31.12.2026 и 01.01.2027)
 
 - **Сборка 1.0.4**: `./gradlew build` (Gradle 9.9.3 / Loom 1.19.7 / JDK 25) — `BUILD SUCCESSFUL`, артефакт `build/libs/no-griefing-1.0.4.jar` → `artifacts/no-griefing-1.0.4.jar`, SHA-256 `48a543c7…87cf2`. Сборки 1.0.3 (`3b5dc696…0bfd`), 1.0.2 (`8372f471…c8d44`) и 1.0.1 (`6ed89b87…a9a4`) тоже воспроизводились.
 - **Живые прогоны VANILLA → MOD на свежих мирах** — `scenario4.sh`, `scenario5.sh` (v3), `scenario6.sh`, `scenario7.sh`; мод грузится без ошибок миксинов, во всех позитивных контролях ванили гриферство есть, в моде = 0, при этом урон, дроп и разрешённые действия сохранены. Полные таблицы, оговорки по слепым фикстурам и логи — `docs/verification-2026-12-31-live.md`, `tests/logs/live-2026-12-31/`.
@@ -28,6 +37,9 @@ Fabric-мод для **Minecraft Java 26.4.1** (Java 25, Fabric Loader ≥ 0.20.
   `mob_griefing=false`** — аудит показал, что поле `EnderDragon.inWall` в 26.4.1 никто не
   читает, т.е. в 1.0.1 дракон и так не ломал блоки и ничего не «терял».
   Подробно — `CHANGELOG.md`, `docs/mixin-audit-2026-12-31.md`, `docs/audit-2026-12-31-chat6.md`.
+- **Живые прогоны 01.01.2027 (1.0.4, лава/огонь)**: лава поджигает доски, но они целы
+  (56→56); враждебный снаряд не сжигает землю (285→285); одиночный огонь гаснет
+  за ~91 с. Отчёт — `docs/reports/LAVA-1.0.4-REPORT.md`, логи — `tests/logs/live-2027-01-01/`.
 
 ### Структура папки
 
@@ -36,14 +48,14 @@ no-griefing/
 ├── src/ … build.gradle, gradlew …     # исходники и сборка (Gradle-проект в корне)
 ├── README.md                          # этот файл — что мод делает и чего не делает
 ├── CHANGELOG.md                       # история версий (1.0.0 → 1.0.1 → 1.0.2 → 1.0.3 → 1.0.4)
-├── tools/                             # check_static.py (без Java), parse_markers.py (сводка по логам)
+├── tools/                             # check_static.py, check_artifact.py, check_docs.py, check_links.py, parse_markers.py
 ├── docs/                              # HANDOFF.md, PLAN.md, verification-…-live.md, NEXT-AGENT.md, audit-…-chat6, reports/
 ├── tests/scenarios/                   # scenario.sh … scenario7.sh + probe5*.sh (консольные A/B-сценарии)
 ├── tests/harness/                     # start-server.sh, server.properties, eula.txt, README.md (ловушки стенда)
-├── tests/logs/                        # логи прогонов 30–31.12, включая live-2026-12-31/
+├── tests/logs/                        # логи прогонов 30–31.12 и 01.01, включая live-2026-12-31/ и live-2027-01-01/
 ├── artifacts/                         # no-griefing-1.0.4.jar (актуальный), 1.0.3.jar, 1.0.2.jar, 1.0.1.jar, workspace-1.0.0.zip
-├── chats/                             # экспорты чатов Arena 1–9 (история разработки)
-└── archive/handoff-2026-12-31/        # патч-передача и ранняя версия scenario4 (история)
+├── chats/                             # экспорты чатов Arena 1–11 (история разработки)
+└── archive/                           # handoff-2026-12-31/ (патч-передача, ранняя scenario4) и transfer-2027-01-01/ (акты проверки пакетов чатов 9 и 11)
 ```
 
 ---
@@ -90,7 +102,7 @@ no-griefing/
 
 1. **Эндермены (критично).** В 1.0.0 `EndermanTakeBlockGoalMixin` и `EndermanLeaveBlockGoalMixin` проверяли `NoGriefing.isHostile(enderman)`, который возвращал `false` для спокойного `NeutralMob`. Но в декомпилированном `EndermanTakeBlockGoal.canUse()` нет проверки злости — блоки таскает именно спокойный эндермен. Теперь оба goal отключаются безусловно для всех эндерменов.
 2. **`SilverfishMergeWithStoneGoalMixin`.** Вместо возврата `false` для *любого* `GameRules.get` теперь подменяется только чтение `GameRules.MOB_GRIEFING`; остальные правила читаются нормально, а `super.canUse()` (прогулка чешуйницы) продолжает работать. (HEAD-cancel `canUse` был бы ошибочным: заморозил бы моба.)
-3. **Удалён `AbstractThrownPotionMixin`.** Он запрещал враждебным зельям *тушить* огонь (`douseFire`), что при глобальном «огонь не сжигает блоки» не защищает ничего, а в ванили ведьмы не бросают воду. Заодно убран из `no_griefing.mixins.json` (осталось 20 миксинов).
+3. **Удалён `AbstractThrownPotionMixin`.** Он запрещал враждебным зельям *тушить* огонь (`douseFire`), что при глобальном «огонь не сжигает блоки» не защищает ничего, а в ванили ведьмы не бросают воду. Заодно убран из `no_griefing.mixins.json` (в 1.0.1 осталось 20 миксинов; в текущей 1.0.4 — 19, `LavaFluidMixin` удалён).
 4. **Удалён мёртвый `EndermanGoalsMixin.java`.** Не был указан в `no_griefing.mixins.json` — остаток от неудачного multi-target `@Shadow` (InvalidMixin в сообщении 16 чата).
 5. **Обновлены `fabric.mod.json` и этот README** — описание реального scope и полный список разрешённого/запрещённого, которого не хватало в финальном ответе чата.
 
