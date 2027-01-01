@@ -1,36 +1,48 @@
 # chats-more
 
 Репозиторий-хранилище материалов пользователя. Всё, что относится к моду
-**no-griefing** (Minecraft 26.4.1 / Fabric), собрано в одной папке —
-[`no-griefing/`](no-griefing/). Остальное — в [`other/`](other/).
+**no-griefing** (Minecraft 26.4.1 / Fabric), собрано в [`no-griefing/`](no-griefing/).
+Не-модовые архивы — в [`other/`](other/).
 
-## no-griefing/
+## Коротко о моду
 
-Fabric-мод, который не даёт враждебным мобам, огню, лаве и взрывам портить мир,
-сохраняя урон, дроп, старение огня и обычное поведение мирных мобов.
-Текущая версия исходников — **1.0.2** (фиксы визер-розы и коллизии дракона, новый сценарий `scenario5.sh`);
-последний собранный и проверенный JAR — 1.0.1 (`no-griefing/artifacts/no-griefing-1.0.1.jar`).
-Сборка 1.0.2 требует JDK 25 и доступа к Maven/Mojang — это следующая сессия с сетью.
+`no-griefing` — Fabric-мод без Fabric API, ставится копированием JAR в `mods/`.
+Не даёт враждебным мобам, огню, лаве, дракону и взрывам портить мир, сохраняя
+урон, дроп и обычное поведение мирных мобов.
 
-| Папка | Содержимое |
+**Актуальная версия — 1.0.3**, JAR:
+[`no-griefing/artifacts/no-griefing-1.0.3.jar`](no-griefing/artifacts/no-griefing-1.0.3.jar)
+(SHA-256 `3b5dc696855b64d3906014289049e4a182968356048dd8650b6d948a1a8d0bfd`).
+Собрана и проверена живыми A/B-прогонами на Minecraft 26.4.1 / JDK 25.
+
+Что именно разрешено и запрещено, простыми словами —
+[`no-griefing/docs/FIRE-AND-LAVA.md`](no-griefing/docs/FIRE-AND-LAVA.md) (огонь, лава, TNT)
+и [`no-griefing/README.md`](no-griefing/README.md) (полная таблица).
+
+## Навигация
+
+| Где | Что там |
 |---|---|
-| `no-griefing/` (корень) | исходники мода (`src/`), сборка (`build.gradle`, `gradlew`), `README.md` — что мод делает, `CHANGELOG.md`, `tools/check_static.py` |
-| `no-griefing/docs/` | `HANDOFF.md` (история и итоги прогонов), `PLAN.md` (план добивки), `no-griefing-precheck-minecraft-mod-4.md` (pre-check), `mixin-audit-2026-12-31.md` (аудит 20 миксинов), `reports/` |
-| `no-griefing/tests/` | `scenarios/` — консольные A/B-сценарии (`scenario4.sh` — проверенный, `scenario5.sh` — новый для 1.0.2), `harness/` — стенд, `logs/` — логи прогонов 31.12.2026 |
-| `no-griefing/artifacts/` | собранный `no-griefing-1.0.1.jar`, `workspace-1.0.0.zip` (JAR 1.0.0 + исходники 1.0.0) |
-| `no-griefing/chats/` | экспорты чатов Arena 1–5, в которых мод разрабатывался (01-MINECRAFT-MOD.* → 05-майн-мод-5.json) |
-| `no-griefing/archive/` | исторические файлы передачи от 31.12.2026 (патч, ранняя версия сценария, инструкция) |
+| [`AGENTS.md`](AGENTS.md) | Точка входа для следующего агента: статус, порядок чтения, проверки без Java, чего не переделывать |
+| [`no-griefing/`](no-griefing/) | Исходники, сборка (`build.gradle`, `gradlew`), `README.md`, `CHANGELOG.md` |
+| [`no-griefing/docs/INDEX.md`](no-griefing/docs/INDEX.md) | Карта всей документации: что актуально, что историческое |
+| [`no-griefing/docs/verification-2026-12-31-live.md`](no-griefing/docs/verification-2026-12-31-live.md) | Главный отчёт: таблицы «обычная игра против мода» по всем прогонам |
+| [`no-griefing/tests/scenarios/README.md`](no-griefing/tests/scenarios/README.md) | Какие сценарии запускать, какие устарели, рецепт прогона |
+| [`no-griefing/tests/logs/README.md`](no-griefing/tests/logs/README.md) | Карта сырых логов прогонов |
+| [`no-griefing/artifacts/README.md`](no-griefing/artifacts/README.md) | Список JAR с контрольными суммами |
+| [`no-griefing/chats/README.md`](no-griefing/chats/README.md) | Экспорты чатов Arena 1–7 (01 → 07), в которых делался мод |
+| [`no-griefing/archive/`](no-griefing/archive/) | Исторические передачи, включая применённый архив из чата 7 `no-griefing-handoff-2026-12-31.zip` |
+| [`other/README.md`](other/README.md) | Не-модовые архивы пользователя |
 
-Быстрый старт: `cd no-griefing && python3 tools/check_static.py` (проверки без Java);
-сборка — `./gradlew build` на JDK 25; подробности — в `no-griefing/README.md`.
+Экспорты чатов 6 и 7 раньше лежали в корне как `майн мод 6.json` / `майн мод 7.json`;
+они перенесены в `no-griefing/chats/` (к чатам 1–5), дубликатов в корне больше нет.
 
-## other/
+## Быстрые проверки без Java
 
-Не-модовые материалы:
+```bash
+python3 no-griefing/tools/check_static.py        # ожидается OK: 20 mixins, version 1.0.3, MC 26.4.1
+sha256sum no-griefing/artifacts/no-griefing-1.0.3.jar
+```
 
-| Папка | Содержимое |
-|---|---|
-| `other/arena-chats/` | архив экспорта чатов Arena от 2026-12-15 (100 чатов, `.json` + `.txt`, `INDEX.md`) |
-| `other/llm-arena-benchmark-pages/` | сохранённые веб-страницы «LLM Arena: бенчмарк LLM моделей на русском языке» (4 копии с ресурсами) |
-| `other/murino/` | `Мурино1.txt`, `Мурино2.txt` — HTML-страницы «Мурим ↔ Мурино» |
-| `other/roleplay/` | `Ролеплей_Евангелион_оформленный.docx` |
+Полная сборка (`./gradlew build` внутри `no-griefing/`) требует JDK 25 и доступа
+к Maven Fabric/Mojang; подробности — [`no-griefing/tests/harness/README.md`](no-griefing/tests/harness/README.md).

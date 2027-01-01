@@ -1,0 +1,943 @@
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[17:15:56] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+[17:15:56] [main/INFO]: Mappings not present!
+[17:15:56] [main/INFO]: Loading 4 mods:
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 25
+	- minecraft 26.4.1
+[17:15:57] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/user/mcserver/run-mod/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/user/mcserver/run-mod/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[17:16:04] [main/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[17:16:06] [Worker-Main-1/INFO]: No existing world data, creating new world
+[17:16:06] [Worker-Main-1/ERROR]: No key layers in MapLike[{}]
+[17:16:07] [Worker-Main-1/INFO]: Loaded 1919 advancements
+[17:16:07] [Server thread/INFO]: Starting minecraft server version 26.4.1
+[17:16:07] [Server thread/INFO]: Loading properties
+[17:16:07] [Server thread/INFO]: Default game type: SURVIVAL
+[17:16:07] [Server thread/INFO]: Starting Minecraft server on *:25566
+[17:16:07] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[17:16:07] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[17:16:07] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[17:16:07] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[17:16:07] [Server thread/INFO]: Preparing level "world"
+[17:16:07] [Server thread/INFO]: Selecting global world spawn...
+[17:16:08] [Server thread/INFO]: Loading 0 persistent chunks...
+[17:16:08] [Server thread/INFO]: Preparing spawn area: 100%
+[17:16:08] [Server thread/INFO]: Time elapsed: 615 ms
+[17:16:08] [Server thread/INFO]: Done (0.822s)! For help, type "help"
+[17:16:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:16:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[17:16:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[17:16:09] [Server thread/INFO]: System chat: No entity was found
+[17:16:10] [Server thread/INFO]: System chat: No entity was found
+[17:16:10] [Server thread/INFO]: System chat: No entity was found
+[17:16:10] [Server thread/INFO]: System chat: No entity was found
+[17:16:11] [Server thread/INFO]: System chat: Game rule mob_griefing is already set to true
+[17:16:11] [Server thread/INFO]: System chat: Game rule random_tick_speed is already set to 3
+[17:16:12] [Server thread/INFO]: System chat: Game rule fire_spread_radius_around_player is now set to -1
+[17:16:12] [Server thread/INFO]: System chat: Set minecraft:overworld to time marker minecraft:midnight
+[17:16:13] [Server thread/INFO]: System chat: Paused clock minecraft:overworld
+[17:16:13] [Server thread/INFO]: System chat: Created new objective [cnt]
+[17:16:14] [Server thread/INFO]: System chat: Created new objective [mem]
+[17:16:15] [Server thread/INFO]: System chat: Marked 20 chunks in minecraft:overworld from [31, 25] to [35, 28] to be force loaded
+[17:16:17] [Server thread/INFO]: System chat: Successfully filled 529 block(s)
+[17:16:18] [Server thread/INFO]: System chat: Successfully filled 54 block(s)
+[17:16:19] [Server thread/INFO]: System chat: Successfully filled 5 block(s)
+[17:16:19] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:16:19] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:16:19] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:16:19] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:16:19] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 4)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 5)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 6)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 7)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 8)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 9)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 10)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 11)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 12)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 13)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 14)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 15)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 16)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 17)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 18)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 19)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 20)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 21)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 22)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 23)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 24)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 25)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 26)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 27)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 28)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 29)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 30)
+[17:16:20] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 31)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 32)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 33)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 34)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 35)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 36)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 37)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 38)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 39)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 40)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 41)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 42)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 43)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 44)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 45)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 46)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 47)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 48)
+[17:16:21] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 49)
+[17:16:21] [Server thread/INFO]: System chat: total has 49 [cnt]
+[17:16:22] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_WITHER_CAGE_BRICKS_BEFORE
+[17:16:22] [Server thread/INFO]: System chat: Set [mem] for cage to 49
+[17:16:22] [Server thread/INFO]: System chat: Summoned new Wither
+[17:16:23] [Server thread/INFO]: [Not Secure] [Server] WITHER_SUMMONED
+[17:16:24] [Server thread/INFO]: System chat: Successfully filled 9 block(s)
+[17:16:25] [Server thread/INFO]: System chat: Summoned new Zombie
+[17:16:25] [Server thread/INFO]: System chat: Summoned new Zombie
+[17:16:25] [Server thread/INFO]: System chat: Summoned new Zombie
+[17:16:26] [Server thread/INFO]: System chat: Applied 100.0 damage to Zombie
+[17:16:27] [Server thread/INFO]: System chat: Applied 100.0 damage to Zombie
+[17:16:27] [Server thread/INFO]: System chat: Applied 100.0 damage to Zombie
+[17:16:28] [Server thread/INFO]: [Not Secure] [Server] WITHER_ROSE_ZOMBIES_KILLED
+[17:16:34] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:16:35] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:16:35] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:16:35] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:16:35] [Server thread/INFO]: System chat: total has 3 [cnt]
+[17:16:36] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_ROSE_BLOCK_AT_ZOMBIES
+[17:16:37] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:16:37] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:16:37] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:16:37] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:16:37] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 4)
+[17:16:37] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_ITEM_ENTITIES
+[17:16:38] [Server thread/INFO]: System chat: total has 4 [cnt]
+[17:16:38] [Server thread/INFO]: System chat: Rotten Flesh has the following entity data: "minecraft:rotten_flesh"
+[17:16:38] [Server thread/INFO]: System chat: Rotten Flesh has the following entity data: "minecraft:rotten_flesh"
+[17:16:38] [Server thread/INFO]: System chat: Bricks has the following entity data: "minecraft:bricks"
+[17:16:38] [Server thread/INFO]: System chat: Bricks has the following entity data: "minecraft:bricks"
+[17:16:39] [Server thread/INFO]: System chat: Applied 1.0 damage to Wither
+[17:16:40] [Server thread/INFO]: [Not Secure] [Server] WITHER_HURT_FOR_DESTROY_TICK
+[17:17:25] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:17:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:17:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:17:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:17:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 4)
+[17:17:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 5)
+[17:17:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 6)
+[17:17:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 7)
+[17:17:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 8)
+[17:17:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 9)
+[17:17:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 10)
+[17:17:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 11)
+[17:17:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 12)
+[17:17:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 13)
+[17:17:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 14)
+[17:17:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 15)
+[17:17:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 16)
+[17:17:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 17)
+[17:17:27] [Server thread/INFO]: System chat: total has 17 [cnt]
+[17:17:28] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_WITHER_CAGE_BRICKS_AFTER
+[17:17:29] [Server thread/INFO]: [Not Secure] [Server] WITHER_STILL_ALIVE
+[17:17:29] [Server thread/INFO]: System chat: Killed Wither
+[17:17:31] [Server thread/INFO]: System chat: Marked 16 chunks in minecraft:the_end from [-1, -1] to [2, 2] to be force loaded
+[17:17:31] [Server thread/INFO]: System chat: Successfully filled 324 block(s)
+[17:17:32] [Server thread/INFO]: System chat: No blocks were filled
+[17:17:33] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:17:36] [Server thread/INFO]: System chat: total has 0 [cnt]
+[17:17:36] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_END_FIRE_BEFORE
+[17:17:37] [Server thread/INFO]: System chat: Summoned new End Crystal
+[17:17:38] [Server thread/INFO]: [Not Secure] [Server] END_CRYSTAL_SUMMONED
+[17:17:40] [Server thread/INFO]: [Not Secure] [Server] END_FIRE_AT_CRYSTAL
+[17:17:41] [Server thread/INFO]: [Not Secure] [Server] END_CRYSTAL_ALIVE
+[17:17:43] [Server thread/INFO]: [Not Secure] [Server] END_FIRE_AT_CRYSTAL
+[17:17:43] [Server thread/INFO]: [Not Secure] [Server] END_CRYSTAL_ALIVE
+[17:17:45] [Server thread/INFO]: [Not Secure] [Server] END_FIRE_AT_CRYSTAL
+[17:17:45] [Server thread/INFO]: [Not Secure] [Server] END_CRYSTAL_ALIVE
+[17:17:47] [Server thread/INFO]: [Not Secure] [Server] END_FIRE_AT_CRYSTAL
+[17:17:47] [Server thread/INFO]: [Not Secure] [Server] END_CRYSTAL_ALIVE
+[17:17:49] [Server thread/INFO]: [Not Secure] [Server] END_FIRE_AT_CRYSTAL
+[17:17:50] [Server thread/INFO]: [Not Secure] [Server] END_CRYSTAL_ALIVE
+[17:17:52] [Server thread/INFO]: [Not Secure] [Server] END_FIRE_AT_CRYSTAL
+[17:17:52] [Server thread/INFO]: [Not Secure] [Server] END_CRYSTAL_ALIVE
+[17:17:54] [Server thread/INFO]: [Not Secure] [Server] END_FIRE_AT_CRYSTAL
+[17:17:54] [Server thread/INFO]: [Not Secure] [Server] END_CRYSTAL_ALIVE
+[17:17:56] [Server thread/INFO]: [Not Secure] [Server] END_FIRE_AT_CRYSTAL
+[17:17:56] [Server thread/INFO]: [Not Secure] [Server] END_CRYSTAL_ALIVE
+[17:17:56] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:17:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:17:59] [Server thread/INFO]: System chat: total has 1 [cnt]
+[17:18:00] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_END_FIRE_AFTER
+[17:18:01] [Server thread/INFO]: System chat: Killed 11 entities
+[17:18:01] [Server thread/INFO]: System chat: Unmarked 16 chunks in minecraft:the_end from [-1, -1] to [2, 2] for force loading
+[17:18:02] [Server thread/INFO]: System chat: Successfully filled 357 block(s)
+[17:18:03] [Server thread/INFO]: System chat: Successfully filled 221 block(s)
+[17:18:03] [Server thread/INFO]: System chat: Successfully filled 221 block(s)
+[17:18:04] [Server thread/INFO]: System chat: Expected integer
+[17:18:04] [Server thread/INFO]: System chat: ...0 564 102 minecraft:oak_planks<--[HERE]
+[17:18:05] [Server thread/INFO]: System chat: Successfully filled 330 block(s)
+[17:18:06] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 4)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 5)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 6)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 7)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 8)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 9)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 10)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 11)
+[17:18:06] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 12)
+[17:18:07] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 13)
+[17:18:07] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 14)
+[17:18:07] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 15)
+[17:18:07] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 16)
+[17:18:07] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 17)
+[17:18:07] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 18)
+[17:18:08] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 19)
+[17:18:08] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 20)
+[17:18:08] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 21)
+[17:18:08] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 22)
+[17:18:09] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 23)
+[17:18:09] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 24)
+[17:18:09] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 25)
+[17:18:09] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 26)
+[17:18:09] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 27)
+[17:18:09] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 28)
+[17:18:10] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 29)
+[17:18:10] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 30)
+[17:18:10] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 31)
+[17:18:10] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 32)
+[17:18:11] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 33)
+[17:18:11] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 34)
+[17:18:11] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 35)
+[17:18:11] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 36)
+[17:18:11] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 37)
+[17:18:12] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 38)
+[17:18:12] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 39)
+[17:18:12] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 40)
+[17:18:12] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 41)
+[17:18:12] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 42)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 43)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 44)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 45)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 46)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 47)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 48)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 49)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 50)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 51)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 52)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 53)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 54)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 55)
+[17:18:13] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 56)
+[17:18:13] [Server thread/INFO]: System chat: total has 56 [cnt]
+[17:18:14] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_LAVA_HOUSE_PLANKS_BEFORE
+[17:18:14] [Server thread/INFO]: System chat: Set [mem] for cage to 56
+[17:18:15] [Server thread/INFO]: System chat: Changed the block at 549, 100, 406
+[17:18:15] [Server thread/INFO]: System chat: Changed the block at 549, 100, 409
+[17:18:16] [Server thread/INFO]: [Not Secure] [Server] LAVA_HOUSE_PLACED
+[17:18:51] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:18:57] [Server thread/INFO]: System chat: total has 0 [cnt]
+[17:18:57] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_LAVA_HOUSE_FIRE_Y100_T35
+[17:18:58] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:18:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:18:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:19:03] [Server thread/INFO]: System chat: total has 2 [cnt]
+[17:19:04] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_LAVA_HOUSE_FIRE_Y101_T35
+[17:19:29] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:19:35] [Server thread/INFO]: System chat: total has 0 [cnt]
+[17:19:35] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_LAVA_HOUSE_FIRE_Y100_T60
+[17:19:36] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:19:41] [Server thread/INFO]: System chat: total has 0 [cnt]
+[17:19:42] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_LAVA_HOUSE_FIRE_Y101_T60
+[17:19:42] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:19:43] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:19:43] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:19:43] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:19:43] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 4)
+[17:19:43] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 5)
+[17:19:43] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 6)
+[17:19:43] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 7)
+[17:19:43] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 8)
+[17:19:43] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 9)
+[17:19:44] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 10)
+[17:19:44] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 11)
+[17:19:44] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 12)
+[17:19:44] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 13)
+[17:19:45] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 14)
+[17:19:45] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 15)
+[17:19:45] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 16)
+[17:19:45] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 17)
+[17:19:45] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 18)
+[17:19:45] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 19)
+[17:19:46] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 20)
+[17:19:46] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 21)
+[17:19:46] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 22)
+[17:19:46] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 23)
+[17:19:47] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 24)
+[17:19:47] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 25)
+[17:19:47] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 26)
+[17:19:47] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 27)
+[17:19:48] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 28)
+[17:19:48] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 29)
+[17:19:48] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 30)
+[17:19:48] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 31)
+[17:19:48] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 32)
+[17:19:48] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 33)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 34)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 35)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 36)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 37)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 38)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 39)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 40)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 41)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 42)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 43)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 44)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 45)
+[17:19:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 46)
+[17:19:50] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 47)
+[17:19:50] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 48)
+[17:19:50] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 49)
+[17:19:50] [Server thread/INFO]: System chat: total has 49 [cnt]
+[17:19:50] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_LAVA_HOUSE_PLANKS_AFTER
+[17:19:51] [Server thread/INFO]: System chat: Successfully filled 285 block(s)
+[17:19:51] [Server thread/INFO]: System chat: Successfully filled 285 block(s)
+[17:19:52] [Server thread/INFO]: System chat: No blocks were filled
+[17:19:53] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:19:53] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:19:53] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:19:53] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 4)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 5)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 6)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 7)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 8)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 9)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 10)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 11)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 12)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 13)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 14)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 15)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 16)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 17)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 18)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 19)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 20)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 21)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 22)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 23)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 24)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 25)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 26)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 27)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 28)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 29)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 30)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 31)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 32)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 33)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 34)
+[17:19:54] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 35)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 36)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 37)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 38)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 39)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 40)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 41)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 42)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 43)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 44)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 45)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 46)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 47)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 48)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 49)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 50)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 51)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 52)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 53)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 54)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 55)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 56)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 57)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 58)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 59)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 60)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 61)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 62)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 63)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 64)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 65)
+[17:19:55] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 66)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 67)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 68)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 69)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 70)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 71)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 72)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 73)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 74)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 75)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 76)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 77)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 78)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 79)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 80)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 81)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 82)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 83)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 84)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 85)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 86)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 87)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 88)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 89)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 90)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 91)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 92)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 93)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 94)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 95)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 96)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 97)
+[17:19:56] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 98)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 99)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 100)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 101)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 102)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 103)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 104)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 105)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 106)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 107)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 108)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 109)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 110)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 111)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 112)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 113)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 114)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 115)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 116)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 117)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 118)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 119)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 120)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 121)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 122)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 123)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 124)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 125)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 126)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 127)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 128)
+[17:19:57] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 129)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 130)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 131)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 132)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 133)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 134)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 135)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 136)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 137)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 138)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 139)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 140)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 141)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 142)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 143)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 144)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 145)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 146)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 147)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 148)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 149)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 150)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 151)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 152)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 153)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 154)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 155)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 156)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 157)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 158)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 159)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 160)
+[17:19:58] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 161)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 162)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 163)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 164)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 165)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 166)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 167)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 168)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 169)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 170)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 171)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 172)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 173)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 174)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 175)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 176)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 177)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 178)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 179)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 180)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 181)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 182)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 183)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 184)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 185)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 186)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 187)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 188)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 189)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 190)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 191)
+[17:19:59] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 192)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 193)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 194)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 195)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 196)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 197)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 198)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 199)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 200)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 201)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 202)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 203)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 204)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 205)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 206)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 207)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 208)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 209)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 210)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 211)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 212)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 213)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 214)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 215)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 216)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 217)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 218)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 219)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 220)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 221)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 222)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 223)
+[17:20:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 224)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 225)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 226)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 227)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 228)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 229)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 230)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 231)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 232)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 233)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 234)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 235)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 236)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 237)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 238)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 239)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 240)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 241)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 242)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 243)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 244)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 245)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 246)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 247)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 248)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 249)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 250)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 251)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 252)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 253)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 254)
+[17:20:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 255)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 256)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 257)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 258)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 259)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 260)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 261)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 262)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 263)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 264)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 265)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 266)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 267)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 268)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 269)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 270)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 271)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 272)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 273)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 274)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 275)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 276)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 277)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 278)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 279)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 280)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 281)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 282)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 283)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 284)
+[17:20:02] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 285)
+[17:20:02] [Server thread/INFO]: System chat: total has 285 [cnt]
+[17:20:03] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_D_DIRT_BEFORE
+[17:20:03] [Server thread/INFO]: System chat: Changed the block at 506, 101, 432
+[17:20:04] [Server thread/INFO]: System chat: Successfully filled 9 block(s)
+[17:20:05] [Server thread/INFO]: [Not Secure] [Server] D_TNT_PLACED
+[17:20:05] [Server thread/INFO]: System chat: Summoned new Zombie
+[17:20:06] [Server thread/INFO]: System chat: Zombie has the following entity data: [I; 845767522, -853457404, -1434594032, -232378272]
+[17:20:08] [Server thread/INFO]: System chat: Summoned new Small Fireball
+[17:20:09] [Server thread/INFO]: [Not Secure] [Server] D_FIREBALL_AT_TNT_LAUNCHED
+[17:20:10] [Server thread/INFO]: [Not Secure] [Server] D_TNT_GONE
+[17:20:11] [Server thread/INFO]: [Not Secure] [Server] D_TNT_GONE
+[17:20:12] [Server thread/INFO]: [Not Secure] [Server] D_TNT_GONE
+[17:20:13] [Server thread/INFO]: [Not Secure] [Server] D_TNT_GONE
+[17:20:15] [Server thread/INFO]: [Not Secure] [Server] D_TNT_GONE
+[17:20:16] [Server thread/INFO]: [Not Secure] [Server] D_TNT_GONE
+[17:20:16] [Server thread/INFO]: System chat: Summoned new Small Fireball
+[17:20:17] [Server thread/INFO]: [Not Secure] [Server] D_FIREBALL_AT_PLANKS_LAUNCHED
+[17:20:18] [Server thread/INFO]: [Not Secure] [Server] D_FIRE_ON_PLANKS
+[17:20:19] [Server thread/INFO]: [Not Secure] [Server] D_FIRE_ON_PLANKS
+[17:20:20] [Server thread/INFO]: [Not Secure] [Server] D_FIRE_ON_PLANKS
+[17:20:22] [Server thread/INFO]: [Not Secure] [Server] D_FIRE_ON_PLANKS
+[17:20:23] [Server thread/INFO]: [Not Secure] [Server] D_FIRE_ON_PLANKS
+[17:20:24] [Server thread/INFO]: [Not Secure] [Server] D_FIRE_ON_PLANKS
+[17:20:24] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 4)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 5)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 6)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 7)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 8)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 9)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 10)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 11)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 12)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 13)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 14)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 15)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 16)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 17)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 18)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 19)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 20)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 21)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 22)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 23)
+[17:20:25] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 24)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 25)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 26)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 27)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 28)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 29)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 30)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 31)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 32)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 33)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 34)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 35)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 36)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 37)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 38)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 39)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 40)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 41)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 42)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 43)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 44)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 45)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 46)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 47)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 48)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 49)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 50)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 51)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 52)
+[17:20:26] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 53)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 54)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 55)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 56)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 57)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 58)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 59)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 60)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 61)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 62)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 63)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 64)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 65)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 66)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 67)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 68)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 69)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 70)
+[17:20:27] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 71)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 72)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 73)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 74)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 75)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 76)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 77)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 78)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 79)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 80)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 81)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 82)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 83)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 84)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 85)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 86)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 87)
+[17:20:28] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 88)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 89)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 90)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 91)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 92)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 93)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 94)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 95)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 96)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 97)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 98)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 99)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 100)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 101)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 102)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 103)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 104)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 105)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 106)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 107)
+[17:20:29] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 108)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 109)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 110)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 111)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 112)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 113)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 114)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 115)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 116)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 117)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 118)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 119)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 120)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 121)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 122)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 123)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 124)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 125)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 126)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 127)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 128)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 129)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 130)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 131)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 132)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 133)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 134)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 135)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 136)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 137)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 138)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 139)
+[17:20:30] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 140)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 141)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 142)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 143)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 144)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 145)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 146)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 147)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 148)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 149)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 150)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 151)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 152)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 153)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 154)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 155)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 156)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 157)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 158)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 159)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 160)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 161)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 162)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 163)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 164)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 165)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 166)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 167)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 168)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 169)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 170)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 171)
+[17:20:31] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 172)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 173)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 174)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 175)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 176)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 177)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 178)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 179)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 180)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 181)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 182)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 183)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 184)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 185)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 186)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 187)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 188)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 189)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 190)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 191)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 192)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 193)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 194)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 195)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 196)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 197)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 198)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 199)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 200)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 201)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 202)
+[17:20:32] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 203)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 204)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 205)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 206)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 207)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 208)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 209)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 210)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 211)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 212)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 213)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 214)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 215)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 216)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 217)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 218)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 219)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 220)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 221)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 222)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 223)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 224)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 225)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 226)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 227)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 228)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 229)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 230)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 231)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 232)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 233)
+[17:20:33] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 234)
+[17:20:34] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 235)
+[17:20:34] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 236)
+[17:20:34] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 237)
+[17:20:34] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 238)
+[17:20:34] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 239)
+[17:20:34] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 240)
+[17:20:34] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 241)
+[17:20:34] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 242)
+[17:20:34] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 243)
+[17:20:34] [Server thread/INFO]: System chat: total has 243 [cnt]
+[17:20:34] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_D_DIRT_AFTER
+[17:20:35] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:20:44] [Server thread/INFO]: System chat: total has 0 [cnt]
+[17:20:45] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_D_FIRE_Y100
+[17:20:45] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:20:51] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:20:55] [Server thread/INFO]: System chat: total has 1 [cnt]
+[17:20:55] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_D_FIRE_Y101
+[17:20:56] [Server thread/INFO]: [Not Secure] [Server] D_TNT_DESTROYED
+[17:20:56] [Server thread/INFO]: System chat: Successfully filled 49 block(s)
+[17:20:57] [Server thread/INFO]: System chat: Successfully filled 49 block(s)
+[17:20:58] [Server thread/INFO]: System chat: Changed the block at 522, 100, 448
+[17:20:58] [Server thread/INFO]: System chat: Changed the block at 524, 100, 450
+[17:20:59] [Server thread/INFO]: System chat: Changed the block at 523, 100, 450
+[17:20:59] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:21:00] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:21:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:21:01] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:21:01] [Server thread/INFO]: System chat: total has 3 [cnt]
+[17:21:02] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_INFESTED_BEFORE
+[17:21:02] [Server thread/INFO]: System chat: Set [mem] for inf to 3
+[17:21:03] [Server thread/INFO]: System chat: Summoned new Silverfish
+[17:21:03] [Server thread/INFO]: System chat: Summoned new Silverfish
+[17:21:03] [Server thread/INFO]: System chat: Summoned new Silverfish
+[17:21:04] [Server thread/INFO]: System chat: Summoned new Silverfish
+[17:21:04] [Server thread/INFO]: System chat: Summoned new Silverfish
+[17:21:04] [Server thread/INFO]: System chat: Summoned new Silverfish
+[17:21:04] [Server thread/INFO]: [Not Secure] [Server] SILVERFISH_SPAWNED
+[17:21:05] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:21:05] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:21:05] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:21:05] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:21:05] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 4)
+[17:21:06] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_SILVERFISH_ENTITIES_BEFORE
+[17:21:06] [Server thread/INFO]: System chat: total has 4 [cnt]
+[17:21:07] [Server thread/INFO]: System chat: Set [mem] for sf to 4
+[17:21:07] [Server thread/INFO]: System chat: Only one entity is allowed, but the provided selector allows more than one
+[17:21:07] [Server thread/INFO]: System chat: damage @e[type=silverfish,tag=ngsf] 1 minecraft:magic<--[HERE]
+[17:21:07] [Server thread/INFO]: System chat: Only one entity is allowed, but the provided selector allows more than one
+[17:21:07] [Server thread/INFO]: System chat: damage @e[type=silverfish,tag=ngsf] 1 minecraft:magic<--[HERE]
+[17:22:48] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:22:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 1)
+[17:22:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 2)
+[17:22:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 3)
+[17:22:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 4)
+[17:22:49] [Server thread/INFO]: System chat: Added 1 to [cnt] for total (now 5)
+[17:22:50] [Server thread/INFO]: System chat: total has 5 [cnt]
+[17:22:50] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_INFESTED_AFTER
+[17:22:51] [Server thread/INFO]: System chat: Set [cnt] for 0 entities to 0
+[17:22:52] [Server thread/INFO]: [Not Secure] [Server] COUNT_VANILLA_SILVERFISH_ENTITIES_AFTER
+[17:22:52] [Server thread/INFO]: System chat: total has 0 [cnt]
+[17:22:53] [Server thread/INFO]: [Not Secure] [Server] SCENARIO5_VANILLA_EXPECT_IF_VANILLA: rose_block=3 rose_item=0 cage_bricks_drop>0 end_fire>0 fire_C>0 TNT_destroyed=1 D_fire>0 infested_drop=2 sf_grow=2
+[17:22:54] [Server thread/INFO]: [Not Secure] [Server] SCENARIO5_VANILLA_EXPECT_IF_MOD: rose_block=0 rose_item=3 cage_bricks_drop=0 end_fire=0 fire_C=0 TNT_destroyed=0 D_fire=0 infested_drop=0 sf_grow=0
+[17:22:54] [Server thread/INFO]: System chat: No entity was found
+[17:22:54] [Server thread/INFO]: System chat: No entity was found
+[17:22:55] [Server thread/INFO]: System chat: No entity was found
+[17:22:55] [Server thread/INFO]: System chat: No entity was found
+[17:22:55] [Server thread/INFO]: System chat: Killed 5 entities
+[17:22:56] [Server thread/INFO]: System chat: Unmarked 20 chunks in minecraft:overworld from [31, 25] to [35, 28] for force loading
+[17:22:56] [Server thread/INFO]: [Not Secure] [Server] SCENARIO5_VANILLA_DONE
+[17:22:57] [Server thread/INFO]: System chat: Resumed clock minecraft:overworld
+[17:23:05] [Server thread/INFO]: System chat: Stopping the server
+[17:23:05] [Server thread/INFO]: Stopping server
+[17:23:05] [Server thread/INFO]: Saving players
+[17:23:05] [Server thread/INFO]: Saving worlds
+[17:23:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:23:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[17:23:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
