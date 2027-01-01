@@ -8,6 +8,7 @@
 - **Версия 1.0.4**, актуальный JAR: `no-griefing/artifacts/no-griefing-1.0.4.jar`,
   SHA-256 `48a543c78b76a65a11cf640c5eb5b3a04f1f2536a6537af54c8d90dae9f87cf2`.
 - 19 миксинов, MC **26.4.1**, Fabric Loader **0.20.1**, Java **25**, без Fabric API.
+- Кода мода в этой сессии не касались: 1.0.4 остаётся актуальной, JAR тот же.
 - `LavaFluidMixin` удалён в 1.0.4: лава снова поджигает прилегающие горючие блоки
   (как в ванили), но огонь не распространяется и не сжигает (`FireBlockMixin`).
 - Собран и проверен живыми A/B-прогонами 01.01.2027:
@@ -15,10 +16,12 @@
   землю (285→285), одиночный огонь гаснет за ~91 с.
   Отчёт — `no-griefing/docs/reports/LAVA-1.0.4-REPORT.md`,
   логи — `no-griefing/tests/logs/live-2027-01-01/`.
-- Также собран и проверен живыми A/B-прогонами (`scenario4`–`scenario7`) 31.12.2026
-  на версии 1.0.3; результаты и сырые логи — `no-griefing/docs/verification-2026-12-31-live.md`,
-  `no-griefing/tests/logs/live-2026-12-31/`.
-- Экспорты всех девяти чатов — `no-griefing/chats/01-* … 09-*`.
+- Также собран и проверен живыми A/B-прогонами 31.12.2026: `scenario4`–`scenario6`
+  на версии 1.0.2 и `scenario7` на 1.0.3; результаты и сырые логи —
+  `no-griefing/docs/verification-2026-12-31-live.md`, `no-griefing/tests/logs/live-2026-12-31/`.
+- 1.0.4 применён в `main` через PR #7 (merge `b13d17d`); следующая сессия может
+  просто подтянуть `main`.
+- Экспорты всех одиннадцати чатов — `no-griefing/chats/01-* … 11-*`.
   Архив передачи из чата 7 (патчи уже применены) —
   `no-griefing/archive/no-griefing-handoff-2026-12-31.zip`.
 
@@ -32,13 +35,20 @@
 6. `no-griefing/CHANGELOG.md` — история версий; `no-griefing/docs/INDEX.md` — карта остальных
    (в основном исторических) документов.
 
-## Проверки без Java
+## Проверки без Java (все четыре — обязательный минимум)
 
 ```bash
-python3 no-griefing/tools/check_static.py          # OK: 19 mixins, version 1.0.4, MC 26.4.1
-python3 no-griefing/tools/parse_markers.py no-griefing/tests/logs/live-2026-12-31/s7-mod2.log MOD
+python3 no-griefing/tools/check_static.py        # исходники и конфиги: 19 mixins, version 1.0.4, MC 26.4.1
+python3 no-griefing/tools/check_artifact.py      # JAR против исходников + SHA-256 всех JAR из artifacts/
+python3 no-griefing/tools/check_docs.py          # версия/SHA/число миксинов/индексы чатов и docs
+python3 no-griefing/tools/check_links.py         # относительные ссылки в документации
+python3 no-griefing/tools/parse_markers.py no-griefing/tests/logs/live-2027-01-01/MOD104.log MOD
 bash -n no-griefing/tests/scenarios/scenario7.sh
 ```
+
+`check_artifact.py` — самая важная из них: она ловит случай «исходники поправили,
+JAR не пересобрали», из-за которого владельцу уезжает старый мод.
+Описание всех скриптов — `no-griefing/tools/README.md`.
 
 Если есть JDK 25 + сеть, рецепт живых прогонов — `no-griefing/tests/harness/README.md`.
 **Не запускать Gradle одновременно с сервером** (2 CPU / 2 ГБ → watchdog server).
@@ -51,6 +61,25 @@ bash -n no-griefing/tests/scenarios/scenario7.sh
 - Не считать PASS, если в ванильном прогоне сработал `INVALID_VANILLA_*`.
 - Не удалять `tests/scenarios/probe5*.sh` — доказательства, как находились слепые фикстуры.
 - Не доверять старым строкам про чешуйниц в §4 отчёта без правки 31.12 (см. оговорку там).
+- Не коммитить в корень пакеты передачи (`order-*.zip`, `lava-next-agent-*`): из них
+  в репозиторий попадает только акт проверки в `no-griefing/archive/transfer-2027-01-01/`.
+  Правило появилось после 16-мегабайтного `order-2027-01-01.zip` в корне.
+- Не писать в документации «мод проверен» без указания версии: 1.0.4 покрыта живыми
+  прогонами только по лаве/огню/снаряду, полные `scenario4`–`scenario7` гонялись на
+  1.0.2/1.0.3. Список остатков — `no-griefing/docs/NEXT-AGENT-2026-12-31.md`.
+
+## Что осталось до «можно ставить спокойно»
+
+Мод ставить можно уже сейчас, но открытых пунктов пять (подробно, с оценками —
+`no-griefing/docs/NEXT-AGENT-2026-12-31.md`):
+
+1. перепрогнать `scenario5.sh` и `scenario7.sh` на 1.0.4 (сейчас про 1.0.4 доказаны
+   только лава/огонь/снаряд);
+2. воспроизвести сборку `./gradlew build` и сверить SHA-256;
+3. четыре фикстуры для непокрытых миксинов (дверь, яйцо черепахи, разоритель, костёр);
+4. решить, оставлять ли в `fabric.mod.json` жёсткое `"minecraft": "26.4.1"`
+   (при обновлении игры до 26.4.2 Fabric откажется грузить мод);
+5. отклонение по огню на незерраке (`FireBlockMixin` гаснет и на `infiniburn`).
 
 ## Открытые вопросы к владельцу
 

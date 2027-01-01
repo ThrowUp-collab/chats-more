@@ -1,28 +1,42 @@
-"""Extract COUNT_<LABEL>_<NAME> values from a scenario server log.
+"""Extract marker -> value pairs from a scenario server log.
 
-Scenarios print the scoreboard value and the marker in one of two orders:
+Two marker families are used by the scenarios and both have to work, otherwise
+half of the evidence in `tests/logs/` cannot be re-derived:
+
+`COUNT_<LABEL>_<NAME>` (scenario4/5/6) - a scoreboard count, printed either
+before or after the value:
 
     System chat: total has 49 [cnt]
     [Not Secure] [Server] COUNT_MOD_WITHER_CAGE_BRICKS_BEFORE
 
-or (in scenario5.sh §A/§E):
+or (scenario5.sh §A/§E):
 
     [Not Secure] [Server] COUNT_MOD_ITEM_ENTITIES
     System chat: total has 5 [cnt]
 
-So each marker is paired with the nearest unused `total has N [cnt]` within
-MAX_GAP lines, either before or after it. Do not assume a single order: the old
+`MARK_<NAME>` (scenario7 and the 1.0.4 lava/burn fixtures) - a marker that is
+printed only when a condition holds (`execute if block ... run say MARK_...`).
+Such a marker usually has no number at all: its presence *is* the result. When a
+`total has N [cnt]` sits next to it, the number is reported instead.
+
+Each marker is paired with the nearest unused `total has N [cnt]` within
+MAX_GAP lines, in either direction. Do not assume a single order: the old
 version of this script assumed "total has" always precedes the marker and
 reported 0 instead of 5 for COUNT_MOD_ITEM_ENTITIES, and copied the previous
 marker's value for SILVERFISH_ENTITIES_*.
+
+Usage:
+    python3 tools/parse_markers.py <server.log> MOD|VANILLA|ALL
 """
 
 import re
 import sys
 
 MAX_GAP = 4
-COUNT_RE = re.compile(r"\[Server\] COUNT_([A-Z]+)_(\S+)$")
+COUNT_RE = re.compile(r"\[Server\] COUNT_([A-Z0-9]+)_(\S+)$")
+MARK_RE = re.compile(r"\[Server\] (MARK_\S+)$")
 TOTAL_RE = re.compile(r"total has (-?\d+) \[cnt\]")
+PRESENT = "да"
 
 
 def parse(path, label):
@@ -34,8 +48,13 @@ def parse(path, label):
             events.append((idx, "total", m.group(1)))
             continue
         m = COUNT_RE.search(ln)
-        if m and m.group(1) == label:
-            events.append((idx, "marker", m.group(2)))
+        if m:
+            if label in ("ALL", m.group(1)):
+                events.append((idx, "marker", m.group(2)))
+            continue
+        m = MARK_RE.search(ln)
+        if m:
+            events.append((idx, "marker", m.group(1)))
 
     used = set()
     res = {}
@@ -57,11 +76,14 @@ def parse(path, label):
             used.add(j)
             res[value] = val
         else:
-            res[value] = None
+            res[value] = PRESENT
     return res
 
 
 if __name__ == "__main__":
-    r = parse(sys.argv[1], sys.argv[2])
-    for k, v in r.items():
-        print("%-30s %s" % (k, v))
+    if len(sys.argv) < 3:
+        print(__doc__.strip())
+        raise SystemExit(2)
+    result = parse(sys.argv[1], sys.argv[2])
+    for key, value in result.items():
+        print("%-34s %s" % (key, value))

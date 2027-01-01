@@ -13,3 +13,9 @@ __pycache__/
 # Local scratch
 *.tmp
 *.fifo
+
+# Agent transfer packages (they duplicate the repository tree; only the act of
+# verification belongs in git - see no-griefing/archive/transfer-2027-01-01/).
+/order-*.zip
+/order-*.zip.sha256
+/lava-next-agent-*

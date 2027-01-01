@@ -1,0 +1,29 @@
+Проверка пакета «порядок в репозитории» — 01.01.2027
+
+Исходное состояние: origin/main = 354f075 («Add files via upload»).
+Готовое состояние: коммит c734df4 (локально, в песочнице агента).
+
+1. Патч:
+   git clone <repo> repo && cd repo && git checkout 354f075
+   git apply --check changes/order-2027-01-01.patch   => OK
+   git apply changes/order-2027-01-01.patch            => OK
+   diff -r --exclude=.git <клон после патча> <repo-after> => пусто (деревья идентичны)
+
+2. Статика:
+   python3 no-griefing/tools/check_static.py
+   => OK: all static checks passed (19 mixins, version 1.0.4, MC 26.4.1)
+
+3. JAR:
+   sha256sum no-griefing/artifacts/no-griefing-1.0.4.jar
+   => 48a543c78b76a65a11cf640c5eb5b3a04f1f2536a6537af54c8d90dae9f87cf2
+   Набор классов в JAR = 19 миксинов + NoGriefing; LavaFluidMixin отсутствует.
+
+4. Откат 1.0.4 (вариант 0):
+   git apply --check -R no-griefing/changes/no-griefing-1.0.4.patch => OK
+
+5. Живые логи 1.0.4 (в репозитории: no-griefing/tests/logs/live-2027-01-01/):
+   доски 56→56, земля 285→285 (ваниль 285→242), огонь ~91 с,
+   доски 25→25 (ваниль 25→1). Ошибок миксинов в логах нет.
+
+6. Аудит экспорта чата 10:
+   no-griefing/docs/audit-2027-01-01-chat10.md
