@@ -1,0 +1,36 @@
+Проверка пакета для передачи — 2027-01-01
+
+Репозиторий main:
+594c02244414be14e5539e5adfcaf83e6c7e2a17
+
+1. Чистый снимок repo-main:
+   python3 repo-main/no-griefing/tools/check_static.py
+   => OK: all static checks passed (20 mixins, version 1.0.3, MC 26.4.1)
+
+2. Git bundle:
+   git bundle verify repo-main.git.bundle
+   => bundle is okay; complete history; main = 594c02244414be14e5539e5adfcaf83e6c7e2a17
+
+3. Клон из bundle + patch:
+   git clone repo-main.git.bundle ...
+   git apply --check changes/no-griefing-1.0.4.patch
+   git apply changes/no-griefing-1.0.4.patch
+   python3 no-griefing/tools/check_static.py
+   => OK: all static checks passed (19 mixins, version 1.0.4, MC 26.4.1)
+
+4. Reference working tree:
+   repo-1.0.4-reference/no-griefing/tools/check_static.py
+   => OK: all static checks passed (19 mixins, version 1.0.4, MC 26.4.1)
+
+5. Живая Gradle-сборка 1.0.4:
+   См. results/gradle104.log: BUILD SUCCESSFUL.
+   JAR: artifacts/no-griefing-1.0.4.jar
+   SHA-256: 48a543c78b76a65a11cf640c5eb5b3a04f1f2536a6537af54c8d90dae9f87cf2
+
+6. Живые A/B-логи:
+   См. LAVA-1.0.4-REPORT.md и results/*.log.
+   Это целевые проверки, не полный PASS всех сценариев репозитория.
+
+7. Portable script:
+   python3 -m py_compile verification/ab_lava.py
+   => синтаксически корректно; полный повторный запуск требует локального Fabric-сервера.

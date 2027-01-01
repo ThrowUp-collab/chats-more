@@ -17,7 +17,6 @@
     "EnderDragonMixin",
     "SmallFireballMixin",
     "FireBlockMixin",
-    "LavaFluidMixin",
     "HostileProjectileBlockMixin",
     "LivingEntityMixin",
     "EndCrystalMixin",

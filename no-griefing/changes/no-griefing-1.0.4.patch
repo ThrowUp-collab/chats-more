@@ -1,0 +1,50 @@
+diff --git a/no-griefing/gradle.properties b/no-griefing/gradle.properties
+index 548821f..77b869b 100644
+--- a/no-griefing/gradle.properties
++++ b/no-griefing/gradle.properties
+@@ -6,6 +6,6 @@ minecraft_version=26.4.1
+ loader_version=0.20.1
+ loom_version=1.19-SNAPSHOT
+ 
+-version=1.0.3
++version=1.0.4
+ group=dev.no_griefing
+ archives_base_name=no-griefing
+diff --git a/no-griefing/src/main/java/dev/no_griefing/mixin/LavaFluidMixin.java b/no-griefing/src/main/java/dev/no_griefing/mixin/LavaFluidMixin.java
+deleted file mode 100644
+index 139510f..0000000
+--- a/no-griefing/src/main/java/dev/no_griefing/mixin/LavaFluidMixin.java
++++ /dev/null
+@@ -1,20 +0,0 @@
+-package dev.no_griefing.mixin;
+-
+-import net.minecraft.core.BlockPos;
+-import net.minecraft.server.level.ServerLevel;
+-import net.minecraft.util.RandomSource;
+-import net.minecraft.world.level.material.FluidState;
+-import net.minecraft.world.level.material.LavaFluid;
+-import org.spongepowered.asm.mixin.Mixin;
+-import org.spongepowered.asm.mixin.injection.At;
+-import org.spongepowered.asm.mixin.injection.Inject;
+-import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+-
+-/** Prevents lava from creating new fire next to flammable blocks. */
+-@Mixin(LavaFluid.class)
+-public abstract class LavaFluidMixin {
+-    @Inject(method = "randomTick", at = @At("HEAD"), cancellable = true)
+-    private void noGriefing$preventLavaFire(ServerLevel level, BlockPos pos, FluidState fluidState, RandomSource random, CallbackInfo ci) {
+-        ci.cancel();
+-    }
+-}
+diff --git a/no-griefing/src/main/resources/no_griefing.mixins.json b/no-griefing/src/main/resources/no_griefing.mixins.json
+index 532693c..53e75c8 100644
+--- a/no-griefing/src/main/resources/no_griefing.mixins.json
++++ b/no-griefing/src/main/resources/no_griefing.mixins.json
+@@ -17,7 +17,6 @@
+     "EnderDragonMixin",
+     "SmallFireballMixin",
+     "FireBlockMixin",
+-    "LavaFluidMixin",
+     "HostileProjectileBlockMixin",
+     "LivingEntityMixin",
+     "EndCrystalMixin",
